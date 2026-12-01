@@ -1,17 +1,39 @@
 ---
 layout: default
 title: "Cẩm nang xây sửa nhà & thu hồi đền bù Hà Nội"
-description: "Cẩm nang nằm ngay trên trang chủ X.aladDin.vn — kéo xuống mục Cẩm nang."
+description: "Cẩm nang theo chủ đề: thu hồi đất, tái định cư, tài chính xây nhà, quy trình xây nhà và sửa chữa nhà cũ ở Hà Nội."
 ---
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=/#camnang">
-  <title>Cẩm nang — Xây sửa nhà & thu hồi đền bù Hà Nội</title>
-</head>
-<body>
-  <p>📖 Cẩm nang đã gộp vào <a href="/#camnang">trang chủ — kéo xuống mục Cẩm nang</a>…</p>
-  <script>window.location.replace('/#camnang');</script>
-</body>
-</html>
+<main class="wrap">
+  <h1>Cẩm nang xây sửa nhà & thu hồi đền bù Hà Nội</h1>
+
+  {% for nhom in site.data.camnang %}
+  <section id="{{ nhom.id }}">
+    <h2>{{ nhom.icon }} {{ nhom.ten }}</h2>
+    <p>{{ nhom.mota }}</p>
+    {% assign bai = site.blog | where: "chu_de", nhom.id %}
+    {% if bai.size > 0 %}
+    <ul>
+      {% for p in bai %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>Đang cập nhật bài viết.</p>
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <section id="kenh-lien-he">
+    <h2>Kênh liên hệ</h2>
+    <ul>
+      <li>YouTube: <a href="https://www.youtube.com/@NguyenCaoHaiChannel">@NguyenCaoHaiChannel</a></li>
+      <li>Facebook: <a href="https://www.facebook.com/NguyenCaoHaiVN">NguyenCaoHaiVN</a></li>
+      <li>Group: <a href="https://www.facebook.com/groups/NguyenCaoHai">NguyenCaoHai</a></li>
+      <li>Zalo: <a href="https://zalo.me/0983601366">0983.601.366</a></li>
+      <li>Điện thoại: <a href="tel:0983601366">0983.601.366</a></li>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfN74cicm1qQWxBBi1FIJIo6UNq14SFKQOxRKGqbSXn0OP16g/viewform">Form Giới thiệu khách</a></li>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfWTfpkI_9LAYmDVczcdEMEA0zxB5zvEMd54NloBj_11Vi7GA/viewform">Form Góp ý</a></li>
+      <!-- Form đăng ký chủ nhà — cần tạo -->
+    </ul>
+  </section>
+</main>

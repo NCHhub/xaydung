@@ -3,29 +3,40 @@
     <div style="display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start;">
       <div style="max-width:340px;">
         <p style="margin:0 0 5px;font-weight:700;color:#1d1d1f;">Hải &amp; Cộng sự — Chuyên xây dựng &amp; sửa chữa nhà ở</p>
-        <p style="margin:0;color:#86868b;font-size:.9rem;">Trợ lý môi giới đầu khách mua · Báo cáo mang tên anh/chị · Khách của ACE vẫn là của ACE.</p>
+        <p style="margin:0;color:#86868b;font-size:.9rem;">Nơi tổng hợp cho người xây sửa nhà Hà Nội — giá xây nhà, quy trình, quy hoạch, kiểm đếm đền bù, từ chuyên gia 21 năm kinh nghiệm.</p>
       </div>
       <div>
-        <p style="margin:0 0 8px;font-weight:700;color:#1d1d1f;">Kết nối với Nguyễn Cao Hải</p>
+        <p style="margin:0 0 8px;font-weight:700;color:#1d1d1f;">Kết nối với {{ site.data.kenh.ten }}</p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="https://zalo.me/0983601366" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">💬 Zalo <strong>0983.601.366</strong></a>
+          <a href="{{ site.data.kenh.kênh.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">💬 Zalo <strong>{{ site.data.kenh.dien_thoai }}</strong></a>
         </p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="https://www.youtube.com/@NguyenCaoHaiChannel" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">▶️ YouTube <strong>@NguyenCaoHaiChannel</strong></a>
+          <a href="{{ site.data.kenh.kênh.youtube }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">▶️ YouTube <strong>@NguyenCaoHaiChannel</strong></a>
         </p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="https://www.facebook.com/NguyenCaoHaiVN/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">📘 Facebook <strong>NguyenCaoHaiVN</strong></a>
+          <a href="{{ site.data.kenh.kênh.facebook }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">📘 Facebook <strong>NguyenCaoHaiVN</strong></a>
         </p>
         <p style="margin:0;font-size:.92rem;">
-          <a href="https://www.facebook.com/groups/NguyenCaoHai" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">👥 Nhóm Facebook <strong>NguyenCaoHai</strong></a>
+          <a href="{{ site.data.kenh.kênh.group }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">👥 Nhóm Facebook <strong>NguyenCaoHai</strong></a>
         </p>
+      </div>
+      <div>
+        <p style="margin:0 0 8px;font-weight:700;color:#1d1d1f;">Form</p>
+        <p style="margin:0 0 6px;font-size:.92rem;">
+          <a href="{{ site.data.kenh.form.gio_thieu_khach }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">📩 Giới thiệu khách</a>
+        </p>
+        <p style="margin:0 0 6px;font-size:.92rem;">
+          <a href="{{ site.data.kenh.form.gop_y }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">💡 Góp ý</a>
+        </p>
+        <p style="margin:0;font-size:.82rem;color:#86868b;">Form đăng ký chủ nhà — cần tạo</p>
       </div>
     </div>
     <p style="margin-top:20px;border-top:1px solid #e8e8ed;padding-top:12px;">© <span id="yr"></span> NGUYỄN CAO HẢI VÀ CỘNG SỰ — 21 NĂM KINH NGHIỆM THIẾT KẾ THI CÔNG, 11 NĂM KINH NGHIỆM QUY HOẠCH PHÁP LÝ ĐẦU TƯ.</p>
     <p style="margin-top:6px;">
-      <a href="{{ '/' | relative_url }}">Công cụ môi giới</a>
-      <span style="margin:0 8px;color:#c7c7cc;">·</span>
-      <a href="{{ '/admin/' | relative_url }}" style="opacity:.55;">Quản trị</a>
+      {% for m in site.data.kenh.menu %}
+      {% if m.link %}<a href="{{ m.link | relative_url }}" style="text-decoration:none;">{{ m.ten }}</a><span style="margin:0 8px;color:#c7c7cc;">·</span>{% endif %}
+      {% endfor %}
+      <a href="{{ site.data.kenh.kênh.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Zalo {{ site.data.kenh.dien_thoai }}</a>
     </p>
   </div>
   <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>

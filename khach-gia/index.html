@@ -1,0 +1,938 @@
+---
+layout: default
+title: "Xây sửa nhà nội thành Hà Nội | X.aladdin.vn"
+description: "Xây sửa nhà nội thành Hà Nội — đơn giản, hiệu quả. Đặt lịch khảo sát."
+---
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=JetBrains+Mono:wght@400;700&display=swap');
+:root{
+  --bg:#000;
+  --surface:#1c1c1e;
+  --surface-2:#2c2c2e;
+  --ink:#f5f5f7;
+  --ink-2:#a1a1a6;
+  --ink-3:#979799;
+  --border:#3a3a3c;
+  --accent:#0071e3;
+  --accent-hover:#2a8af2;
+  --radius:18px;
+  --radius-sm:12px;
+  --radius-full:999px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* TICKER */
+.ticker{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  height:36px;
+  background:var(--surface);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;overflow:hidden;
+  font-size:14px;font-weight:500;
+  color:var(--ink-2);
+}
+.ticker-inner{
+  display:flex;gap:48px;
+  animation:ticker 60s linear infinite;
+  white-space:nowrap;padding-left:100%;
+}
+.ticker-inner span{flex-shrink:0}
+.ticker-inner span::before{content:"●";color:var(--accent);margin-right:8px;font-size:8px;vertical-align:middle}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+
+/* NAV */
+.nav-top{
+  position:sticky;top:36px;z-index:150;
+  background:rgba(0,0,0,.85);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  gap:20px;padding:14px 24px;
+  overflow-x:auto;white-space:nowrap;
+}
+.nav-top a{
+  font-size:14px;font-weight:500;
+  color:var(--ink-2);
+  text-decoration:none;
+  padding:6px 14px;border-radius:var(--radius-full);
+  transition:color .2s,background .2s;
+  flex-shrink:0;
+}
+.nav-top a:hover,.nav-top a.active{
+  color:var(--ink);
+  background:var(--surface-2);
+}
+
+/* HERO */
+.hero{
+  max-width:980px;margin:0 auto;
+  padding:80px 24px 64px;
+}
+.hero-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:64px 48px 56px;
+}
+.hero-card h1{
+  font-size:clamp(2.4rem,5.5vw,4rem);
+  font-weight:700;
+  line-height:1.08;
+  letter-spacing:-0.02em;
+  color:var(--ink);
+}
+.hero-card h1 .line-2{
+  display:block;margin-top:8px;
+  color:var(--accent);
+  font-weight:700;
+}
+.hero-card h1 em{font-style:normal;color:var(--accent)}
+.hero-card .lead{
+  margin-top:24px;
+  font-size:1.1rem;
+  color:var(--ink-2);
+  max-width:640px;line-height:1.7;
+}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.badge-row span{
+  padding:6px 14px;border-radius:var(--radius-full);
+  font-size:14px;font-weight:500;
+  background:var(--surface-2);
+  color:var(--ink-2);
+  border:1px solid var(--border);
+}
+
+/* HOOK */
+.hook-strip{max-width:980px;margin:0 auto;padding:56px 24px}
+.hook-box{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:40px 36px;
+}
+.hook-box h2{
+  font-size:clamp(1.5rem,3.5vw,2.4rem);
+  font-weight:700;letter-spacing:-0.02em;
+  line-height:1.15;margin-bottom:14px;
+  color:var(--ink);
+}
+.hook-sub{
+  font-size:1rem;color:var(--ink-2);
+  max-width:600px;line-height:1.7;margin-bottom:24px;
+}
+.hook-cta{
+  display:inline-block;padding:14px 32px;
+  background:var(--accent);color:#fff;
+  border-radius:var(--radius-full);
+  font-weight:600;font-size:1rem;
+  text-decoration:none;
+  transition:background .2s,transform .15s;
+}
+.hook-cta:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.hook-mini{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  padding:16px 20px;
+}
+.hook-mini h4{font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+.hook-mini p{font-size:14px;color:var(--ink-2);line-height:1.5}
+
+/* BENEFITS */
+.benefits{max-width:980px;margin:0 auto;padding:56px 24px}
+.benefits h2{
+  font-size:clamp(1.4rem,3vw,2.2rem);
+  font-weight:700;letter-spacing:-0.02em;
+  margin-bottom:32px;color:var(--ink);
+}
+.benefits-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:20px;
+}
+.benefit-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:28px 24px;
+  transition:transform .2s,border-color .2s;
+}
+.benefit-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.benefit-card h3{font-size:1.05rem;font-weight:600;margin-bottom:10px;color:var(--ink)}
+.benefit-card p{font-size:15px;color:var(--ink-2);line-height:1.6}
+
+/* POST */
+.post-section{max-width:980px;margin:0 auto;padding:0 24px 64px}
+.post-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:48px 40px;
+}
+.post-card h2{
+  font-size:clamp(1.4rem,3vw,2.2rem);
+  font-weight:700;letter-spacing:-0.02em;
+  line-height:1.2;margin-bottom:24px;color:var(--ink);
+}
+.post-card h2 .emoji{font-size:1.1em;vertical-align:-0.05em}
+.post-body{font-size:1rem;line-height:1.75;color:var(--ink-2)}
+.post-body p{margin-bottom:20px;color:var(--ink-2)}
+.highlight-box{
+  background:var(--surface-2);
+  border-left:3px solid var(--accent);
+  border-radius:var(--radius-sm);
+  padding:24px 28px;margin:28px 0;
+  color:var(--ink);
+}
+.post-body ul{list-style:none;margin:20px 0;padding-left:0}
+.post-body ul li{
+  position:relative;padding-left:24px;margin-bottom:12px;
+  color:var(--ink-2);
+}
+.post-body ul li::before{
+  content:"";position:absolute;left:0;top:8px;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--accent);
+}
+
+/* FORM */
+.cli-form{margin-top:32px;padding-top:28px;border-top:1px solid var(--border)}
+.cli-form-label{
+  font-size:14px;color:var(--ink-2);
+  letter-spacing:0.04em;text-transform:uppercase;
+  margin-bottom:14px;display:block;font-weight:500;
+}
+.cli-form-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.cli-input{
+  flex:1 1 220px;min-width:220px;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  padding:14px 18px;
+  font-family:inherit;font-size:15px;
+  color:var(--ink);outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.cli-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,113,227,.15)}
+.cli-btn{
+  background:var(--accent);color:#fff;
+  border:none;border-radius:var(--radius-sm);
+  padding:14px 28px;font-family:inherit;
+  font-weight:600;font-size:15px;cursor:pointer;
+  transition:background .2s,transform .15s;
+  text-decoration:none;display:inline-block;
+}
+.cli-btn:hover{background:var(--accent-hover);transform:translateY(-2px)}
+
+/* TOOLS */
+.tools{max-width:980px;margin:0 auto;padding:56px 24px}
+.tools h2{
+  font-size:clamp(1.3rem,2.8vw,2rem);
+  font-weight:700;letter-spacing:-0.02em;
+  margin-bottom:32px;color:var(--ink);
+}
+.tools-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:20px;
+}
+.tool-c{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:28px 24px;
+  transition:transform .2s,border-color .2s;
+}
+.tool-c:hover{transform:translateY(-3px);border-color:var(--accent)}
+.tool-c h3{font-size:1.05rem;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.tool-c p{font-size:14px;color:var(--ink-2);line-height:1.55;margin-bottom:16px}
+.tool-c a{
+  display:inline-block;padding:10px 20px;
+  background:var(--accent);color:#fff;
+  border-radius:var(--radius-sm);
+  font-size:14px;font-weight:600;
+  text-decoration:none;
+  transition:background .2s,transform .1s;
+}
+.tool-c a:hover{background:var(--accent-hover);transform:translateY(-2px)}
+
+/* ARTICLES */
+.articles{max-width:980px;margin:0 auto;padding:56px 24px 80px}
+.articles h2{font-size:1.1rem;font-weight:700;margin-bottom:20px;color:var(--ink)}
+.articles ul{list-style:none;padding:0}
+.articles li{margin-bottom:8px}
+.articles a{
+  display:block;padding:14px 20px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  color:var(--ink);text-decoration:none;
+  font-size:15px;font-weight:500;
+  transition:background .15s,border-color .15s,transform .15s;
+}
+.articles a:hover{background:var(--surface-2);border-color:var(--accent);transform:translateX(4px)}
+.tag{font-size:14px;color:var(--accent);margin-right:8px}
+
+/* FOOTER */
+.cli-footer{
+  max-width:980px;margin:0 auto;
+  padding:32px 24px;
+  border-top:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;
+  font-size:14px;color:var(--ink-3);
+}
+
+/* THEME BTN */
+.theme-btn{
+  margin-left:auto;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  color:var(--ink);
+  padding:6px 14px;
+  font-size:14px;font-weight:500;
+  border-radius:var(--radius-full);cursor:pointer;
+  transition:background .2s,border-color .2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.theme-btn:hover{background:var(--surface);border-color:var(--ink-3)}
+
+/* NEWS LIVE */
+.nl-box{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+}
+.nl-title{font-weight:600;color:var(--accent);margin-bottom:4px;font-size:15px}
+.nl-meta{font-size:14px;color:var(--ink-2);margin-bottom:8px}
+.nl-meta a{color:var(--accent)}
+.nl-sum{font-size:15px;color:var(--ink-2);margin-bottom:8px;line-height:1.5}
+.nl-act{
+  font-size:14px;color:var(--accent);font-weight:500;
+  background:var(--surface-2);
+  padding:8px 12px;border-radius:8px;
+  border-left:3px solid var(--accent);margin-top:6px;
+}
+.nl-badge{
+  display:inline-block;
+  background:var(--accent);color:#fff;
+  font-size:12px;font-weight:600;
+  padding:2px 8px;border-radius:4px;
+  margin-right:6px;vertical-align:middle;
+}
+
+/* MENU DROPDOWN */
+.menu-mo-ra{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+}
+.menu-mo-ra summary{
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--border);
+  cursor:pointer;
+  padding:12px 16px;font-size:14px;font-weight:500;
+  border-radius:var(--radius-sm);
+  transition:background .2s;
+}
+.menu-mo-ra summary:hover{background:var(--surface-2)}
+.menu-body{
+  background:var(--surface);
+  border:1px solid var(--border);
+  color:var(--ink-2);
+  padding:12px;
+  border-radius:0 0 var(--radius-sm) var(--radius-sm);
+}
+.menu-body a{
+  display:block;padding:10px 14px;
+  color:var(--ink-2);text-decoration:none;
+  font-size:14px;font-weight:500;
+  border-radius:8px;
+  transition:background .15s,color .15s;
+}
+.menu-body a:hover{background:var(--surface-2);color:var(--ink)}
+
+/* LIGHT MODE */
+html.light,html.light body{
+  --bg:#f5f5f7;
+  --surface:#fff;
+  --surface-2:#f0f0f5;
+  --ink:#1d1d1f;
+  --ink-2:#6e6e73;
+  --ink-3:#aeaeb2;
+  --border:#d2d2d7;
+  --accent:#0071e3;
+  --accent-hover:#2a8af2;
+}
+html.light .nav-top{background:rgba(255,255,255,.9)}
+html.light .ticker{background:var(--surface-2)}
+html.light .theme-btn{background:var(--surface-2);border-color:var(--border);color:var(--ink)}
+html.light .highlight-box{background:var(--surface-2);color:var(--ink)}
+html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
+
+/* RESPONSIVE <768px */
+@media(max-width:768px){
+  .hero{padding:48px 16px 48px}
+  .hero-card{padding:36px 24px 32px;border-radius:20px}
+  .hook-strip{padding:36px 16px}
+  .hook-box{padding:28px 20px;border-radius:16px}
+  .benefits{padding:36px 16px}
+  .benefits-grid{grid-template-columns:1fr;gap:14px}
+  .post-section{padding:0 16px 48px}
+  .post-card{padding:28px 20px;border-radius:16px}
+  .tools{padding:36px 16px}
+  .tools-grid{grid-template-columns:1fr;gap:14px}
+  .articles{padding:36px 16px 60px}
+  .nav-top{gap:12px;padding:10px 16px}
+  .cli-form-row{flex-direction:column;align-items:stretch}
+  .cli-input{min-width:100%;flex:1 1 100%}
+  .cli-btn{width:100%;text-align:center}
+  .cli-footer{flex-direction:column;text-align:center}
+  .theme-btn{margin-left:0}
+}
+</style>
+
+<header class="ticker" aria-label="Tin tức mới nhất">
+  <div class="ticker-inner" aria-label="Tin tức chạy">
+    <span>💎 Bắc Ninh chi 80.000 tỷ làm đường sắt qua Phật Tích — xây nhà gần tuyến này hưởng lợi lớn</span>
+    <span>📈 Quy hoạch 2050 Hà Nội — nhà đất khu vực được quy hoạch sẽ tăng giá, bạn giới thiệu khách mua trước khi giá bùng nổ = lời lớn</span>
+    <span>🏠 Thị trường BĐS Hà Nội 2026: quy hoạch & hạ tầng định hình lại — nắm sớm lợi thế</span>
+    <span>🚀 FDI vào Việt Nam đạt kỷ lục — tác động BĐS HN: nhiều nhà xưởng mới, cơ hội xây nhà công nghiệp</span>
+    <span>🏗️ Hà Nội quy hoạch không gian tầm thấp dưới 1.000 mét — khách cần xây cao hơn → cần tư vấn thiết kế, kết nối thầu</span>
+    <span>🔥 ĐỪNG ĐỂ CÔNG SỨC TÌM KHÁCH CHỈ ĐƯỢC THU NHẬP 1 LẦN — mỗi tin tức đều là cơ hội kết nối khách mới</span>
+  </div>
+</header>
+
+<nav class="nav-top" aria-label="Điều hướng">
+  <a href="#news-live" style="background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.4);">📰 TIN TỨC</a>
+  <a href="#page-posts">📝 BÀI PAGE</a>
+  <a href="/doi-tac/">🔥 Bài viết 02</a>
+  <a href="/doi-tac/">💰 Lợi ích</a>
+  <a href="/doi-tac/">💎 Đặc quyền</a>
+  <a href="#cong-cu">⚡ Công cụ</a>
+  <a href="#bai-khac">📚 Bài khác</a>
+  <a href="/hh/">📎 HH</a>
+  <button class="theme-btn" onclick="toggleTheme()" aria-label="Chuyển sáng/tối" id="themeBtn">◐ Sáng</button>
+  <!-- <a href="/admin.html">🛠️ Admin</a> — Ẩn 12/09: truy cập admin qua URL trực tiếp /admin.html -->
+</nav>
+
+<div class="hero">
+  <section class="hero-card" aria-label="Giới thiệu">
+    <h1>Xây sửa nhà nội thành Hà Nội <span class="line-2">Đơn giản. Hiệu quả.</span></h1>
+    <p class="lead">Một đội thợ. Một đầu mối. Không trung gian. Anh chị chỉ cần đặt lịch, phần còn lại chúng tôi lo.</p>
+    <p class="cta-row"><a class="cli-btn" href="https://zalo.me/0983601366">Đặt lịch khảo sát</a></p>
+    <p class="ghi-chu">Công trình thật sẽ được cập nhật</p>
+  </section>
+</div>
+
+
+<section class="cong-trinh-that" aria-label="Công trình thật" style="max-width:1100px;margin:48px auto;padding:0 24px;">
+  <h2 style="font-size:1.6rem;font-weight:700;margin-bottom:20px;">Công trình và quy trình đã thực hiện</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+    <a href="/cong-trinh/cai-tao-nha-cu/" style="display:block;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;background:#1c1c1e;">
+      <img src="/assets/img/cong-trinh/vat-tu-kiem-tra.jpg" alt="Sửa chữa cải tạo nhà cũ — nâng cấp không gian sống" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;">
+      <div style="padding:16px;"><strong style="display:block;margin-bottom:6px;">Sửa chữa cải tạo nhà cũ — nâng cấp không gian sống</strong><span style="font-size:.9rem;color:#a1a1a6;">Dịch vụ sửa chữa, cải tạo nhà cũ: nâng cấp không gian, gia cố kết cấu, sửa lại hệ thống điện nước.</span></div>
+    </a>
+    <a href="/cong-trinh/nha-pho-3-tang/" style="display:block;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;background:#1c1c1e;">
+      <img src="/assets/img/cong-trinh/ve-sinh-cuoi-ngay-2.jpg" alt="Nhà phố 3 tầng — thi công trọn gói" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;">
+      <div style="padding:16px;"><strong style="display:block;margin-bottom:6px;">Nhà phố 3 tầng — thi công trọn gói</strong><span style="font-size:.9rem;color:#a1a1a6;">Công trình nhà phố 3 tầng do Hải & Cộng sự thi công trọn gói từ xin phép đến bàn giao.</span></div>
+    </a>
+    <a href="/cong-trinh/quy-trinh-thi-cong-chuan-muc/" style="display:block;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;background:#1c1c1e;">
+      <img src="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" alt="Quy trình thi công chuẩn mực — từ khảo sát đến nghiệm thu" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;">
+      <div style="padding:16px;"><strong style="display:block;margin-bottom:6px;">Quy trình thi công chuẩn mực — từ khảo sát đến nghiệm thu</strong><span style="font-size:.9rem;color:#a1a1a6;">Bằng chứng thực tế quy trình làm việc chuyên nghiệp: khảo sát liền kề, giữ vệ sinh, kiểm tra vật tư, nghiệm thu nội bộ.</span></div>
+    </a>
+  </div>
+</section>
+<section id="cong-cu" class="tools" aria-label="Công cụ">
+  <h2>⚡ CÔNG CỤ — TÍNH NHANH, KIỂM TRA NGAY</h2>
+  <div class="tools-grid">
+    <article class="tool-c">
+      <h3>💰 Tính tiền cần thêm sau mua</h3>
+      <p>Điền diện tích, loại hình, khu vực → tính ngay chi phí xây/sửa để gửi khách. Không cần chờ AI.</p>
+      <a href="#cong-cu-thuc" class="hook-cta" style="margin-top:8px;display:inline-block;padding:8px 16px;border-radius:10px;background:#f59e0b;color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;">⚡ MỞ CÔNG CỤ THẬT →</a>
+    </article>
+    <article class="tool-c">
+      <h3>🔍 Checklist trước cọc</h3>
+      <p>Tick trạng thái từng mục — hệ thống phân loại: tiếp tục / cần hỏi thêm / nên khảo sát chuyên gia.</p>
+      <a href="#" onclick="alert('Tính năng: kiểm tra nứt, thấm, lối thi công, nhà liền kề.');return false;">Mở checklist</a>
+    </article>
+    <article class="tool-c">
+      <h3>📋 Quy trình công trình</h3>
+      <p>Mô tả tình huống khách → nhận checklist từng bước + chi phí + thời gian đúng ca.</p>
+      <a href="#" onclick="alert('Tính năng: chọn loại công trình (xây mới, sửa nhẹ, chống thấm...) → tạo quy trình.');return false;">Mở quy trình</a>
+    </article>
+    <article class="tool-c">
+      <h3>📞 Liên hệ chuyên gia</h3>
+      <p>Gọi trực tiếp Hải &amp; Cộng sự hoặc nhắn Zalo 0983.601.366 để được hỗ trợ ngay.</p>
+      <a href="tel:0983601366">Gọi ngay</a>
+    </article>
+  </div>
+</section>
+
+<section id="bai-khac" class="articles" aria-label="Bài viết khác">
+  <h2>📚 BÀI VIẾT KHÁC TỪ X.ALADDIN.VN</h2>
+  <ul>
+    <li><a href="/bai-viet/bao-gia-xay-nha-pho-ha-noi-2026-don-gia-theo-m2-va-cac-khoan-an-de-bo-sot/"><span class="tag">💰</span> Báo giá xây nhà phố Hà Nội 2026 — đơn giá theo m²</a></li>
+    <li><a href="/bai-viet/quy-trinh-nghiem-thu-va-ban-giao-nha-pho-checklist-vang-truoc-khi-nhan-nha/"><span class="tag">📋</span> Quy trình nghiệm thu và bàn giao nhà phố</a></li>
+    <li><a href="/bai-viet/cach-giam-sat-thi-cong-xay-dung-khi-khong-ranh-ky-thuat-chan-phat-sinh-an-bot-vat-tu/"><span class="tag">🔨</span> Giám sát thi công khi không rành kỹ thuật</a></li>
+    <li><a href="/bai-viet/kinh-nghiem-chon-nha-thau-xay-dung-uy-tin-tai-ha-noi-tranh-thau-co-moi-gioi/"><span class="tag">🤝</span> Kinh nghiệm chọn nhà thầu xây dựng uy tín</a></li>
+  </ul>
+</section>
+
+<section class="post-section" id="cong-cu-thuc" aria-label="Công cụ thực tế">
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">💰</span> TÍNH TIỀN NHANH — XÂY / SỬA NHÀ HÀ NỘI</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:16px;">Nhập diện tích, số tầng, loại hình, khu vực → tính ngay chi phí tham khảo.</p>
+    <form onsubmit="event.preventDefault();tinhNhanh();" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 140px;"><input id="tinh-dt" type="number" placeholder="Diện tích sàn (m²)" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 80px;"><select id="tinh-tang" style="width:100%;padding:10px 10px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;"><option value="1">1 tầng</option><option value="2">2 tầng</option><option value="3">3 tầng</option><option value="4" selected>4 tầng</option><option value="5">5 tầng</option></select></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 140px;"><select id="tinh-loai" style="width:100%;padding:10px 10px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;"><option value="xay_moi">Xây mới</option><option value="sua">Sửa chữa</option><option value="son">Sơn lại</option><option value="son">Vật tư</option></select></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 120px;"><select id="tinh-vung" style="width:100%;padding:10px 10px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;"><option value="HN">Hà Nội</option><option value="HCM">TP.HCM</option><option value="DN">Đà Nẵng</option><option value="TK">Tỉnh khác</option></select></label>
+      <button type="submit" class="cli-btn" style="flex-shrink:0;padding:10px 20px;font-size:.9rem;">⚡ TÍNH NGAY</button>
+    </form>
+    <div id="tinh-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fbbf24;font-weight:700;font-size:1.05rem;min-height:40px;display:flex;align-items:center;"></div>
+  </article>
+
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">🔍</span> CHECKLIST TRƯỚC CỌC — NHÀ PHỐ HÀ NỘI</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:14px;">Tick từng mục → phân loại ngay tình trạng căn nhà.</p>
+    <form onsubmit="event.preventDefault();checklistThat();" style="display:flex;flex-direction:column;gap:8px;">
+      <label style="font-family:var(--mono);font-size:.75rem;color:#86868b;"><input type="checkbox" name="cl" value="nut"> Vết nứt tường / lún / nghiêng — bình thường</label>
+      <label style="font-family:var(--mono);font-size:.75rem;color:#86868b;"><input type="checkbox" name="cl" value="tham"> Thấm / dột / mùi hôi vệ sinh — không thấy</label>
+      <label style="font-family:var(--mono);font-size:.75rem;color:#86868b;"><input type="checkbox" name="cl" value="loi"> Lối thi công — ngõ ô tô / thuận lợi</label>
+      <label style="font-family:var(--mono);font-size:.75rem;color:#86868b;"><input type="checkbox" name="cl" value="lienke"> Nhà liền kề — không xung đột</label>
+      <button type="submit" class="cli-btn" style="margin-top:8px;width:auto;padding:10px 22px;font-size:.85rem;align-self:flex-start;">✅ KIỂM TRA</button>
+    </form>
+    <div id="cl-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fff;font-weight:700;font-size:1rem;min-height:40px;display:flex;align-items:center;"></div>
+  </article>
+
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">📋</span> QUY TRÌNH CÔNG TRÌNH — THEO TÌNH HUỐNG KHÁCH</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:14px;">Chọn loại công trình → nhận quy trình từng bước + chi phí + thời gian.</p>
+    <form onsubmit="event.preventDefault();quyTrinhThat();" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 200px;"><select id="qt-loai" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"><option value="Xây mới">🏗️ Xây mới</option><option value="Sửa nhẹ">🪄 Sửa nhẹ</option><option value="Sửa lớn">🏗️ Sửa lớn (kết cấu)</option><option value="Chống thấm">💧 Chống thấm sân thượng</option><option value="Biệt thự">🌳 Biệt thự</option></select></label>
+      <button type="submit" class="cli-btn" style="flex-shrink:0;padding:10px 22px;font-size:.85rem;">📋 TẠO QUY TRÌNH</button>
+    </form>
+    <div id="qt-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:40px;display:flex;align-items:center;"></div>
+  </article>
+
+  <!-- CÔNG CỤ 4: TÍNH VẬT LIỆU -->
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">🧱</span> TÍNH VẬT LIỆU — GẠCH / XI MĂNG / CÁT / ĐÁ</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:14px;">Nhập diện tích sàn + số tầng + loại hình → ước lượng vật liệu chính cần mua.</p>
+    <form onsubmit="event.preventDefault();tinhVatLieu();" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 140px;"><input id="vl-dt" type="number" placeholder="Diện tích sàn (m²)" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 80px;"><select id="vl-tang" style="width:100%;padding:10px 10px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;"><option value="1">1 tầng</option><option value="2">2 tầng</option><option value="3">3 tầng</option><option value="4" selected>4 tầng</option></select></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 120px;"><select id="vl-loai" style="width:100%;padding:10px 10px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;"><option value="nha">Nhà phố (m²/sàn)</option><option value="bietthu">Biệt thự</option><option value="sua">Sửa chữa</option></select></label>
+      <button type="submit" class="cli-btn" style="flex-shrink:0;padding:10px 20px;font-size:.9rem;">🧱 TÍNH VẬT LIỆU</button>
+    </form>
+    <div id="vl-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fff;font-weight:700;font-size:.9rem;min-height:40px;display:flex;align-items:flex-start;flex-direction:column;"></div>
+  </article>
+
+  <!-- CÔNG CỤ 5: TÍNH SỬA TỪNG HẠNG MỤC -->
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">🔧</span> TÍNH CHI PHÍ SỬA TỪNG HẠNG MỤC</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:14px;">Chọn hạng mục → nhập diện tích / số lượng → ra chi phí tham khảo.</p>
+    <form onsubmit="event.preventDefault();tinhSuaHangMuc();" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 160px;"><select id="hm-loai" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"><option value="wc">🚿 Sửa WC</option><option value="bep">🍳 Sửa bếp</option><option value="mai">🏠 Sửa mái / mái tôn</option><option value="san">🪑 Sửa sàn</option><option value="chong-tham">💧 Chống thấm</option></select></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 120px;"><input id="hm-dt" type="number" placeholder="Diện tích / số lượng (m² / cái)" value="5" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"></label>
+      <button type="submit" class="cli-btn" style="flex-shrink:0;padding:10px 20px;font-size:.9rem;">🔧 TÍNH NGAY</button>
+    </form>
+    <div id="hm-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:40px;display:flex;align-items:center;"></div>
+  </article>
+
+  <!-- CÔNG CỤ 6: THỜI GIAN THI CÔNG -->
+  <article class="post-card" style="margin-bottom:28px;">
+    <h2><span class="emoji">⏱️</span> THỜI GIAN THI CÔNG ƯỚC TÍNH</h2>
+    <p style="font-size:.88rem;color:#86868b;margin-bottom:14px;">Chọn loại công trình + diện tích → ước thời gian hoàn thành.</p>
+    <form onsubmit="event.preventDefault();tinhThoiGian();" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 140px;"><select id="tg-loai" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"><option value="xay">🏗️ Xây mới (nhà phố 4 tầng)</option><option value="sua-nhe">🪄 Sửa nhẹ (1–2 tuần)</option><option value="sua-lon">🏗️ Sửa lớn (2–4 tháng)</option><option value="chong-tham">💧 Chống thấm</option><option value="biet-thu">🌳 Biệt thự</option></select></label>
+      <label style="font-family:var(--mono);font-size:.7rem;color:#86868b;flex:1 1 120px;"><input id="tg-dt" type="number" placeholder="Diện tích sàn (m²)" value="60" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.9rem;margin-top:4px;outline:none;"></label>
+      <button type="submit" class="cli-btn" style="flex-shrink:0;padding:10px 20px;font-size:.9rem;">⏱️ TÍNH THỜI GIAN</button>
+    </form>
+    <div id="tg-ketqua" style="margin-top:14px;padding:14px 16px;background:#161616;border:1px solid #2a2a2c;border-radius:12px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:40px;display:flex;align-items:center;"></div>
+  </article>
+
+</section>
+
+<section class="menu-mo-ra" aria-label="Menu mở ra — tích hợp công cụ và bài cũ">
+  <details open>
+    <summary>⚡ CÔNG CỤ CHI TIẾT — TÍNH TIỀN, CHECKLIST, QUY TRÌNH</summary>
+    <div class="menu-body">
+      <ul>
+        <li><a href="#cong-cu-thuc"><span class="tag">💰</span> Tính tiền xây / sửa (tính ngay — diện tích, tầng, loại, vùng)</a></li>
+        <li><a href="#cong-cu-thuc"><span class="tag">🔍</span> Checklist trước cọc (tick từng mục → phân loại tình trạng)</a></li>
+        <li><a href="#cong-cu-thuc"><span class="tag">📋</span> Quy trình công trình (chọn loại → chi tiết bước + chi phí + thời gian)</a></li>
+      </ul>
+      <div class="hook-mini">
+        <h4>💡 Lợi ích môi giới — không phải "xin" mà là CHO GIÁ TRỊ TRƯỚC</h4>
+        <p>Bạn là CHỖ DỰA XÂY SỬA NHÀ cho Chủ nhà. Mỗi khách giới thiệu thành công = dòng tiền thụ động bền vững. Hoa hồng TRỌN ĐỜI — từ 20 Triệu đến 300 Triệu VNĐ. Không lo "cắt cầu".</p>
+      </div>
+    </div>
+  </details>
+
+  <details>
+    <summary>📚 BÀI VIẾT CŨ — QUY HOẠCH, XÂY DỰNG, THU HỒI ĐẤT, BẢO GIÁ</summary>
+    <div class="menu-body">
+      <ul>
+        <li><a href="/bai-viet/xay-nha-lan-dau-bat-dau-tu-viec-gi/"><span class="tag">🏗️</span> Xây nhà lần đầu bắt đầu từ việc gì</a></li>
+        <li><a href="/bai-viet/chuan-bi-truoc-khi-xay-sua-nha/"><span class="tag">📐</span> Chuẩn bị trước khi xây sửa nhà</a></li>
+        <li><a href="/bai-viet/quy-trinh-xin-phep-xay-dung-nha-pho-tai-ha-noi-ho-so-nop-o-dau-bao-lau/"><span class="tag">🏛️</span> Quy trình xin phép xây dựng</a></li>
+        <li><a href="/bai-viet/kinh-nghiem-chon-nha-thau-xay-dung-uy-tin-tai-ha-noi-tranh-thau-co-moi-gioi/"><span class="tag">🤝</span> Chọn nhà thầu uy tín</a></li>
+        <li><a href="/bai-viet/7-cau-hoi-truoc-khi-ky-hop-dong-xay-nha/"><span class="tag">📄</span> 7 câu hỏi trước hợp đồng</a></li>
+        <li><a href="/bai-viet/quy-trinh-nghiem-thu-va-ban-giao-nha-pho-checklist-vang-truoc-khi-nhan-nha/"><span class="tag">✅</span> Nghiệm thu &amp; bàn giao</a></li>
+        <li><a href="/bai-viet/cach-giam-sat-thi-cong-xay-dung-khi-khong-ranh-ky-thuat-chan-phat-sinh-an-bot-vat-tu/"><span class="tag">🔨</span> Giám sát thi công</a></li>
+        <li><a href="/bai-viet/di-lam-ca-ngay-khong-the-trong-tho/"><span class="tag">⏱️</span> Đi làm không thể trông thợ</a></li>
+        <li><a href="/bai-viet/chong-tham-triet-de-cho-nha-cu-tai-ha-noi-dung-chi-son-de-len-vet-moc/"><span class="tag">💧</span> Chống thấm nhà cũ</a></li>
+        <li><a href="/bai-viet/bao-gia-xay-nha-pho-ha-noi-2026-don-gia-theo-m2-va-cac-khoan-an-de-bo-sot/"><span class="tag">💰</span> Báo giá xây nhà phố 2026</a></li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>📎 HH — ĐƯỜNG DẪN PHỤ + CẬP NHẬT TIN TỨC</summary>
+    <div class="menu-body">
+      <ul>
+        <li><a href="/hh/">📎 HH — Đường dẫn phụ từ Google Sheets (yêu cầu đăng ký email)</a></li>
+      </ul>
+      <div class="hook-mini">
+        <h4>📢 Tin tức mới nhất — Xây sửa nhà Hà Nội 2026</h4>
+        <p>Bắc Ninh chi 80.000 tỷ làm đường sắt qua Phật Tích — môi giới có khách xây nhà gần tuyến này → kết nối ngay = hoa hồng trọn đời · Quy hoạch 2050 Hà Nội — giới thiệu khách mua trước khi giá tăng = lợi thế lớn · Thị trường BĐS Hà Nội 2026: quy hoạch, hạ tầng định hình lại — ai kết nối sớm sẽ có lợi thế · FDI vào Việt Nam đạt kỷ lục — khách xây nhà công nghiệp tăng, cơ hội lớn cho môi giới · Hà Nội quy hoạch không gian tầm thấp dưới 1.000 mét — khách cần xây cao hơn, cần tư vấn thiết kế và kết nối thầu.</p>
+      </div>
+    </div>
+  </details>
+</section>
+
+<!-- VIDEO & BÀI VIẾT TỪ YOUTUBE / FACEBOOK (nguồn thật: kênh Nguyen Cao Hai Channel + page NguyenCaoHaiVN) -->
+<section class="post-section" id="videos-blogs" aria-label="Video và bài viết từ YouTube - Facebook">
+  <h2 style="margin-bottom:24px;text-align:center;">📺 VIDEO & BÀI VIẾT MỚI — CHO MÔI GIỚI THỔ CƯ</h2>
+  <div class="tools-grid">
+    <!-- Video 1 (thật): Thổ cư miễn phí -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1">
+        <img src="https://i.ytimg.com/vi/x82yU__dIak/hqdefault.jpg" alt="Video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🏡 "Hướng dẫn Lên thổ cư miễn phí 100% — Luật đất đai 2026 (P1)"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — chia sẻ đúng quy định Luật Đất đai 2026, môi giới dùng làm tư liệu tư vấn khách mua đất.</p>
+      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 2 (thật): 1/500 an toàn -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không">
+        <img src="https://i.ytimg.com/vi/mtvUKaO2i80/hqdefault.jpg" alt="Video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🔎 "Mua bán BĐS có 1/500 — An toàn rồi còn rủi ro Lừa không?"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới kiểm tra nhanh rủi ro thửa đất trước khi tư vấn khách đặt cọc.</p>
+      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 3 (thật): BDS đóng băng hay cơ hội -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" aria-label="Xem video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán">
+        <img src="https://i.ytimg.com/vi/NUhfK76j224/hqdefault.jpg" alt="Video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">📉 "BĐS Thật sự Đóng băng Sập? — Vua tiền mặt · Mua bán"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — góc nhìn thị trường thật để môi giới trả lời khách đang phân vân.</p>
+      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 4 (thật): Xây sửa nhà Hà Nội — SÂN SAU -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo">
+        <img src="https://i.ytimg.com/vi/qZOuKNctIQ0/hqdefault.jpg" alt="Video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🎥 "Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó — Hải và Cộng sự lo"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới có thêm nguồn thu nhập từ nhu cầu xây sửa nhà của chính khách hàng mình.</p>
+      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+  </div>
+
+  <!-- Video FACEBOOK thật đã đăng trên page NguyenCaoHaiVN -->
+  <div class="post-card" style="padding:24px;margin-top:16px;">
+    <h3 style="margin-bottom:12px;color:#f59e0b;">📹 VIDEO ĐÃ ĐĂNG TRÊN FACEBOOK (page Nguyễn Cao Hải)</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/1708788557913479" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "Sửa nhẹ 2m² = 5 triệu — Tủ giày thành phòng bí mật"</a>
+      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/942941438867093" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "5 thói quen được yêu mến — Người được yêu mến nhất làm gì khác biệt?"</a>
+      <a href="https://www.facebook.com/NguyenCaoHaiVN" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">↗ Xem trang Facebook</a>
+    </div>
+  </div>
+  <div style="margin-top:24px;padding:16px;background:#f8f8f8;border:1px solid #ddd;border-radius:12px;">
+    <h3 style="margin-bottom:10px;color:#111;font-size:1.05rem;">📸 CÔNG TRÌNH THẬT — ĐÃ KIỂM CHỨNG</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" target="_blank"><img src="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" alt="Biên bản khảo sát" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+      <a href="/assets/img/cong-trinh/tien-do-thi-cong.jpg" target="_blank"><img src="/assets/img/cong-trinh/tien-do-thi-cong.jpg" alt="Tiến độ thi công" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+      <a href="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" target="_blank"><img src="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" alt="Trải bạt vệ sinh" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+    </div>
+    <h4 style="margin:14px 0 6px;color:#111;font-size:.95rem;">🎬 VIDEO CÔNG TRÌNH — XEM THỬ</h4>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="/assets/video-hooks/hook-cong-trinh-1.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 1 (30s)</a>
+      <a href="/assets/video-hooks/hook-cong-trinh-2.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 2 (30s)</a>
+      <a href="/assets/video-hooks/hook-cong-trinh-3.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 3 (30s)</a>
+    </div>
+    <p style="font-size:.8rem;color:#888;margin-top:10px;">Tư vấn miễn phí — ảnh/video là minh chứng thật từ công trình đã làm, không phải mẫu AI.</p>
+  </div>
+</section>
+
+<!-- TIN TỨC HÀ NỘI — CẬP NHẬT THẬT (dữ liệu news.json từ RSS VnExpress BĐS) -->
+<div id="buoi-chao" style="max-width:1100px;margin:0 auto;padding:16px 24px;font-family:var(--mono);font-size:.82rem;color:#fbbf24;letter-spacing:.02em;opacity:.95;border-bottom:1px solid rgba(245,158,11,.2);background:linear-gradient(90deg, rgba(245,158,11,.06), transparent);"><span id="chao-text">💛 Chào bạn — mình là Hải & Cộng sự. Mỗi lần bạn dùng công cụ này, mình lại hiểu thêm về nỗi đau bạn đang giải. Để mình chia sẻ đúng điều bạn cần.</span></div>
+<section class="post-section" id="news-live" aria-label="Tin tức thị trường BĐS Hà Nội cập nhật theo giờ">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;">
+    <h2 style="margin:0;font-size:1.4rem;font-weight:800;">📢 TIN TỨC HÀ NỘI — CẬP NHẬT THẬT</h2>
+    <button onclick="toggleNewsHistory()" style="padding:6px 12px;border-radius:8px;border:1px solid #2a2a2c;background:#111;color:#f5f5f7;font-size:.75rem;cursor:pointer;">🔍 Xem lịch sử</button>
+  </div>
+  <div style="font-size:.75rem;color:#86868b;margin-bottom:12px;font-family:var(--mono);">⏱ Cập nhật: <span id="news-updated">đang tải…</span> · Nguồn: VnExpress BĐS (link gốc từng tin)</div>
+  <div id="news-live-container" style="display:flex;flex-direction:column;gap:14px;">
+    <div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải tin thật…</div>
+  </div>
+  <div id="news-history" style="display:none;margin-top:24px;padding:16px 0;border-top:1px solid #2a2a2c;">
+    <h3 style="margin-bottom:16px;color:#b91c1c;">📚 LỊCH SỬ TIN TỨC</h3>
+    <div id="news-history-container" style="display:flex;flex-direction:column;gap:10px;"></div>
+  </div>
+</section>
+
+<!-- BÀI ĐÃ ĐĂNG TRÊN FANPAGE XÂY NHÀ HÀ NỘI — đồng bộ tự động (page-posts.json) -->
+<section class="post-section" id="page-posts" aria-label="Bài viết đã đăng trên fanpage xây nhà Hà Nội">
+  <h2 style="margin-bottom:8px;text-align:center;">📝 BÀI VIẾT TRÊN FANPAGE XÂY NHÀ HÀ NỘI</h2>
+  <div style="text-align:center;font-size:.75rem;color:#86868b;margin-bottom:24px;font-family:var(--mono);">Đồng bộ tự động từ page Hải &amp; Cộng sự · Cập nhật: <span id="pp-updated">đang tải…</span></div>
+  <div id="page-posts-container" class="tools-grid">
+    <div class="post-card" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải bài fanpage…</div>
+  </div>
+</section>
+
+<!-- CÔNG CỤ HÀNG NGÀY — DỄ DÀNG SỬ DỤNG -->
+<section class="post-section" id="tools-daily" aria-label="Công cụ tính toán hằng ngày cho môi giới và người xây sửa nhà">
+  <h2 style="margin-bottom:24px;text-align:center;color:#fff;">⚡ CÔNG CỤ TÍNH TOÁN HÀNG NGÀY</h2>
+  <div class="tools-grid">
+    <!-- Tính Hoa Hồng Môi Giới -->
+    <article class="post-card" style="padding:28px 20px;">
+      <h3 style="margin-bottom:12px;color:#f59e0b;">💰 TÍNH HOA HỒNG MÔI GIỚI</h3>
+      <p style="font-size:.82rem;color:#86868b;margin-bottom:14px;line-height:1.4;">Giao dịch bán nhà → tính hoa hồng 3% cho môi giới. Tối ưu cho hợp đồng lớn, nhỏ, đất, nhà ống, biệt thự.</p>
+      <form onsubmit="event.preventDefault();calcBrokerFee();" style="display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;">
+        <input id="bf-gia" type="number" placeholder="Giá giao dịch (triệu)" style="width:140px;padding:8px 10px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="2500">
+        <select id="bf-loai" style="width:140px;padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;font-size:.75rem;">
+          <option value="ban">Bán nhà đất</option>
+          <option value="dat">Bán đất</option>
+          <option value="phap">Thuê nhà đất</option>
+        </select>
+        <button type="submit" style="padding:8px 16px;border-radius:8px;background:#f59e0b;color:#fff;font-size:.8rem;border:none;cursor:pointer;">🔢 TÍNH</button>
+      </form>
+      <div id="bf-ketqua" style="margin-top:12px;padding:10px 12px;background:#161616;border:1px solid #2a2a2c;border-radius:8px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:30px;"></div>
+    </article>
+    
+    <!-- Tính Tiền Nhuận Ngày Cùng -->
+    <article class="post-card" style="padding:28px 20px;">
+      <h3 style="margin-bottom:12px;color:#f59e0b;">📈 TÍNH LỢI NHUẬN DỰ ÁN</h3>
+      <p style="font-size:.82rem;color:#86868b;margin-bottom:14px;line-height:1.4;">Nhập chi phí đất, chi phí xây dựng và giá bán dự kiến → hệ thống tính lợi nhuận trước thuế để môi giới tư vấn phương án tài chính có căn cứ.</p>
+      <form onsubmit="event.preventDefault();calcProfit();" style="display:flex;flex-direction:column;gap:8px;">
+        <input id="pn-chiphi" type="number" placeholder="Chi phí đất (triệu)" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="300">
+        <input id="pn-chiphixu" type="number" placeholder="Chi phí xây dựng (triệu)" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="1500">
+        <input id="pn-giaban" type="number" placeholder="Giá bán dự kiến (triệu)" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="2500">
+        <button type="submit" style="padding:8px 24px;border-radius:8px;background:#f59e0b;color:#fff;font-size:.8rem;border:none;cursor:pointer;">📊 TÍNH NHẬN VỊNH</button>
+      </form>
+      <div id="pn-ketqua" style="margin-top:12px;padding:10px 12px;background:#161616;border:1px solid #2a2a2c;border-radius:8px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:30px;"></div>
+    </article>
+    
+    <!-- Tính Diện Tích Thực Tế -->
+    <article class="post-card" style="padding:28px 20px;">
+      <h3 style="margin-bottom:12px;color:#f59e0b;">📏 TÍNH DIỆN TÍCH NHÀ THỰC</h3>
+      <p style="font-size:.82rem;color:#86868b;margin-bottom:14px;line-height:1.4;">Nhập X, Y, Z m² phòng, hồi dịch chuyển thành diện tích sàn thực tế + diện tích xây dựng cho báo giá chính xác.</p>
+      <form onsubmit="event.preventDefault();calcArea();" style="display:flex;flex-direction:column;gap:8px;">
+        <input id="ta-x" type="number" placeholder="X (m) - chiều ngang" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="8">
+        <input id="ta-y" type="number" placeholder="Y (m) - chiều sâu" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="12">
+        <input id="ta-h" type="number" placeholder="H (m) - chiều cao (nếu tính volum)" style="padding:8px;border-radius:8px;border:1px solid #2a2a2c;background:#161616;color:#fff;" value="3">
+        <button type="submit" style="padding:8px 24px;border-radius:8px;background:#f59e0b;color:#fff;font-size:.8rem;border:none;cursor:pointer;">📐 TÍNH DIỆN TÍCH</button>
+      </form>
+      <div id="ta-ketqua" style="margin-top:12px;padding:10px 12px;background:#161616;border:1px solid #2a2a2c;border-radius:8px;color:#fbbf24;font-weight:700;font-size:1rem;min-height:30px;"></div>
+    </article>
+  </div>
+</section>
+
+<footer class="cli-footer" aria-label="Chân trang" style="max-width:1100px;margin:0 auto;padding:32px 24px;border-top:1px solid #2a2a2c;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;color:#86868b;letter-spacing:.04em;">
+  <div>Nguyễn Cao Hải &amp; Cộng sự — 0983.601.366 — x.aladdin.vn</div>
+  <div>SÂN SAU XÂY SỬA NHÀ · TRỌN ĐỜI</div>
+</footer>
+
+<script>
+function toggleTheme(){ 
+  var d=document.documentElement; d.classList.toggle('light'); 
+  var b=document.getElementById('themeBtn'); 
+  var isLight=d.classList.contains('light'); 
+  b.textContent = isLight ? '◑ Tối' : '◐ Sáng'; 
+  try{ localStorage.setItem('aladdin-theme', isLight ? 'light' : 'dark'); }catch(e){}
+}
+(function(){ try{ if(localStorage.getItem('aladdin-theme')==='light'){ document.documentElement.classList.add('light'); var b=document.getElementById('themeBtn'); if(b) b.textContent='◑ Tối'; } }catch(e){} })();
+function toggleNewsHistory(){ var h=document.getElementById('news-history'); h.style.display= h.style.display==='none' ? 'block' : 'none'; }
+function escHtml(s){ var d=document.createElement('div'); d.textContent=s||''; return d.innerHTML; }
+function loadNews(){
+  fetch('news.json').then(function(r){ return r.json(); }).then(function(data){
+    var upd=document.getElementById('news-updated');
+    if(upd) upd.textContent=(data.updated||'')+' · Nguồn: VnExpress BĐS + Cafef (RSS)';
+    var box=document.getElementById('news-live-container');
+    if(!data.items || !data.items.length){ box.innerHTML='<div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Chưa có tin cập nhật.</div>'; return; }
+    box.innerHTML=data.items.map(function(it){
+      // Badge "MỚI" nếu tin trong 24h
+      var ts = it.time.split('/'); var dtNow = new Date(); var dtItem = new Date(ts[2], parseInt(ts[1])-1, ts[0]); var isNew = dtNow - dtItem <= 86400000; var newBadge = isNew ? '<span class="nl-badge">MỚI</span>' : '';
+      return '<div class="post-card" style="padding:24px 20px;">'
+        +'<div style="display:flex;align-items:flex-start;gap:12px;">'
+        +'<span style="font-size:1.3rem;">📰</span><div>'
+        +'<div class="nl-title">'+escHtml(it.title)+'</div>'
+        +'<div class="nl-meta">'+newBadge+'<span style="color:#666;margin-left:4px;">'+escHtml(it.time)+'</span> · <a href="'+escHtml(it.link)+'" target="_blank" rel="noopener noreferrer">Nguồn ↗</a></div>'
+        +'<div class="nl-sum">'+escHtml(it.summary)+'</div>'
+        +'<div class="nl-act" style="background:rgba(34,139,34,.12);border-left:3px solid #228b22;color:#228b22;">'+escHtml(it.action)+'</div>'
+        +'</div></div></div>';
+    }).join('');
+    var hbox=document.getElementById('news-history-container');
+    if(hbox){
+      if(data.history && data.history.length){
+        hbox.innerHTML=data.history.map(function(h){
+          return '<div class="nl-box" style="padding:12px 16px;font-size:.85rem;">'
+            +'<div style="font-weight:600;">'+escHtml(h.time)+': '+escHtml(h.title)+'</div>'
+            +'<div class="nl-meta" style="margin-top:4px;">'+escHtml(h.action)+'</div></div>';
+        }).join('');
+      } else {
+        hbox.innerHTML='<div class="nl-box" style="padding:12px 16px;font-size:.85rem;color:var(--ink-2);">Chưa có lịch sử — bản tin đầu tiên từ 12/09/2026.</div>';
+      }
+    }
+  }).catch(function(e){
+    var box=document.getElementById('news-live-container');
+    if(box) box.innerHTML='<div style="padding:16px;background:#111;border:1px solid #2a2a2c;border-radius:8px;color:#b91c1c;font-size:.85rem;">Lỗi tải tin thật: '+escHtml(e.message)+'</div>';
+  });
+}
+setInterval(loadNews, 1800000); loadNews();
+function loadPagePosts(){
+  fetch('page-posts.json').then(function(r){ return r.json(); }).then(function(data){
+    var upd=document.getElementById('pp-updated'); if(upd) upd.textContent=data.updated||'';
+    var box=document.getElementById('page-posts-container');
+    if(!data.items || !data.items.length){ box.innerHTML='<div class="post-card" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Chưa có bài fanpage.</div>'; return; }
+    box.innerHTML=data.items.map(function(it){
+      var img = it.image ? '<img src="'+escHtml(it.image)+'" alt="'+escHtml(it.title)+'" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">' : '';
+      var steps = (it.steps && it.steps.length) ? '<ul style="margin:8px 0 0;padding-left:18px;font-size:.82rem;color:#86868b;line-height:1.7;">'+it.steps.map(function(s){return '<li>'+escHtml(s)+'</li>';}).join('')+'</ul>' : '';
+      var body = it.body ? '<div style="font-size:.85rem;color:#c7c7cc;line-height:1.75;margin-top:10px;">'+escHtml(it.body).replace(/([.!?])\s+/g,'$1<br>').replace(/\n+/g,'<br>')+'</div>' : '';
+      return '<article class="post-card" style="padding:24px;display:flex;flex-direction:column;">'
+        + img
+        + '<div style="font-family:var(--mono);font-size:.68rem;color:#fbbf24;margin-bottom:6px;">📄 '+escHtml(it.page_name||it.page)+' · '+escHtml(it.ts||'')+'</div>'
+        + '<h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;line-height:1.4;">'+escHtml(it.title)+'</h3>'
+        + (it.hook ? '<p style="font-size:.85rem;color:#86868b;font-style:italic;margin-bottom:4px;">'+escHtml(it.hook)+'</p>' : '')
+        + body + steps
+        + '<div style="margin-top:auto;padding-top:14px;"><a href="'+escHtml(it.post_url)+'" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.78rem;text-decoration:none;">📘 XEM BÀI TRÊN FACEBOOK</a></div>'
+        + '</article>';
+    }).join('');
+  }).catch(function(e){
+    var box=document.getElementById('page-posts-container');
+    if(box) box.innerHTML='<div class="post-card" style="padding:16px;color:#b91c1c;font-size:.85rem;">Lỗi tải bài fanpage: '+escHtml(e.message)+'</div>';
+  });
+}
+loadPagePosts();
+function calcBrokerFee(){ var gia=document.getElementById('bf-gia').value||0; var loai=document.getElementById('bf-loai').value||'ban'; var hg=0; if(loai==='ban' || loai==='dat'){ hg=parseFloat(gia)*0.03; } else { hg=parseFloat(gia)*0.08; } var res=document.getElementById('bf-ketqua'); if(res) res.innerHTML='<b>Hoa hồng: </b>'+(hg/1e3).toLocaleString()+' triệu VNĐ'; }
+function calcProfit(){ var dt=parseFloat(document.getElementById('pn-chiphi').value||0); var xx=parseFloat(document.getElementById('pn-chiphixu').value||0); var gb=parseFloat(document.getElementById('pn-giaban').value||0); var n=gb-(dt+xx); var l=xx*0.15+dt*0.02; var r=n-l; var res=document.getElementById('pn-ketqua'); if(res) res.innerHTML='<b>Nhận nghỉ ngạng dự kiến:</b> '+(r/1e3).toLocaleString()+' triệu VNĐ · Chi phí vốn: '+(l/1e3).toLocaleString()+' triệu'; }
+function calcArea(){ var x=parseFloat(document.getElementById('ta-x').value||0); var y=parseFloat(document.getElementById('ta-y').value||0); var h=parseFloat(document.getElementById('ta-h').value||0); var dt=x*y; var vol=x*y*h; var res=document.getElementById('ta-ketqua'); if(res) res.innerHTML='<b>Diện tích sàn: </b>'+dt.toLocaleString()+' m²'+(h>0?' · Thể tích: '+vol.toLocaleString()+' m³':'')+' · Diện tích xây dựng: ~'+(dt*0.8).toLocaleString()+' m²'; }
+// CÔNG CỤ THẬT
+function tinhNhanh(){ var d=document.getElementById('tinh-dt')?document.getElementById('tinh-dt').value:0; var t=document.getElementById('tinh-tang')?document.getElementById('tinh-tang').value:1; var loai=document.getElementById('tinh-loai')?document.getElementById('tinh-loai').value:'xay_moi'; var vung=document.getElementById('tinh-vung')?document.getElementById('tinh-vung').value:'HN'; var gia=loai==='xay_moi'?15:loai==='sua'?8:loai==='son'?1.5:1; var heSo=vung==='HN'?1:vung==='HCM'?1.05:vung==='DN'?0.95:0.9; var tong=Math.round(parseFloat(d||0)*parseFloat(t||1)*gia*heSo/1e6); if(isNaN(tong)){alert('Vui lòng nhập diện tích');return;} var res=document.getElementById('tinh-ketqua'); if(res)res.innerHTML='<b>Kết quả ước tính:</b> '+tong.toLocaleString()+' Triệu VNĐ (tham khảo — cần khảo sát thực tế).'; }
+function checklistThat(){ var c=document.querySelectorAll('input[name="cl"]').length; var ok=document.querySelectorAll('input[name="cl"]:checked').length; var msg=ok===0?'Chưa chọn mục nào — chọn các mục bạn quan tâm.':ok<c?'Còn '+(c-ok)+' mục chưa chọn — tiếp tục kiểm tra.':'Đã hoàn thành checklist! Nên khảo sát chuyên gia trước khi đặt cọc.'; var res=document.getElementById('cl-ketqua'); if(res)res.textContent=msg; }
+function quyTrinhThat(){ var loai=document.getElementById('qt-loai')?document.getElementById('qt-loai').value:''; var map={'Xây mới':'Bước 1: Chuẩn bị hồ sơ + xin phép → Bước 2: Thiết kế bản vẽ → Bước 3: Chọn thầu → Bước 4: Thi công + giám sát → Bước 5: Nghiệm thu bàn giao. Chi phí: 13,5–19,5 triệu/m². Thời gian: 4–8 tháng.','Sửa nhẹ':'Bước 1: Khảo sát hiện trạng → Bước 2: Lên phương án sửa → Bước 3: Báo giá chi tiết → Bước 4: Thi công 1–3 tuần. Chi phí: 1,5–3 triệu/m².','Sửa lớn':'Bước 1: Phá dỡ + kiểm đếm kết cấu → Bước 2: Gia cố móng/dầm → Bước 3: Xây mới phần thay đổi → Bước 4: Hoàn thiện. Chi phí: 8–15 triệu/m². Thời gian: 2–4 tháng.','Chống thấm':'Bước 1: Tìm nguồn thấm → Bước 2: Xử lý lớp chống thấm → Bước 3: Sơn hoàn thiện. Chi phí: 1–2 triệu/m² sân thượng. Thời gian: 3–7 ngày.','Biệt thự':'Bước 1: Quy hoạch sân vườn → Bước 2: Thiết kế kiến trúc → Bước 3: Thi công phần thô + hoàn thiện cao cấp. Chi phí: 19,5 triệu/m² trở lên. Thời gian: 6–12 tháng.'}; var msg=map[loai]||'Quy trình '+(loai||'tình huống')+': (1) Nhận mô tả khách → (2) Phân loại → (3) Checklist từng bước + chi phí + thời gian. Đang phát triển chi tiết theo từng ca thực tế.'; var res=document.getElementById('qt-ketqua'); if(res)res.innerHTML='<b>Quy trình '+(loai||'tình huống')+'</b><br>'+msg; }
+// CÔNG CỤ THÊM — hoạt động thật
+function tinhVatLieu(){ var dt=document.getElementById('vl-dt')?document.getElementById('vl-dt').value:0; var tang=document.getElementById('vl-tang')?document.getElementById('vl-tang').value:4; var loai=document.getElementById('vl-loai')?document.getElementById('vl-loai').value:'nha'; var s=parseFloat(dt||0); var t=parseFloat(tang||4); var heSo=loai==='bietthu'?1.4:loai==='sua'?0.6:1; var g=Math.round(s*t*52*heSo/1000); var x=Math.round(s*t*2.8*heSo); var c=Math.round(s*t*1.2*heSo); var d=Math.round(s*t*0.05*heSo); var res=document.getElementById('vl-ketqua'); if(res)res.innerHTML='<b>Vật liệu ước tính (tham khảo):</b><br>• Gạch: <b>'+g.toLocaleString()+' viên</b> · Xi măng: <b>'+x.toLocaleString()+' bao</b> (50kg) · Cát: <b>'+c.toLocaleString()+' m³</b> · Đá: <b>'+d.toLocaleString()+' m³</b><br><span style="font-size:.82rem;color:#86868b">Diện tích '+s+'m² × '+t+' tầng · loại '+loai+'</span>'; }
+function tinhSuaHangMuc(){ var loai=document.getElementById('hm-loai')?document.getElementById('hm-loai').value:'wc'; var dt=document.getElementById('hm-dt')?document.getElementById('hm-dt').value:5; var s=parseFloat(dt||5); var map={'wc':['Sửa WC (thay bồn, gạch, ống)', s*1.8+3, 'triệu'] ,'bep':['Sửa bếp (tủ, bồn rửa, bếp, hút)', s*2.2+2.5, 'triệu'],'mai':['Sửa mái / mái tôn', s*1.2+8, 'triệu'],'san':['Sửa sàn (lát gạch/gỗ)', s*1.5+1, 'triệu'],'chong-tham':['Chống thấm', s*1.2+2, 'triệu']}; var r=map[loai]||['Hạng mục',s*1.5,'triệu']; var res=document.getElementById('hm-ketqua'); if(res)res.innerHTML='<b>'+r[0]+'</b> — ước tính <b>'+Math.round(r[1]*10)/10+' '+r[2]+'</b> (diện tích/số lượng '+s+').';}
+function tinhThoiGian(){ var loai=document.getElementById('tg-loai')?document.getElementById('tg-loai').value:'xay'; var dt=document.getElementById('tg-dt')?document.getElementById('tg-dt').value:60; var s=parseFloat(dt||60); var map={'xay':'4–8 tháng (nhà phố ~'+Math.round(s/60)+' tầng)','sua-nhe':'1–3 tuần','sua-lon':'2–4 tháng','chong-tham':'3–10 ngày','biet-thu':'6–12 tháng'}; var msg=map[loai]||'Thời gian phụ thuộc nhiều yếu tố — cần khảo sát thực tế.'; var res=document.getElementById('tg-ketqua'); if(res)res.innerHTML='<b>Thời gian ước tính:</b> '+msg+' · diện tích nhập '+s+' m²';}
+</script>
+
+<!-- ===== ĐO LƯỜNG NGƯỜI DÙNG + THÓI QUEN ===== -->
+<script>
+(function(){
+  // Tạo fingerprint đơn giản cho phiên người dùng (không lưu dữ liệu cá nhân)
+  var sessionId = 'user_' + Math.random().toString(36).slice(2) + '_' + Date.now();
+  var habits = JSON.parse(localStorage.getItem('aladdin-user-habits') || 'null') || {
+    visits: 0, firstVisit: new Date().toISOString(), lastVisit: '', toolsUsed: [], sectionsVisited: [],
+    formSubmissions: 0, preferredTools: [], timeOnPage: 0, pagesViewed: 1
+  };
+  habits.visits = (habits.visits || 0) + 1;
+  habits.lastVisit = new Date().toISOString();
+  habits.timeOnPage += 5; // ước tính thêm 5 giây mỗi lần tải
+
+  // Ghi nhận công cụ đã dùng (theo click event)
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('button, a');
+    if(!btn) return;
+    var toolName = '';
+    if(btn.textContent.includes('TÍNH')) toolName = 'tinh-toan';
+    else if(btn.textContent.includes('Checklist')) toolName = 'checklist';
+    else if(btn.textContent.includes('Quy trình')) toolName = 'quy-trinh';
+    else if(btn.textContent.includes('Vật liệu')) toolName = 'vat-lieu';
+    else if(btn.textContent.includes('Sửa')) toolName = 'sua-nha';
+    else if(btn.textContent.includes('Thời gian')) toolName = 'thoi-gian';
+    else toolName = btn.textContent.trim().slice(0, 20);
+    if(toolName && !habits.toolsUsed.includes(toolName)){
+      habits.toolsUsed.push(toolName);
+      habits.preferredTools = habits.toolsUsed.slice(-3);
+    }
+    localStorage.setItem('aladdin-user-habits', JSON.stringify(habits));
+  }, true);
+
+  // Ghi nhận form gửi liên hệ
+  document.querySelectorAll('form').forEach(function(form){
+    form.addEventListener('submit', function(){
+      habits.formSubmissions = (habits.formSubmissions || 0) + 1;
+      localStorage.setItem('aladdin-user-habits', JSON.stringify(habits));
+    });
+  });
+
+  // Ghi nhận phần đã xem (scroll tracking đơn giản)
+  var sections = document.querySelectorAll('section[id]');
+  sections.forEach(function(sec){
+    sec.addEventListener('mouseenter', function(){
+      var secName = sec.getAttribute('id');
+      if(secName && !habits.sectionsVisited.includes(secName)){
+        habits.sectionsVisited.push(secName);
+        localStorage.setItem('aladdin-user-habits', JSON.stringify(habits));
+      }
+    });
+  });
+
+  // Ghi thói quen ngay khi tải trang
+  localStorage.setItem('aladdin-user-habits', JSON.stringify(habits));
+  console.log('%c[Aladdin Tracking] Người dùng: ' + sessionId.slice(0, 12), 'color:#f59e0b;font-size:11px');
+})();
+</script>
+
+<!-- ===== LỜI CHÀO ĐỘNG — cà nhân hóa ấm áp (không cảm giác bị theo dõi) ===== -->
+<script>
+(function(){
+  try{
+    var h = JSON.parse(localStorage.getItem('aladdin-user-habits')||'null');
+    var el = document.getElementById('chao-text');
+    if(!el || !h) return;
+    var visits = h.visits||1;
+    var tools = (h.preferredTools||h.toolsUsed||[]);
+    var secs = (h.sectionsVisited||[]);
+    var formCount = h.formSubmissions||0;
+
+    // Tiếng Việt ấm áp, đồng cảm — "mình" thay vì "hệ thống"
+    if(visits >= 3 && tools.length >= 2){
+      el.innerHTML = '💛 Chào bạn — mình thấy bạn đã dùng <b>' + tools.slice(-2).join(' · ') + '</b>. Mình hiểu bạn đang tìm cách làm <b>nhà HN</b> hoặc giải nỗi đau xây sửa. Để mình chia sẻ đúng điều bạn cần, không phải bán — mà là <b>chỗ dựa</b> cho bạn.';
+    } else if(visits >= 2 && formCount > 0){
+      el.innerHTML = '💛 Bạn đã gửi liên hệ — cảm ơn bạn tin. Mình (Hải & Cộng sự) là chỗ dựa xây sửa cho môi giới HN. Muốn xem <b>quy trình thi công thật</b> không? Không vội, mình ở đây.';
+    } else if(tools.length > 0){
+      el.innerHTML = '💛 Bạn dùng <b>' + tools.slice(-1)[0] + '</b> — mình thấy bạn đang tính toán kỹ. Đừng lo, mình không muốn bán gì. Chỉ muốn bạn có <b>đúng số liệu</b> trước khi quyết định xây/sửa nhà.';
+    } else {
+      el.innerHTML = '💛 Chào bạn — mình là Hải & Cộng sự. Mỗi lần bạn dùng công cụ, mình lại hiểu thêm nỗi đau bạn đang giải. Hãy bắt đầu từ <b>Tính chi phí</b> hoặc <b>Quy trình thi công</b> — không vội, không ép.';
+    }
+    el.style.opacity = '1';
+  }catch(e){ /* im lặng nếu chưa có dữ liệu */ }
+})();
+</script>

@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Kiểm tra quy hoạch theo tỉnh — X.aladDin.vn"
+description: "Danh sách 12 trang kiểm tra quy hoạch theo tỉnh cho chủ nhà — x.aladdin.vn"
+---
+
+<main style="max-width:1100px;margin:0 auto;padding:48px 24px 60px;">
+  <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;margin-bottom:12px;">🗺️ Kiểm tra quy hoạch theo tỉnh</h1>
+  <p style="color:#86868b;line-height:1.6;margin-bottom:32px;max-width:720px;">Chọn tỉnh/thành để xem trang Facebook kiểm tra quy hoạch. Trước khi xây hoặc sửa nhà, hãy kiểm tra quy hoạch của thửa đất.</p>
+
+  <ul style="list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;">
+    {% for p in site.data['quy-hoach'] %}
+    <li>
+      <a href="https://www.facebook.com/{{ p.fb_id }}" target="_blank" rel="noopener noreferrer" style="display:block;padding:18px 20px;background:#111;border:1px solid #2a2a2c;border-radius:14px;color:#f5f5f7;text-decoration:none;font-weight:700;">
+        🗺️ Quy hoạch {{ p.ten }} <span style="display:block;font-size:.78rem;color:#86868b;font-weight:400;margin-top:4px;">Mở trang Facebook ↗</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <section style="margin-top:48px;padding:24px;background:#111;border:1px solid #2a2a2c;border-radius:16px;">
+    <h2 style="font-size:1.1rem;font-weight:800;margin-bottom:14px;">Liên hệ</h2>
+    <ul style="list-style:none;padding:0;line-height:2;">
+      <li>📞 <a href="tel:0983601366" style="color:#f59e0b;">0983.601.366</a></li>
+      <li>💬 Zalo: <a href="https://zalo.me/0983601366" target="_blank" rel="noopener noreferrer" style="color:#f59e0b;">https://zalo.me/0983601366</a></li>
+      <li>▶️ YouTube: <a href="https://www.youtube.com/@NguyenCaoHaiChannel" target="_blank" rel="noopener noreferrer" style="color:#f59e0b;">Nguyen Cao Hai Channel</a></li>
+      <li>📘 Facebook: <a href="https://www.facebook.com/NguyenCaoHaiVN" target="_blank" rel="noopener noreferrer" style="color:#f59e0b;">NguyenCaoHaiVN</a></li>
+      <li>👥 Group: <a href="https://www.facebook.com/groups/NguyenCaoHai" target="_blank" rel="noopener noreferrer" style="color:#f59e0b;">NguyenCaoHai</a></li>
+    </ul>
+  </section>
+</main>

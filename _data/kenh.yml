@@ -1,0 +1,34 @@
+# Kênh kết nối — nguồn duy nhất cho header/footer (mảnh m3)
+# Mọi link trong _includes/header.html & footer.html đọc từ file này.
+
+ten: "Nguyễn Cao Hải"
+mau_tu: "Hải & Cộng sự"
+dien_thoai: "0983.601.366"
+dien_thoai_tel: "0983601366"
+email: "nch@aladdin.vn"
+
+kênh:
+  youtube: "https://www.youtube.com/@NguyenCaoHaiChannel"
+  facebook: "https://www.facebook.com/NguyenCaoHaiVN"
+  group: "https://www.facebook.com/groups/NguyenCaoHai"
+  zalo: "https://zalo.me/0983601366"
+  dien_thoai: "tel:0983601366"
+
+form:
+  gio_thieu_khach: "https://docs.google.com/forms/d/e/1FAIpQLSfN74cicm1qQWxBBi1FIJIo6UNq14SFKQOxRKGqbSXn0OP16g/viewform"
+  gop_y: "https://docs.google.com/forms/d/e/1FAIpQLSfWTfpkI_9LAYmDVczcdEMEA0zxB5zvEMd54NloBj_11Vi7GA/viewform"
+  # Chưa có form đăng ký riêng cho chủ nhà
+  dang_ky_chu_nha: null  # "Form đăng ký chủ nhà — cần tạo"
+
+# Menu điều hướng — chỉ dùng đường dẫn có thật (đã kiểm tra bằng ls)
+menu:
+  - ten: "Trang chủ"
+    link: "/"
+  - ten: "Xây nhà HN"
+    link: ""            # Chưa có page riêng; ghi Giả định (không bịa link)
+  - ten: "Quy hoạch"
+    link: "/quy-hoach/"
+  - ten: "Cẩm nang"
+    link: "/#camnang"
+  - ten: "Liên hệ"
+    link: "/lien-he"

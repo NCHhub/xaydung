@@ -90,3 +90,10 @@ xaydung/
 
 - Điện thoại: **0983.601.366**
 - Email: nch@aladdin.vn
+
+## Trang mới (nhánh feat/hub-tich-hop)
+
+- Chi phí xây nhà Hà Nội: /chi-phi-xay-nha/
+- 5 sai lầm mất tiền khi xây nhà: /sai-lam-mat-tien/
+- Kiểm tra pháp lý trước khi xây: /kiem-tra-phap-ly/
+- Dự án thực tế (khung, chờ số liệu thật): /du-an-thuc-te/

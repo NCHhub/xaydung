@@ -21,3 +21,5 @@ Hải và Cộng sự · x.aladin.vn
 Xem video:
 
 [▶️ Xem video trên Facebook](https://www.facebook.com/reel/1711893047304319/)
+
+[▶️ Xem video trên YouTube](https://youtube.com/shorts/aIaWHYChX_c)

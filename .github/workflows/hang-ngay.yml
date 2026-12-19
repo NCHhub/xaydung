@@ -81,7 +81,7 @@ jobs:
       - name: Cập nhật bài mới từ fanpage (Graph API, cần secret FB_PAGE_TOKEN)
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          FB_PAGES: ${{ secrets.FB_PAGES }}
+          FB_PAGE_TOKENS: ${{ secrets.FB_PAGE_TOKENS }}
         run: |
           python3 tools/fb-page-updater.py || echo "⚠ fb-page-updater lỗi (bỏ qua)"
 

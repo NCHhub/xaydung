@@ -13,8 +13,9 @@ OUT_FILE = ROOT / "page-posts.json"
 
 # page_key:page_id:page_name — đổi được bằng env FB_PAGES
 DEFAULT_PAGES = [
-    ("P1", "61553921241784", "Nguyễn Cao Hải"),
-    ("P2", "61584008876909", "KTS Nguyễn Cao Hải và Cộng sự"),
+    ("P1", "154574347747721", "Nguyễn Cao Hải"),
+    ("P2", "942385972284848", "KTS Nguyễn Cao Hải và Cộng sự"),
+    ("P3", "164516206749298", "25 năm Xây nhà trọn gói Hà Nội"),
 ]
 MAX_KEEP = 30
 
@@ -65,10 +66,24 @@ def fetch_page(token, page_id, page_key, page_name):
     return out
 
 
+def token_map(default_token):
+    """FB_PAGE_TOKENS = JSON {"P1":"EAA...","P2":"...","P3":"..."}; không có thì dùng FB_PAGE_TOKEN cho mọi page."""
+    raw = (os.environ.get("FB_PAGE_TOKENS") or "").strip()
+    if raw:
+        try:
+            data = json.loads(raw)
+            if isinstance(data, dict):
+                return {k.upper(): v for k, v in data.items() if v}
+        except Exception as e:
+            print(f"⚠ FB_PAGE_TOKENS không phải JSON hợp lệ: {e}", file=sys.stderr)
+    return {k: default_token for k, _, _ in pages_from_env()} if default_token else {}
+
+
 def main():
-    token = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
-    if not token:
-        print("⚠ Thiếu secret FB_PAGE_TOKEN — giữ nguyên page-posts.json (bỏ qua).", file=sys.stderr)
+    default_token = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+    tokens = token_map(default_token)
+    if not tokens:
+        print("⚠ Thiếu secret FB_PAGE_TOKEN / FB_PAGE_TOKENS — giữ nguyên page-posts.json (bỏ qua).", file=sys.stderr)
         return 0
     try:
         old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
@@ -79,6 +94,10 @@ def main():
     seen_title = {(i.get("title") or "").strip().lower() for i in old_items}
     fresh = []
     for key, pid, name in pages_from_env():
+        token = tokens.get(key)
+        if not token:
+            print(f"⚠ Thiếu token cho {key} — bỏ qua page này.", file=sys.stderr)
+            continue
         try:
             for it in fetch_page(token, pid, key, name):
                 if it["post_url"] in seen_url or it["title"].strip().lower() in seen_title:

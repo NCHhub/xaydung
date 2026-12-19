@@ -435,11 +435,108 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
   <section class="hero-card" aria-label="Giới thiệu">
     <h1>Xây sửa nhà nội thành Hà Nội <span class="line-2">Đơn giản. Hiệu quả.</span></h1>
     <p class="lead">Một đội thợ. Một đầu mối. Không trung gian. Anh chị chỉ cần đặt lịch, phần còn lại chúng tôi lo.</p>
-    <p class="cta-row"><a class="cli-btn" href="https://zalo.me/0983601366">Đặt lịch khảo sát</a></p>
-    <p class="ghi-chu">Công trình thật sẽ được cập nhật</p>
+    <p class="cta-row"><a class="cli-btn" href="/landing-noi-thanh.html#lien-he">Đặt lịch khảo sát</a></p>
+    <p class="ghi-chu">Tin mới nhất · Video mới nhất · Bài fanpage mới nhất — ngay bên dưới</p>
   </section>
 </div>
 
+
+<!-- TIN TỨC HÀ NỘI — CẬP NHẬT THẬT (dữ liệu news.json từ RSS VnExpress BĐS) -->
+<div id="buoi-chao" style="max-width:1100px;margin:0 auto;padding:16px 24px;font-family:var(--mono);font-size:.82rem;color:#fbbf24;letter-spacing:.02em;opacity:.95;border-bottom:1px solid rgba(245,158,11,.2);background:linear-gradient(90deg, rgba(245,158,11,.06), transparent);"><span id="chao-text">💛 Chào bạn — mình là Hải & Cộng sự. Mỗi lần bạn dùng công cụ này, mình lại hiểu thêm về nỗi đau bạn đang giải. Để mình chia sẻ đúng điều bạn cần.</span></div>
+<section class="post-section" id="news-live" aria-label="Tin tức thị trường BĐS Hà Nội cập nhật theo giờ">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;">
+    <h2 style="margin:0;font-size:1.4rem;font-weight:800;">📢 TIN TỨC HÀ NỘI — CẬP NHẬT THẬT</h2>
+    <button onclick="toggleNewsHistory()" style="padding:6px 12px;border-radius:8px;border:1px solid #2a2a2c;background:#111;color:#f5f5f7;font-size:.75rem;cursor:pointer;">🔍 Xem lịch sử</button>
+  </div>
+  <div style="font-size:.75rem;color:#86868b;margin-bottom:12px;font-family:var(--mono);">⏱ Cập nhật: <span id="news-updated">đang tải…</span> · Nguồn: VnExpress BĐS (link gốc từng tin)</div>
+  <div id="news-live-container" style="display:flex;flex-direction:column;gap:14px;">
+    <div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải tin thật…</div>
+  </div>
+  <div id="news-history" style="display:none;margin-top:24px;padding:16px 0;border-top:1px solid #2a2a2c;">
+    <h3 style="margin-bottom:16px;color:#b91c1c;">📚 LỊCH SỬ TIN TỨC</h3>
+    <div id="news-history-container" style="display:flex;flex-direction:column;gap:10px;"></div>
+  </div>
+</section>
+
+<!-- VIDEO & BÀI VIẾT TỪ YOUTUBE / FACEBOOK (nguồn thật: kênh Nguyen Cao Hai Channel + page NguyenCaoHaiVN) -->
+<section class="post-section" id="videos-blogs" aria-label="Video và bài viết từ YouTube - Facebook">
+  <h2 style="margin-bottom:24px;text-align:center;">📺 VIDEO & BÀI VIẾT MỚI — CHO MÔI GIỚI THỔ CƯ</h2>
+  <div class="tools-grid">
+    <!-- Video 1 (thật): Thổ cư miễn phí -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1">
+        <img src="https://i.ytimg.com/vi/x82yU__dIak/hqdefault.jpg" alt="Video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🏡 "Hướng dẫn Lên thổ cư miễn phí 100% — Luật đất đai 2026 (P1)"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — chia sẻ đúng quy định Luật Đất đai 2026, môi giới dùng làm tư liệu tư vấn khách mua đất.</p>
+      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 2 (thật): 1/500 an toàn -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không">
+        <img src="https://i.ytimg.com/vi/mtvUKaO2i80/hqdefault.jpg" alt="Video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🔎 "Mua bán BĐS có 1/500 — An toàn rồi còn rủi ro Lừa không?"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới kiểm tra nhanh rủi ro thửa đất trước khi tư vấn khách đặt cọc.</p>
+      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 3 (thật): BDS đóng băng hay cơ hội -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" aria-label="Xem video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán">
+        <img src="https://i.ytimg.com/vi/NUhfK76j224/hqdefault.jpg" alt="Video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">📉 "BĐS Thật sự Đóng băng Sập? — Vua tiền mặt · Mua bán"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — góc nhìn thị trường thật để môi giới trả lời khách đang phân vân.</p>
+      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+    
+    <!-- Video 4 (thật): Xây sửa nhà Hà Nội — SÂN SAU -->
+    <article class="post-card" style="padding:24px;">
+      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo">
+        <img src="https://i.ytimg.com/vi/qZOuKNctIQ0/hqdefault.jpg" alt="Video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
+      </a>
+      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🎥 "Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó — Hải và Cộng sự lo"</h3>
+      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới có thêm nguồn thu nhập từ nhu cầu xây sửa nhà của chính khách hàng mình.</p>
+      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
+    </article>
+  </div>
+
+  <!-- Video FACEBOOK thật đã đăng trên page NguyenCaoHaiVN -->
+  <div class="post-card" style="padding:24px;margin-top:16px;">
+    <h3 style="margin-bottom:12px;color:#f59e0b;">📹 VIDEO ĐÃ ĐĂNG TRÊN FACEBOOK (page Nguyễn Cao Hải)</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/1708788557913479" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "Sửa nhẹ 2m² = 5 triệu — Tủ giày thành phòng bí mật"</a>
+      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/942941438867093" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "5 thói quen được yêu mến — Người được yêu mến nhất làm gì khác biệt?"</a>
+      <a href="https://www.facebook.com/NguyenCaoHaiVN" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">↗ Xem trang Facebook</a>
+    </div>
+  </div>
+  <div style="margin-top:24px;padding:16px;background:#f8f8f8;border:1px solid #ddd;border-radius:12px;">
+    <h3 style="margin-bottom:10px;color:#111;font-size:1.05rem;">📸 CÔNG TRÌNH THẬT — ĐÃ KIỂM CHỨNG</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" target="_blank"><img src="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" alt="Biên bản khảo sát" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+      <a href="/assets/img/cong-trinh/tien-do-thi-cong.jpg" target="_blank"><img src="/assets/img/cong-trinh/tien-do-thi-cong.jpg" alt="Tiến độ thi công" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+      <a href="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" target="_blank"><img src="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" alt="Trải bạt vệ sinh" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
+    </div>
+    <h4 style="margin:14px 0 6px;color:#111;font-size:.95rem;">🎬 VIDEO CÔNG TRÌNH — XEM THỬ</h4>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="/assets/video-hooks/hook-cong-trinh-1.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 1 (30s)</a>
+      <a href="/assets/video-hooks/hook-cong-trinh-2.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 2 (30s)</a>
+      <a href="/assets/video-hooks/hook-cong-trinh-3.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 3 (30s)</a>
+    </div>
+    <p style="font-size:.8rem;color:#888;margin-top:10px;">Tư vấn miễn phí — ảnh/video là minh chứng thật từ công trình đã làm, không phải mẫu AI.</p>
+  </div>
+</section>
+
+<!-- BÀI ĐÃ ĐĂNG TRÊN FANPAGE XÂY NHÀ HÀ NỘI — đồng bộ tự động (page-posts.json) -->
+<section class="post-section" id="page-posts" aria-label="Bài viết đã đăng trên fanpage xây nhà Hà Nội">
+  <h2 style="margin-bottom:8px;text-align:center;">📝 BÀI VIẾT TRÊN FANPAGE XÂY NHÀ HÀ NỘI</h2>
+  <div style="text-align:center;font-size:.75rem;color:#86868b;margin-bottom:24px;font-family:var(--mono);">Đồng bộ tự động từ page Hải &amp; Cộng sự · Cập nhật: <span id="pp-updated">đang tải…</span></div>
+  <div id="page-posts-container" class="tools-grid">
+    <div class="post-card" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải bài fanpage…</div>
+  </div>
+</section>
 
 <section class="cong-trinh-that" aria-label="Công trình thật" style="max-width:1100px;margin:48px auto;padding:0 24px;">
   <h2 style="font-size:1.6rem;font-weight:700;margin-bottom:20px;">Công trình và quy trình đã thực hiện</h2>
@@ -616,103 +713,6 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
       </div>
     </div>
   </details>
-</section>
-
-<!-- VIDEO & BÀI VIẾT TỪ YOUTUBE / FACEBOOK (nguồn thật: kênh Nguyen Cao Hai Channel + page NguyenCaoHaiVN) -->
-<section class="post-section" id="videos-blogs" aria-label="Video và bài viết từ YouTube - Facebook">
-  <h2 style="margin-bottom:24px;text-align:center;">📺 VIDEO & BÀI VIẾT MỚI — CHO MÔI GIỚI THỔ CƯ</h2>
-  <div class="tools-grid">
-    <!-- Video 1 (thật): Thổ cư miễn phí -->
-    <article class="post-card" style="padding:24px;">
-      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1">
-        <img src="https://i.ytimg.com/vi/x82yU__dIak/hqdefault.jpg" alt="Video: Hướng dẫn Lên thổ cư miễn phí 100% Luật đất đai 2026 - Phần 1" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
-      </a>
-      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🏡 "Hướng dẫn Lên thổ cư miễn phí 100% — Luật đất đai 2026 (P1)"</h3>
-      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — chia sẻ đúng quy định Luật Đất đai 2026, môi giới dùng làm tư liệu tư vấn khách mua đất.</p>
-      <a href="https://www.youtube.com/watch?v=x82yU__dIak" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
-    </article>
-    
-    <!-- Video 2 (thật): 1/500 an toàn -->
-    <article class="post-card" style="padding:24px;">
-      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không">
-        <img src="https://i.ytimg.com/vi/mtvUKaO2i80/hqdefault.jpg" alt="Video: Mua bán BĐS có 1/500 An toàn rồi còn rủi ro Lừa không" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
-      </a>
-      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🔎 "Mua bán BĐS có 1/500 — An toàn rồi còn rủi ro Lừa không?"</h3>
-      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới kiểm tra nhanh rủi ro thửa đất trước khi tư vấn khách đặt cọc.</p>
-      <a href="https://www.youtube.com/watch?v=mtvUKaO2i80" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
-    </article>
-    
-    <!-- Video 3 (thật): BDS đóng băng hay cơ hội -->
-    <article class="post-card" style="padding:24px;">
-      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" aria-label="Xem video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán">
-        <img src="https://i.ytimg.com/vi/NUhfK76j224/hqdefault.jpg" alt="Video: BDS Thật sự Đóng băng Sập - Vua tiền mặt - Mua bán" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
-      </a>
-      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">📉 "BĐS Thật sự Đóng băng Sập? — Vua tiền mặt · Mua bán"</h3>
-      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — góc nhìn thị trường thật để môi giới trả lời khách đang phân vân.</p>
-      <a href="https://www.youtube.com/watch?v=NUhfK76j224" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
-    </article>
-    
-    <!-- Video 4 (thật): Xây sửa nhà Hà Nội — SÂN SAU -->
-    <article class="post-card" style="padding:24px;">
-      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" aria-label="Xem video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo">
-        <img src="https://i.ytimg.com/vi/qZOuKNctIQ0/hqdefault.jpg" alt="Video: Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó - Hải và Cộng sự lo" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:12px;border:1px solid #2a2a2c;">
-      </a>
-      <h3 style="margin-bottom:8px;color:#f59e0b;font-size:1rem;">🎥 "Bạn quên nguồn thu nhập này không? Xây sửa nhà Hà Nội khó — Hải và Cộng sự lo"</h3>
-      <p style="font-size:.85rem;color:#86868b;margin-bottom:12px;line-height:1.5;">Video chính thức trên kênh Nguyen Cao Hai Channel — môi giới có thêm nguồn thu nhập từ nhu cầu xây sửa nhà của chính khách hàng mình.</p>
-      <a href="https://www.youtube.com/watch?v=qZOuKNctIQ0" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 16px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">▶️ XEM TRÊN YOUTUBE</a>
-    </article>
-  </div>
-
-  <!-- Video FACEBOOK thật đã đăng trên page NguyenCaoHaiVN -->
-  <div class="post-card" style="padding:24px;margin-top:16px;">
-    <h3 style="margin-bottom:12px;color:#f59e0b;">📹 VIDEO ĐÃ ĐĂNG TRÊN FACEBOOK (page Nguyễn Cao Hải)</h3>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;">
-      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/1708788557913479" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "Sửa nhẹ 2m² = 5 triệu — Tủ giày thành phòng bí mật"</a>
-      <a href="https://www.facebook.com/NguyenCaoHaiVN/videos/942941438867093" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">📹 Video: "5 thói quen được yêu mến — Người được yêu mến nhất làm gì khác biệt?"</a>
-      <a href="https://www.facebook.com/NguyenCaoHaiVN" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 14px;border-radius:10px;background:#161616;color:#fff;border:1px solid #2a2a2c;font-size:.8rem;text-decoration:none;">↗ Xem trang Facebook</a>
-    </div>
-  </div>
-  <div style="margin-top:24px;padding:16px;background:#f8f8f8;border:1px solid #ddd;border-radius:12px;">
-    <h3 style="margin-bottom:10px;color:#111;font-size:1.05rem;">📸 CÔNG TRÌNH THẬT — ĐÃ KIỂM CHỨNG</h3>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;">
-      <a href="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" target="_blank"><img src="/assets/img/cong-trinh/bien-ban-khao-sat-ho-lien-ke.jpg" alt="Biên bản khảo sát" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
-      <a href="/assets/img/cong-trinh/tien-do-thi-cong.jpg" target="_blank"><img src="/assets/img/cong-trinh/tien-do-thi-cong.jpg" alt="Tiến độ thi công" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
-      <a href="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" target="_blank"><img src="/assets/img/cong-trinh/trai-bat-ve-sinh-2.jpg" alt="Trải bạt vệ sinh" style="width:160px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #ddd;"></a>
-    </div>
-    <h4 style="margin:14px 0 6px;color:#111;font-size:.95rem;">🎬 VIDEO CÔNG TRÌNH — XEM THỬ</h4>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;">
-      <a href="/assets/video-hooks/hook-cong-trinh-1.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 1 (30s)</a>
-      <a href="/assets/video-hooks/hook-cong-trinh-2.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 2 (30s)</a>
-      <a href="/assets/video-hooks/hook-cong-trinh-3.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 3 (30s)</a>
-    </div>
-    <p style="font-size:.8rem;color:#888;margin-top:10px;">Tư vấn miễn phí — ảnh/video là minh chứng thật từ công trình đã làm, không phải mẫu AI.</p>
-  </div>
-</section>
-
-<!-- TIN TỨC HÀ NỘI — CẬP NHẬT THẬT (dữ liệu news.json từ RSS VnExpress BĐS) -->
-<div id="buoi-chao" style="max-width:1100px;margin:0 auto;padding:16px 24px;font-family:var(--mono);font-size:.82rem;color:#fbbf24;letter-spacing:.02em;opacity:.95;border-bottom:1px solid rgba(245,158,11,.2);background:linear-gradient(90deg, rgba(245,158,11,.06), transparent);"><span id="chao-text">💛 Chào bạn — mình là Hải & Cộng sự. Mỗi lần bạn dùng công cụ này, mình lại hiểu thêm về nỗi đau bạn đang giải. Để mình chia sẻ đúng điều bạn cần.</span></div>
-<section class="post-section" id="news-live" aria-label="Tin tức thị trường BĐS Hà Nội cập nhật theo giờ">
-  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;">
-    <h2 style="margin:0;font-size:1.4rem;font-weight:800;">📢 TIN TỨC HÀ NỘI — CẬP NHẬT THẬT</h2>
-    <button onclick="toggleNewsHistory()" style="padding:6px 12px;border-radius:8px;border:1px solid #2a2a2c;background:#111;color:#f5f5f7;font-size:.75rem;cursor:pointer;">🔍 Xem lịch sử</button>
-  </div>
-  <div style="font-size:.75rem;color:#86868b;margin-bottom:12px;font-family:var(--mono);">⏱ Cập nhật: <span id="news-updated">đang tải…</span> · Nguồn: VnExpress BĐS (link gốc từng tin)</div>
-  <div id="news-live-container" style="display:flex;flex-direction:column;gap:14px;">
-    <div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải tin thật…</div>
-  </div>
-  <div id="news-history" style="display:none;margin-top:24px;padding:16px 0;border-top:1px solid #2a2a2c;">
-    <h3 style="margin-bottom:16px;color:#b91c1c;">📚 LỊCH SỬ TIN TỨC</h3>
-    <div id="news-history-container" style="display:flex;flex-direction:column;gap:10px;"></div>
-  </div>
-</section>
-
-<!-- BÀI ĐÃ ĐĂNG TRÊN FANPAGE XÂY NHÀ HÀ NỘI — đồng bộ tự động (page-posts.json) -->
-<section class="post-section" id="page-posts" aria-label="Bài viết đã đăng trên fanpage xây nhà Hà Nội">
-  <h2 style="margin-bottom:8px;text-align:center;">📝 BÀI VIẾT TRÊN FANPAGE XÂY NHÀ HÀ NỘI</h2>
-  <div style="text-align:center;font-size:.75rem;color:#86868b;margin-bottom:24px;font-family:var(--mono);">Đồng bộ tự động từ page Hải &amp; Cộng sự · Cập nhật: <span id="pp-updated">đang tải…</span></div>
-  <div id="page-posts-container" class="tools-grid">
-    <div class="post-card" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải bài fanpage…</div>
-  </div>
 </section>
 
 <!-- CÔNG CỤ HÀNG NGÀY — DỄ DÀNG SỬ DỤNG -->

@@ -6,13 +6,13 @@ Nguồn: RSS VnExpress BĐS (+ fallback VnEconomy BĐS, Cafef BĐS)
 Quy tắc (LUẬT #11): KHÔNG bịa số/nhân vật — lấy title+link gốc + trích summary từ RSS.
 Hành động môi giới = template có căn cứ theo từ khóa (không hứa lợi nhuận).
 Chỉ commit khi có tin mới (tránh spam build GitHub Pages).
-Cron gợi ý: */30 * * * *  ~/empire/xaydung-site/tools/news-updater.py > /dev/null 2>&1
+# Chạy: python3 tools/news-updater.py  (từ repo root)
 """
 import json, os, re, subprocess, sys, datetime
 import urllib.request
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # ~/empire/xaydung-site
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repo root (tự tìm, không hardcode)
 NEWS_FILE = os.path.join(ROOT, "news.json")
 MAX_ITEMS = 3
 MAX_HISTORY = 6
@@ -101,7 +101,14 @@ def main():
         print("Không lấy được tin nào — giữ nguyên news.json", file=sys.stderr)
         return 0
     # Ưu tiên tin liên quan Hà Nội/thổ cư (score), sau đó mới theo ngày
-    items.sort(key=lambda x: (prefer_score(x["title"] + " " + x["summary"]), x["time"]), reverse=True)
+    # MỚI NHẤT LÊN ĐẦU (lỗi cũ: ưu tiên điểm từ khoá đứng trước ngày)
+    def _news_key(x):
+        try:
+            d = datetime.datetime.strptime(x["time"], "%d/%m/%Y")
+        except Exception:
+            d = datetime.datetime(1970, 1, 1)
+        return (d, prefer_score(x["title"] + " " + x["summary"]))
+    items.sort(key=_news_key, reverse=True)
     top = items[:MAX_ITEMS]
 
     old = {}

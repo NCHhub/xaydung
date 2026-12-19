@@ -1,0 +1,131 @@
+# ============================================================
+# hang-ngay.yml — CHẠY HẰNG NGÀY (07:00 giờ VN = 00:00 UTC)
+# 3 step độc lập, CHỈ commit khi có thay đổi thật.
+#
+# Lịch: cron `0 0 * * *` UTC (≈ 07:00 giờ Việt Nam UTC+7)
+# Trigger thêm: workflow_dispatch (chạy tay từ GitHub Actions)
+#
+# YÊU CẦU SECRET (đặt trong GitHub → Settings → Secrets and variables → Actions):
+#   INDEXNOW_KEY  — khoá hex 32 ký tự cho IndexNow (không bắt buộc;
+#                   thiếu thì step IndexNow in cảnh báo + exit 0, build vẫn xanh)
+#
+# GHI CHÚ: GITHUB_TOKEN (secret tự động của GitHub) dùng cho git push.
+#           Không cần thêm secret mới ngoài INDEXNOW_KEY.
+# ============================================================
+
+name: Hang ngay (hằng ngày web x.aladdin.vn)
+
+on:
+  schedule:
+    # 0 0 * * * UTC = 07:00 giờ Việt Nam (UTC+7)
+    - cron: "0 0 * * *"
+  workflow_dispatch: {}
+
+jobs:
+  # -----------------------------------------------------------
+  # STEP 1: Cập nhật tin thật (RSS BĐS → news.json)
+  # news-updater.py tự git add/commit/push khi có tin mới.
+  # GITHUB_TOKEN có sẵn trong env runner — push hoạt động.
+  # RSS bị chặn mạng → script in lỗi + exit 0 (KHÔNG fail build).
+  # -----------------------------------------------------------
+  cap-nhat-tin:
+    name: "1/4 Cập nhật tin thật (RSS → news.json)"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Clone repo
+        uses: actions/checkout@v4
+
+      - name: Cấu hình git user (để commit nội bộ hoạt động)
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Chạy news-updater (RSS + commit khi có tin mới)
+        run: |
+          python3 tools/news-updater.py
+          EXIT=$?
+          echo "news-updater exit: $EXIT"
+          # Không fail build dù RSS bị chặn — chỉ log
+          exit 0
+
+  # -----------------------------------------------------------
+  # STEP 2: IndexNow — gửi URL lên Bing/Seznam để index tự động.
+  # tools/indexnow.py:
+  #   - Đọc URL từ sitemap.xml (nếu có) hoặc fallback scan _blog/_portfolio/*.md + *.html
+  #   - Đọc khoá từ biến môi trường INDEXNOW_KEY (KHÔNG hardcode khoá)
+  #   - Thiếu khoá → in cảnh báo + exit 0 (KHÔNG làm đỏ build)
+  # HƯỚNG DẪN: Khoá là chuỗi hex, phải đặt tệp <khoá>.txt ở gốc site
+  #   và thêm secret INDEXNOW_KEY trong GitHub repo Settings.
+  # -----------------------------------------------------------
+  youtube-va-page:
+    name: "2/4 Video YouTube mới + bài fanpage mới (mới nhất lên đầu)"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    needs: cap-nhat-tin
+    steps:
+      - name: Clone repo
+        uses: actions/checkout@v4
+
+      - name: Cấu hình git user
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Cập nhật video YouTube mới nhất (RSS công khai)
+        run: |
+          python3 tools/youtube-updater.py || echo "⚠ youtube-updater lỗi (bỏ qua)"
+
+      - name: Cập nhật bài mới từ fanpage (Graph API, cần secret FB_PAGE_TOKEN)
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGES: ${{ secrets.FB_PAGES }}
+        run: |
+          python3 tools/fb-page-updater.py || echo "⚠ fb-page-updater lỗi (bỏ qua)"
+
+      - name: Đồng bộ thư viện page-posts (nếu có PAGE_POSTS_DIR)
+        env:
+          PAGE_POSTS_DIR: ${{ secrets.PAGE_POSTS_DIR }}
+        run: |
+          if [ -n "$PAGE_POSTS_DIR" ] && [ -d "$PAGE_POSTS_DIR" ]; then
+            python3 tools/sync-page-posts.py || echo "⚠ sync-page-posts lỗi (bỏ qua)"
+          else
+            echo "Bỏ qua sync-page-posts (không có thư viện local trên runner)."
+          fi
+
+  indexnow:
+    name: "3/4 IndexNow (gửi URL lên công cụ tìm kiếm)"
+    runs-on: ubuntu-latest
+    needs: cap-nhat-tin
+    steps:
+      - name: Clone repo
+        uses: actions/checkout@v4
+
+      - name: Chạy IndexNow (bỏ qua nếu thiếu khoá)
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          python3 tools/indexnow.py
+          # indexnow.py: thiếu khoá → cảnh báo + exit 0 (KHÔNG fail build)
+          exit 0
+
+  # -----------------------------------------------------------
+  # STEP 3: Kiểm tra sức khoẻ web (log, không fail build).
+  # web_status.py --json: quét URL quan trọng, in JSON.
+  # exit 1 nếu có URL lỗi → nhưng ta KHÔNG fail build (chỉ ghi log).
+  # -----------------------------------------------------------
+  kiem-soat-web:
+    name: "4/4 Kiểm tra sức khoẻ web (log, không fail build)"
+    runs-on: ubuntu-latest
+    needs: [cap-nhat-tin, youtube-va-page, indexnow]
+    steps:
+      - name: Clone repo
+        uses: actions/checkout@v4
+
+      - name: Chạy web_status.py (in JSON, ghi log)
+        run: |
+          python3 web_status.py --json 2>&1 || true
+          echo "web_status chạy xong — chỉ log, không fail build."
+          exit 0

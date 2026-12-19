@@ -5,9 +5,9 @@
 # Chạy TUẦN TỰ để tránh tranh chấp git push (mỗi script tự pull --rebase trước push).
 #
 # Cron: 0 8 * * *   và   30 19 * * *
-#   cd /home/diamond/empire/xaydung-site && /bin/bash tools/auto-sync.sh >> /home/diamond/empire/shared/logs/xaydung-auto-sync.log 2>&1
+#   cd "$(repo-root)" && /bin/bash tools/auto-sync.sh >> log 2>&1
 set -uo pipefail
-SITE="/home/diamond/empire/xaydung-site"
+SITE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$SITE"
 
 echo "=== auto-sync $(date '+%Y-%m-%d %H:%M:%S') ==="

@@ -13,8 +13,8 @@ QUY TẮC:
   - Ghi page-posts.json (web đọc) + copy ảnh, CHỈ commit/push khi có thay đổi.
   - 0 token LLM, 0 đồng.
 
-Chạy:  python3 ~/empire/xaydung-site/tools/sync-page-posts.py
-Cron:  27 */6 * * *  ~/empire/xaydung-site/tools/sync-page-posts.py > /dev/null 2>&1
+# Chạy:  python3 tools/sync-page-posts.py  (từ repo root)
+# Cron:  27 */6 * * *  (từ repo root)
 """
 import datetime
 import json
@@ -25,8 +25,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent          # ~/empire/xaydung-site
-SRC_DIR = Path.home() / "empire/shared/knowledge/page-posts"
+ROOT = Path(__file__).resolve().parent.parent
+# Thư viện nguồn: đặt PAGE_POSTS_DIR (env) hoặc mặc định ~/empire/shared/knowledge/page-posts
+# Nếu thư viện không tồn tại → script in cảnh báo + exit 0 (không fail).
+SRC_DIR = Path(os.environ.get("PAGE_POSTS_DIR", str(Path.home() / "empire/shared/knowledge/page-posts")))
 IMG_SRC = SRC_DIR / "img"
 IMG_DST = ROOT / "assets/img/page-posts"
 OUT_FILE = ROOT / "page-posts.json"
@@ -44,6 +46,9 @@ def norm_title(s: str) -> str:
 
 def load_posts():
     """Gom MỌI file page-posts-*.json (bỏ .bak), dedupe theo tiêu đề."""
+    if not SRC_DIR.exists():
+        print(f"⚠ Thư viện nguồn không tồn tại: {SRC_DIR} — giữ nguyên page-posts.json.", file=sys.stderr)
+        return []
     seen, items = set(), []
     files = sorted(SRC_DIR.glob("page-posts-*.json"))
     for f in files:

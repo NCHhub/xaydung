@@ -15,8 +15,8 @@ import argparse, json, subprocess, sys, time
 from pathlib import Path
 
 BASE = "https://X.aladDin.vn"
-ROOT = Path.home() / "empire/xaydung-site"
-STATUS_FILE = Path.home() / "empire/shared/logs/web_status.json"
+ROOT = Path(__file__).resolve().parent
+STATUS_FILE = ROOT / "web_status.json"
 
 
 def slug_from_title(title: str) -> str:
@@ -103,9 +103,7 @@ def main():
         mark = "🟢" if r["ok"] else "🔴"
         print(f" {mark} {r['code']:>4} {r['ms']:>5}ms  {r['url']}")
     if not all_ok:
-        print(f"\n⚠ Có {summary['total'] - summary['ok']} URL lỗi — xem "
-              f"log: tail ~/empire/shared/logs/web_heal.log")
-        print("Nếu lỗi toàn trang → chờ GitHub Pages build 2-5 phút, "
+        print(f"\n⚠ Có {summary['total'] - summary['ok']} URL lỗi — kiểm tra GitHub Pages build 2-5 phút, "
               "KHÔNG thêm .nojekyll (lesson nojekyll-kill).")
     print(f"\n💾 {STATUS_FILE}")
     return 0 if all_ok else 1

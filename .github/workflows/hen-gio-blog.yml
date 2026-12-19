@@ -1,0 +1,44 @@
+name: Hen gio dang bai blog
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Dang bai den gio
+        run: |
+          set -e
+          now=$(date -u +%s)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          changed=0
+          for f in _hen-gio/*.md; do
+            [ -e "$f" ] || continue
+            when=$(sed -n 's/^when_utc:[[:space:]]*//p' "$f" | head -1 | tr -d '\r')
+            [ -n "$when" ] || continue
+            ts=$(date -u -d "$when" +%s)
+            name=$(basename "$f")
+            if [ "$now" -ge "$ts" ] && [ ! -f "_blog/$name" ]; then
+              cp "$f" "_blog/$name"
+              git add "_blog/$name"
+              changed=1
+              echo "DANG: $name (when_utc=$when)"
+            fi
+          done
+          if [ "$changed" = "1" ]; then
+            git commit -m "hen gio: dang bai blog theo lich"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "Khong co bai den gio."
+          fi

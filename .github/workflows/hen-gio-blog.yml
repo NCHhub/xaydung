@@ -24,7 +24,7 @@ jobs:
           changed=0
           for f in _hen-gio/*.md; do
             [ -e "$f" ] || continue
-            when=$(sed -n 's/^when_utc:[[:space:]]*//p' "$f" | head -1 | tr -d '\r')
+            when=$(sed -n 's/^when_utc:[[:space:]]*//p' "$f" | head -1 | tr -d '"\r')
             [ -n "$when" ] || continue
             ts=$(date -u -d "$when" +%s)
             name=$(basename "$f")

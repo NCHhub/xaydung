@@ -1,9 +1,9 @@
 ---
-title: "Quy hoạch treo: đất có mất không, có bán được không?"
+title: "Quy hoạch treo: mất đất hay vẫn bán?"
 nhom: "Dành cho Chủ nhà"
 date: 2026-12-29
-description: "Chưa có quyết định thu hồi: vẫn giao dịch bình thường; Đã vào kế hoạch thu hồi: không được xây mới; Treo quá 2 năm liên tục: phải điều chỉnh hoặc hủy"
-when_utc: "2026-12-29T01:45:00Z"
+description: "Thửa đất nhà bạn CÓ hay KHÔNG dính quy hoạch treo? Gõ A hoặc B. Nội dung tham khảo."
+when_utc: "2026-12-29T12:30:00Z"
 ---
 
 Quy Hoạch Treo: Đất Có Mất Không?

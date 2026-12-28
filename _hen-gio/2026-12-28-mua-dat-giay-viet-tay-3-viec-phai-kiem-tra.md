@@ -1,8 +1,8 @@
 ---
-title: "Mua đất giấy viết tay: 3 việc phải kiểm tra trước khi xuống tiền"
+title: "Giấy viết tay: mốc 1/8/2024 mất sổ?"
 nhom: "Dành cho Chủ nhà"
 date: 2026-12-28
-description: "Kiểm tra nguồn gốc, loại đất, tranh chấp; Kiểm tra đất có phù hợp quy hoạch; Nhớ mốc 1/8/2024 với giấy viết tay"
+description: "Bạn mua đất giấy tay TRƯỚC hay SAU 1/8/2024? Gõ A hoặc B. Nội dung tham khảo."
 when_utc: "2026-12-28T13:45:00Z"
 ---
 

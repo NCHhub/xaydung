@@ -1,8 +1,8 @@
 ---
-title: "Nên làm sổ đỏ ngay hay chờ luật mới 2027?"
+title: "Sổ đỏ trước 2027: làm ngay hay mất?"
 nhom: "Dành cho Chủ nhà"
 date: 2026-12-28
-description: "1/7/2027: luật mới có hiệu lực; 1/7/2014 và 1/8/2024: mốc xét cấp sổ; Đất đủ điều kiện: chuẩn bị hồ sơ sớm"
+description: "Nhà bạn ĐÃ CÓ SỔ hay CHƯA CÓ SỔ? Gõ A hoặc B. Nội dung tham khảo."
 when_utc: "2026-12-28T04:20:00Z"
 ---
 

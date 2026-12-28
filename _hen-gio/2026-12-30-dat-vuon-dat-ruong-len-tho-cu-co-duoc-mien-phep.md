@@ -1,9 +1,9 @@
 ---
-title: "Đất vườn, đất ruộng lên thổ cư có được miễn xin phép?"
+title: "Đất vườn lên thổ cư: mất phép 2027?"
 nhom: "Dành cho Chủ nhà"
-date: 2026-12-28
-description: "Đất trồng lúa, lâm nghiệp → loại đất khác; Đất nông nghiệp → đất phi nông nghiệp; Phi nông nghiệp không phải đất ở → đất ở"
-when_utc: "2026-12-28T08:30:00Z"
+date: 2026-12-30
+description: "Đất nhà bạn là ĐẤT VƯỜN hay ĐẤT RUỘNG? Gõ A hoặc B. Nội dung tham khảo."
+when_utc: "2026-12-30T04:30:00Z"
 ---
 
 Đất Vườn, Đất Ruộng Lên Thổ Cư Có Được Miễn Phép?

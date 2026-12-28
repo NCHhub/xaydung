@@ -1,8 +1,8 @@
 ---
-title: "Lên thổ cư 0 đồng: nhà bạn có thuộc 2 trường hợp đặc biệt?"
+title: "Lên thổ cư 0 đồng: 4 điều kiện bỏ sót?"
 nhom: "Dành cho Chủ nhà"
 date: 2026-12-29
-description: "Chủ thể: hộ gia đình hoặc cá nhân; Đất phi nông nghiệp, không phải đất ở; Thời hạn ổn định lâu dài, phù hợp quy hoạch"
+description: "Nhà bạn ĐỦ hay THIẾU điều kiện lên thổ cư 0 đồng? Gõ A hoặc B. Nội dung tham khảo."
 when_utc: "2026-12-29T05:30:00Z"
 ---
 

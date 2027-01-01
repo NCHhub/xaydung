@@ -8,16 +8,16 @@
       <div>
         <p style="margin:0 0 8px;font-weight:700;color:#1d1d1f;">Kết nối với {{ site.data.kenh.ten }}</p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="{{ site.data.kenh.kênh.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">💬 Zalo <strong>{{ site.data.kenh.dien_thoai }}</strong></a>
+          <a href="{{ site.data.kenh.lien_ket.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">💬 Zalo <strong>{{ site.data.kenh.dien_thoai }}</strong></a>
         </p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="{{ site.data.kenh.kênh.youtube }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">▶️ YouTube <strong>@NguyenCaoHaiChannel</strong></a>
+          <a href="{{ site.data.kenh.lien_ket.youtube }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">▶️ YouTube <strong>@NguyenCaoHaiChannel</strong></a>
         </p>
         <p style="margin:0 0 6px;font-size:.92rem;">
-          <a href="{{ site.data.kenh.kênh.facebook }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">📘 Facebook <strong>NguyenCaoHaiVN</strong></a>
+          <a href="{{ site.data.kenh.lien_ket.facebook }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">📘 Facebook <strong>NguyenCaoHaiVN</strong></a>
         </p>
         <p style="margin:0;font-size:.92rem;">
-          <a href="{{ site.data.kenh.kênh.group }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">👥 Nhóm Facebook <strong>NguyenCaoHai</strong></a>
+          <a href="{{ site.data.kenh.lien_ket.group }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">👥 Nhóm Facebook <strong>NguyenCaoHai</strong></a>
         </p>
       </div>
       <div>
@@ -36,7 +36,7 @@
       {% for m in site.data.kenh.menu %}
       {% if m.link %}<a href="{{ m.link | relative_url }}" style="text-decoration:none;">{{ m.ten }}</a><span style="margin:0 8px;color:#c7c7cc;">·</span>{% endif %}
       {% endfor %}
-      <a href="{{ site.data.kenh.kênh.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Zalo {{ site.data.kenh.dien_thoai }}</a>
+      <a href="{{ site.data.kenh.lien_ket.zalo }}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Zalo {{ site.data.kenh.dien_thoai }}</a>
     </p>
     <p data-dem-khung hidden style="margin-top:6px;">Lượt xem trang: <strong data-dem-xem></strong></p>
   </div>

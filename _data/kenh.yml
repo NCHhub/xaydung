@@ -7,7 +7,7 @@ dien_thoai: "0983.601.366"
 dien_thoai_tel: "0983601366"
 email: "nch@aladdin.vn"
 
-kênh:
+lien_ket:   # khoá KHÔNG DẤU: Liquid không đọc được tên biến có dấu
   youtube: "https://www.youtube.com/@NguyenCaoHaiChannel"
   facebook: "https://www.facebook.com/NguyenCaoHaiVN"
   group: "https://www.facebook.com/groups/NguyenCaoHai"

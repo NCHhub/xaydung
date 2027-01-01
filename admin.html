@@ -609,9 +609,7 @@ function loadRealDashboard(){
   }catch(e){ /* im lặng nếu chưa có */ }
 
   // 4. Habits từ session
-  var habits = '• Form gửi: ' + (JSON.parse(localStorage.getItem('aladdin-contacts')||'[]').length||0) + ' liên hệ thực
-• IP: đang lấy...
-• Công cụ dùng: từ localStorage';
+  var habits = '• Form gửi: ' + (JSON.parse(localStorage.getItem('aladdin-contacts')||'[]').length||0) + ' liên hệ thực\n• IP: đang lấy...\n• Công cụ dùng: từ localStorage';
   // (Không cần hiển thị habits — đã có IP + contacts)
 }
 function initDashboard(){

@@ -11,6 +11,19 @@ baseurl: ""
 url: "https://X.aladDin.vn"
 lang: vi
 
+# Bộ đếm + công cụ đo (assets/js/do-luong.js).
+# Điền mã GA4 Measurement ID dạng G-XXXXXXXXXX để bật Google Analytics 4;
+# để trống "" thì không nạp bất kỳ mã nào của Google.
+do_luong:
+  ga4: ""
+
+# Xác minh webmaster (jekyll-seo-tag đọc). Điền mã xác minh nếu cần:
+# google: "mã-google-site-verification"
+# bing: "mã-bing"
+webmaster_verifications:
+  google:
+  bing:
+
 author: "Nguyễn Cao Hải"
 logo: /assets/img/og-default.png
 image: /assets/img/og-default.png

@@ -267,6 +267,7 @@ tr:hover td{background:rgba(15,118,110,.02);}
       <div class="panel" style="border-left:3px solid #34c759;">
         <h4 style="margin-bottom:8px;color:#fff;">📊 SỐ LIỆU THẬT — CẬP NHẬT MỖI 6H</h4>
         <p style="font-size:.82rem;color:#86868b;margin-bottom:6px;">Bot đọc GitHub API → analytics.json → hiển thị. Không có sẵn số = 0.</p>
+        <div id="demWeb"></div>
         <div id="realStatsGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px;"></div>
       </div>
       <div class="panel">
@@ -846,3 +847,51 @@ document.querySelectorAll('.modal-overlay').forEach(function(o){
 
 <!-- Spacer for fixed nav -->
 <div style="height:60px;"></div>
+<script>
+(function(){
+  try{
+    var box=document.getElementById('demWeb');
+    if(!box)return;
+    var API='https://abacus.jasoncameron.dev/get/hcs-75584c4c69/';
+    var day=new Date(Date.now()+7*36e5).toISOString().slice(0,10).replace(/-/g,'');
+    var rows=[
+      ['xem-tong','Lượt xem','Tổng'],
+      ['xem-'+day,'Lượt xem','Hôm nay'],
+      ['phien-tong','Phiên','Tổng'],
+      ['phien-'+day,'Phiên','Hôm nay'],
+      ['goi-tong','Gọi','Tổng'],
+      ['goi-'+day,'Gọi','Hôm nay'],
+      ['zalo-tong','Zalo','Tổng'],
+      ['zalo-'+day,'Zalo','Hôm nay'],
+      ['form-tong','Form','Tổng'],
+      ['form-'+day,'Form','Hôm nay']
+    ];
+    var box2=document.createElement('div');
+    box2.style.cssText='margin:12px 0;padding:10px 12px;background:#f8f9fa;border:1px solid #ddd;border-radius:10px;';
+    box2.innerHTML='<div style="font-size:.8rem;font-weight:700;color:#111;margin-bottom:6px;">Khách vào web (đo thật)</div>';
+    var tbl=document.createElement('table');
+    tbl.style.cssText='width:100%;border-collapse:collapse;font-size:.78rem;color:#222;';
+    var tb=document.createElement('tbody');
+    tbl.appendChild(tb);
+    box2.appendChild(tbl);
+    box.appendChild(box2);
+    rows.forEach(function(r){
+      var tr=document.createElement('tr');
+      var td1=document.createElement('td');
+      td1.textContent=r[1]+' ('+r[2]+')';
+      td1.style.cssText='padding:3px 4px;border-bottom:1px solid #e5e5e5;';
+      var td2=document.createElement('td');
+      td2.textContent='…';
+      td2.style.cssText='padding:3px 4px;border-bottom:1px solid #e5e5e5;text-align:right;font-weight:700;';
+      tr.appendChild(td1);tr.appendChild(td2);tb.appendChild(tr);
+      fetch(API+r[0],{referrerPolicy:'no-referrer',credentials:'omit'}).then(function(res){
+        if(res.status===404)return {value:0};
+        if(!res.ok)throw new Error('http');
+        return res.json();
+      }).then(function(j){
+        td2.textContent=(j&&typeof j.value==='number')?Number(j.value).toLocaleString('vi-VN'):'—';
+      }).catch(function(){ td2.textContent='—'; });
+    });
+  }catch(e){}
+})();
+</script>

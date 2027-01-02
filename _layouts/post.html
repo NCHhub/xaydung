@@ -45,4 +45,18 @@ layout: default
     <div class="phone"><a href="tel:0983601366" style="color:#fbbf24;">0983.601.366</a></div>
     <a class="btn btn-phone" href="tel:0983601366">📞 Gọi ngay</a>
   </div>
+
+  {% if page.faq %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {% for item in page.faq %}
+      {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+  </script>
+  {% endif %}
 </article>

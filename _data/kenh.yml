@@ -29,6 +29,6 @@ menu:
   - ten: "Quy hoạch"
     link: "/quy-hoach/"
   - ten: "Cẩm nang"
-    link: "/#camnang"
+    link: "/bai-viet/"
   - ten: "Liên hệ"
     link: "/lien-he/"

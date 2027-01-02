@@ -1,6 +1,6 @@
 ---
 title: "## Giải phóng mặt bằng quận Hoàng Mai — liên hệ Ban Quản lý dự án và theo dõi tiến độ"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "## Giải phóng mặt bằng quận Hoàng Mai — liên hệ Ban Quản lý dự án và theo dõi tiến độ"
 ---
@@ -33,7 +33,7 @@ Hai & Cong su 0983.601.366 - Xay sua nha Ha Noi 21 nam
 - [ ] Nếu cần thay đổi kết cấu lớn cho công trình, chi phí là 9.000.000.
 - [ ] Anh chị nên đối chiếu văn bản chính thức từ Ban Quản lý dự án khu vực.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: "BÀI VỮA TRÁT ĐỂ LÂU CÓ BONG KHÔNG"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Liệu vữa trát để lâu rồi mới thi công có gây bong tróc tường không?"
 ---
@@ -25,7 +25,7 @@ Chi phí sửa vừa bao gồm cải tạo và trát tường là 5.000.000.
 - [ ] Lớp 1 trát xong cần để se mặt 3 đến 4 tiếng mùa hè trước khi vào lớp 2.
 - [ ] Nếu gõ tường thấy ra bột trắng, quý khách nên yêu cầu thợ đục ra trát lại ngay.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

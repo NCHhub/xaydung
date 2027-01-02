@@ -3,7 +3,7 @@ title: Thiết kế phòng bếp: bố trí chữ L hay chữ U hợp lý hơn?
 chu_de: thiet-ke
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 Bếp chữ L: 2 cạnh tủ áp tường tạo góc vuông. 1 cạnh dài đặt bếp nấu + chậu rửa, 1 cạnh ngắn đặt tủ lạnh. Ở giữa trống.

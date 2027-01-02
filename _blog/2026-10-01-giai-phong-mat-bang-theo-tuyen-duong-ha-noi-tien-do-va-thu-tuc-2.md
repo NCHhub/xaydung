@@ -1,6 +1,6 @@
 ---
 title: "## Giải phóng mặt bằng theo tuyến đường Hà Nội — tiến độ và thủ tục"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-10-01
 description: "## Giải phóng mặt bằng theo tuyến đường Hà Nội — tiến độ và thủ tục"
 ---
@@ -32,7 +32,7 @@ Hai & Cong su 0983.601.366 - Xay sua nha Ha Noi 21 nam
 - [ ] Hãy đối chiếu phương án bồi thường với văn bản chính thức từ Ban Quản lý dự án.
 - [ ] - [ ] Kiểm tra lại thông báo thu hồi và biên bản kiểm đếm.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

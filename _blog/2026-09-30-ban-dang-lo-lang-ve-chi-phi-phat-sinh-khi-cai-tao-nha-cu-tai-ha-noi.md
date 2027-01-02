@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng về chi phí phát sinh khi cải tạo nhà cũ tại Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng về chi phí phát sinh khi cải tạo nhà cũ tại Hà Nội?"
 ---
@@ -25,7 +25,7 @@ Liên hệ để nhận tư vấn kỹ thuật chi tiết cho công trình của
 - [ ] Bạn đang lo lắng về chi phí phát sinh khi cải tạo nhà cũ tại Hà Nội?
 - [ ] Với kinh nghiệm 21 năm, chúng tôi giúp bạn kiểm soát ngân sách chi tiết.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -26,7 +26,7 @@ AI_ASK = Path("/home/diamond/empire/fail-states/meta/ai_ask.py")
 BRIEF = """Bạn đọc giúp các hội nhóm Facebook về xây sửa nhà ở Hà Nội (nội thất, xây nhà, sửa nhà, tìm thầu).
 Hãy cho tôi 3 chủ đề ĐANG NÓNG nhất tuần này mà chủ nhà thực sự hỏi/chia sẻ/than vãn,
 kèm 1-2 câu hỏi điển hình nguyên văn người dùng hay hỏi cho mỗi chủ đề.
-Ưu tiên chủ đề mà MÔI GIỚI BĐS cần biết để tư vấn khách xây/sửa nhà.
+Ưu tiên chủ đề mà ANH CHỊ EM BĐS cần biết để tư vấn khách xây/sửa nhà.
 Trả lời bằng tiếng Việt, ngắn gọn, format:
 CHỦ ĐỀ 1: <tên>
 CÂU HỎI: <câu hỏi điển hình>

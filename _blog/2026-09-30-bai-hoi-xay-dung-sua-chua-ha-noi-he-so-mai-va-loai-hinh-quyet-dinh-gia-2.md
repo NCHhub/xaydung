@@ -1,6 +1,6 @@
 ---
 title: "BÀI HỘI XÂY DỰNG SỬA CHỬA HÀ NỘI — hệ số mái và loại hình quyết định giá"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn tại sao chi phí xây nhà tại Hà Nội lại có sự chênh lệch?"
 ---
@@ -25,7 +25,7 @@ Việc hiểu rõ các hệ số này giúp quý khách quản lý ngân sách h
 - [ ] Bạn đang băn khoăn tại sao chi phí xây nhà tại Hà Nội lại có sự chênh lệch?
 - [ ] Đơn giá xây mới tiêu chuẩn tại Hà Nội là 15.000.000 đồng/m2.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

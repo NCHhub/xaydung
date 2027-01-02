@@ -1,6 +1,6 @@
 ---
 title: "ỐNG NƯỚC LÒI RA NGOÀI, GIẤU KHÔNG CẦN ĐỤC TƯỜNG"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng vì đường ống nước lòi ra ngoài gây mất thẩm mỹ cho ngôi nhà?"
 ---
@@ -21,7 +21,7 @@ Hãy gửi hình ảnh thực tế để chúng tôi tư vấn phương án gi�
 - [ ] Khi cần thay mới toàn bộ hệ thống điện nước cơ bản, chi phí là 350.000 đ/m² sàn.
 - [ ] Hãy gửi hình ảnh thực tế để chúng tôi tư vấn phương án giấu ống phù hợp nhất cho nhà bạn.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

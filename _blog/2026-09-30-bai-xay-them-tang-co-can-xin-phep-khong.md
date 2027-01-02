@@ -1,6 +1,6 @@
 ---
 title: "BÀI XÂY THÊM TẦNG CÓ CẦN XIN PHÉP KHÔNG"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Anh chị đang băn khoăn việc xây thêm tầng có bắt buộc phải xin giấy phép không?"
 ---
@@ -25,7 +25,7 @@ Hãy gửi thông tin móng và cột cũ để chúng tôi tư vấn khả năn
 - [ ] Nếu cần gia cố kết cấu sàn, đơn giá áp dụng là 800.000 đ/m².
 - [ ] Hãy gửi thông tin móng và cột cũ để chúng tôi tư vấn khả năng chịu lực cho công trình.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: Quản lý tài chính giai đoạn chuyển tiếp từ nhận tiền đền bù đến khi
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-09
 description: "Sắp nhận tiền đền bù, chia thế nào để vừa đủ tiền thuê nhà ở tạm, vừa không bị hụt vốn khi khởi công xây nhà mới"
 chu_de: tai-chinh-xay-nha
@@ -12,7 +12,7 @@ Khi anh/chị gặp khách hỏi *“Sắp nhận tiền đền bù, chia thế 
 
 Chủ đề *“Quản lý tài chính giai đoạn chuyển tiếp từ nhận tiền đền bù đến khi có nhà mới”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **Sắp nhận tiền đền bù, chia thế nào để vừa đủ tiền thuê nhà ở tạm, vừa không bị hụt vốn khi khởi công xây nhà mới**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Quản lý tài chính "giai đoạn chuyển tiếp" — chia tiền đền bù để không bị hụt hơi
 
@@ -36,7 +36,7 @@ Tiền đền bù về tài khoản rồi, nhưng chia thế nào để vừa đ
 - **Dự phòng ít nhất 1 khoản cho 1-2 năm nhà tạm**: tiền thuê, lệ phí, phát sinh chuyển nhà. Đừng tiêu hết vào đồ đạc mới trong thời gian chờ — đây là lỗi phổ biến nhất của các gia đình vừa nhận tiền.
 - **Kiểm tra lại 3 khoản trong phương án**: đền bù đất, đền bù tài sản trên đất, và các khoản hỗ trợ. Có khoản nào thiếu hoặc không rõ, hỏi ngay Ban Quản lý dự án khi còn trong thời gian tham vấn — sau khi niêm yết, việc sửa lại khó hơn nhiều.
 
-Khách cần người ngồi nghe chuyện này mà không cười — anh/chị nắm được lộ trình chi tiêu theo mốc thời gian là đã khác biệt rất lớn so với môi giới chỉ biết nói giá đất.
+Khách cần người ngồi nghe chuyện này mà không cười — anh/chị nắm được lộ trình chi tiêu theo mốc thời gian là đã khác biệt rất lớn so với người chỉ biết nói giá đất.
 
 ## Checklist dùng ngay
 

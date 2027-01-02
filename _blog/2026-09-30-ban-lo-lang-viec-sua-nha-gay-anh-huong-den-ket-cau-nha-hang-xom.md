@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng việc sửa nhà gây ảnh hưởng đến kết cấu nhà hàng xóm"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng việc sửa nhà gây ảnh hưởng đến kết cấu nhà hàng xóm?"
 ---
@@ -23,7 +23,7 @@ Hãy nhắn tin để nhận mẫu biên bản ghi nhận hiện trạng chi ti�
 - [ ] Hãy nhắn tin để nhận mẫu biên bản ghi nhận hiện trạng chi tiết.
 - [ ] Bạn lo lắng việc sửa nhà gây ảnh hưởng đến kết cấu nhà hàng xóm?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

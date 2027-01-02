@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng vì nhận được nhiều báo giá xây sửa nhà khác nhau tại Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng vì nhận được nhiều báo giá xây sửa nhà khác nhau tại Hà Nội?"
 ---
@@ -23,7 +23,7 @@ Hãy nhắn tin cho chúng tôi để nhận tư vấn chi tiết cho ngôi nhà
 - [ ] Hãy đối chiếu chi tiết từng hạng mục để đảm bảo sự minh bạch.
 - [ ] Hãy nhắn tin cho chúng tôi để nhận tư vấn chi tiết cho ngôi nhà của bạn.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

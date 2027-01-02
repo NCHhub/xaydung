@@ -9,7 +9,7 @@ VÒNG LẶP SINH HỌC (chạy hằng ngày sau fb_pipeline, cron 06:40 sáng h�
   2. LEARN  — tính độ nóng mỗi chu_de (tổng engagement posts thật) vs số bài đã có (_blog)
   3. EVOLVE — sinh topics mới cho chu_de HOT CHƯA CÓ BÀI (≥2) + chỉ ra chu_de THỪA/THIẾU
              + cân bằng ĐỐI TƯỢNG (mục tiêu web = thu hút KHÁCH xây/sửa nhà = Chủ nhà,
-             môi giới là nguồn cộng sinh — đo tỷ lệ bài, gợi ý dịch chuyển)
+             anh chị em là nguồn cộng sinh — đo tỷ lệ bài, gợi ý dịch chuyển)
   4. GHI    — báo cáo evolve-YYYY-MM-DD.md + append log evolve.log
 LUẬT: KHÔNG bịa — mọi chủ đề sinh ra đều có câu hỏi thật verbatim từ hội nhóm.
       Exit 0 = thường, 1 = có topics mới sinh (pipeline biết cần đăng bài).
@@ -29,8 +29,8 @@ LOG = Path.home() / "empire" / "shared" / "logs" / "evolve.log"
 REPORT_DIR = SITE / "bridge" / "data" / "evolve"
 
 # Đối tượng mục tiêu web (mục tiêu Diamond): thu hút khách tìm thông tin xây sửa = Chủ nhà.
-# Môi giới = đối tác cộng sinh (nguồn khách + lan tỏa). Tỷ lệ cân bằng mong muốn.
-TARGET_SPLIT = {"Dành cho Chủ nhà": 0.55, "Dành cho Môi giới": 0.40, "Khác": 0.05}
+# Anh chị em = đối tác cộng sinh (nguồn khách + lan tỏa). Tỷ lệ cân bằng mong muốn.
+TARGET_SPLIT = {"Dành cho Chủ nhà": 0.55, "Dành cho Anh chị em": 0.40, "Khác": 0.05}
 MIN_HOT = 25            # tổng engagement tối thiểu coi là chủ đề NÓNG
 MIN_TOPICS = 2          # cần ≥2 chủ đề mới mới xuất (chống spam, đúng luật pipeline)
 
@@ -76,9 +76,9 @@ CHUDE_TO_NHOM = {
     "gpmb": "Dành cho Chủ nhà",
     "thue-nha-tam": "Dành cho Chủ nhà",
     "ho-tro-nha-o": "Dành cho Chủ nhà",
-    "mua-ban": "Dành cho Môi giới",
-    "cho-thue": "Dành cho Môi giới",
-    "dich-vu": "Dành cho Môi giới",
+    "mua-ban": "Dành cho Anh chị em",
+    "cho-thue": "Dành cho Anh chị em",
+    "dich-vu": "Dành cho Anh chị em",
     "khac": "",
 }
 
@@ -182,7 +182,7 @@ def main() -> int:
     shift_hint = ""
     if chunha_share < 0.45:
         shift_hint = ("→ Gợi ý tiến hóa: ưu tiên trả lời câu hỏi mới hướng 'Dành cho Chủ nhà' "
-                      "(khách tìm xây/sửa nhà = đối tượng mục tiêu web); môi giới giữ 40%.")
+                      "(khách tìm xây/sửa nhà = đối tượng mục tiêu web); anh chị em giới thiệu giữ 40%.")
 
     # ── GHI topics nếu đủ ≥2 (đúng luật chống spam) ──────────────────────
     if len(new_topics) >= MIN_TOPICS:

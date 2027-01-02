@@ -1,6 +1,6 @@
 ---
 title: "BÀI HỘI XÂY DỰNG SỬA CHỬA HÀ NỘI — hệ số mái và loại hình quyết định giá"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn có thắc mắc vì sao cùng diện tích nhưng mỗi nhà thầu lại báo giá xây dựng khác nhau?"
 ---
@@ -24,7 +24,7 @@ Việc nắm rõ các hệ số này giúp bạn tự tính toán và kiểm so�
 - [ ] Bạn có thắc mắc vì sao cùng diện tích nhưng mỗi nhà thầu lại báo giá xây dựng khác nhau?
 - [ ] Tại Hà Nội, đơn giá xây mới cơ bản là 15.000.000 đồng/m².
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

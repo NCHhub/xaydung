@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang băn khoăn không biết bắt đầu sửa nhà từ đâu cho đúng"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn không biết bắt đầu sửa nhà từ đâu cho đúng?"
 ---
@@ -26,7 +26,7 @@ Hãy để lại bình luận để đội kỹ thuật hướng dẫn chi tiế
 - [ ] Bạn nên tham quan thực tế công trình rồi mới so sánh báo giá.
 - [ ] Hãy để lại bình luận để đội kỹ thuật hướng dẫn chi tiết.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

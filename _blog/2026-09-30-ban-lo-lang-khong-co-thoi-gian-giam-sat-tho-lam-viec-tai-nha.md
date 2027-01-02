@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng không có thời gian giám sát thợ làm việc tại nhà"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng không có thời gian giám sát thợ làm việc tại nhà?"
 ---
@@ -23,7 +23,7 @@ Hãy liên hệ để nhận tư vấn chi tiết về quy trình kiểm tra.
 - [ ] Hãy liên hệ để nhận tư vấn chi tiết về quy trình kiểm tra.
 - [ ] Bạn lo lắng không có thời gian giám sát thợ làm việc tại nhà?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

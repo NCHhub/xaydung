@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang phân vân vì hai bản báo giá sửa nhà chênh lệch nhau quá nhiều"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang phân vân vì hai bản báo giá sửa nhà chênh lệch nhau quá nhiều?"
 ---
@@ -25,7 +25,7 @@ Hãy gửi báo giá bạn đang có để tôi hỗ trợ soi chi tiết các �
 - [ ] Hãy gửi báo giá bạn đang có để tôi hỗ trợ soi chi tiết các điểm mập mờ.
 - [ ] Bạn đang phân vân vì hai bản báo giá sửa nhà chênh lệch nhau quá nhiều?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

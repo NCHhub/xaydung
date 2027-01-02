@@ -3,7 +3,7 @@ title: Sao thợ trát nhà "chát" thế này? Nguyên nhân + cách khắc ph�
 chu_de: vua-trat
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Các bác thợ cho em hỏi. Thợ nhà em chát như này đúng không ạ. Nếu sai thì do nguyên nhân gì?" (kèm ảnh tường trát chát, lồi lõm)

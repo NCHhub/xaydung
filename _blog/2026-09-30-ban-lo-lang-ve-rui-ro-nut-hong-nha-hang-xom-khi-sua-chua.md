@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng về rủi ro nứt hỏng nhà hàng xóm khi sửa chữa"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng về rủi ro nứt hỏng nhà hàng xóm khi sửa chữa?"
 ---
@@ -26,7 +26,7 @@ Hãy gửi tin nhắn để được tư vấn chi tiết hơn.
 - [ ] Hãy gửi tin nhắn để được tư vấn chi tiết hơn.
 - [ ] Bạn lo lắng về rủi ro nứt hỏng nhà hàng xóm khi sửa chữa?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

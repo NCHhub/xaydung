@@ -3,7 +3,7 @@ title: Nhà vệ sinh có nên làm hộc âm tường không? Ưu nhược rõ 
 chu_de: thiet-ke
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Mọi người làm nhà xong cho mình hỏi phòng vệ sinh có nên làm hộc âm tường không?"

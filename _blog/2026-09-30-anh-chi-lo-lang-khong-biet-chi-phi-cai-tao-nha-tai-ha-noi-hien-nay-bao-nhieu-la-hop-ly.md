@@ -1,6 +1,6 @@
 ---
 title: "Anh chị lo lắng không biết chi phí cải tạo nhà tại Hà Nội hiện nay bao nhiêu là hợp lý"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Anh chị lo lắng không biết chi phí cải tạo nhà tại Hà Nội hiện nay bao nhiêu là hợp lý?"
 ---
@@ -25,7 +25,7 @@ Nhắn tin cho em để nhận tư vấn lộ trình sửa nhà bài bản.
 - [ ] Anh chị lo lắng không biết chi phí cải tạo nhà tại Hà Nội hiện nay bao nhiêu là hợp lý?
 - [ ] Với kinh nghiệm 21 năm, em chia sẻ bảng giá chi tiết để anh chị dễ dàng tính toán.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

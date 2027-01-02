@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang băn khoăn chi phí cải tạo nhà tại Hà Nội hiện nay là bao nhiêu"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn chi phí cải tạo nhà tại Hà Nội hiện nay là bao nhiêu?"
 ---
@@ -25,7 +25,7 @@ Hãy gửi yêu cầu để chúng tôi tính toán chi tiết cho ngôi nhà c�
 - [ ] Hãy gửi yêu cầu để chúng tôi tính toán chi tiết cho ngôi nhà của bạn.
 - [ ] Bạn đang băn khoăn chi phí cải tạo nhà tại Hà Nội hiện nay là bao nhiêu?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

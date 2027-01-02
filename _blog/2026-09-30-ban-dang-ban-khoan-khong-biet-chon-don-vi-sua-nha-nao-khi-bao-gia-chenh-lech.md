@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang băn khoăn không biết chọn đơn vị sửa nhà nào khi báo giá chênh lệch"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn không biết chọn đơn vị sửa nhà nào khi báo giá chênh lệch?"
 ---
@@ -26,7 +26,7 @@ Hãy gửi bản dự toán qua đây để tôi hỗ trợ rà soát kỹ lư�
 - [ ] Hãy yêu cầu bóc tách chi tiết từng hạng mục thi công.
 - [ ] Hãy gửi bản dự toán qua đây để tôi hỗ trợ rà soát kỹ lưỡng.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

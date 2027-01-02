@@ -4,7 +4,7 @@
 news-updater.py — Cập nhật TIN THẬT cho x.aladdin.vn (section #news-live)
 Nguồn: RSS VnExpress BĐS (+ fallback VnEconomy BĐS, Cafef BĐS)
 Quy tắc (LUẬT #11): KHÔNG bịa số/nhân vật — lấy title+link gốc + trích summary từ RSS.
-Hành động môi giới = template có căn cứ theo từ khóa (không hứa lợi nhuận).
+Hành động anh chị em = template có căn cứ theo từ khóa (không hứa lợi nhuận).
 Chỉ commit khi có tin mới (tránh spam build GitHub Pages).
 # Chạy: python3 tools/news-updater.py  (từ repo root)
 """
@@ -25,19 +25,19 @@ FEEDS = [
 
 ACTION_MAP = [
     (["lãi suất", "vay", "lãi", "lạm phát"],
-     "➡️ ACE Môi giới: khách phân vân vay vốn — trình bảng chi phí xây/sửa (nguồn gốc) để khách thấy tổng dòng tiền trước khi vay. Không hứa lợi nhuận."),
+     "➡️ Anh chị em: khách phân vân vay vốn — trình bảng chi phí xây/sửa (nguồn gốc) để khách thấy tổng dòng tiền trước khi vay. Không hứa lợi nhuận."),
     (["quy hoạch", "quy hoạch đô thị", "thu hồi", "thuế đất"],
-     "➡️ ACE Môi giới: nhắc khách kiểm tra quy hoạch TRƯỚC khi mua/xây — kiểm tra đúng thửa đất + ghi nhận hiện trạng nhà liền kề."),
+     "➡️ Anh chị em: nhắc khách kiểm tra quy hoạch TRƯỚC khi mua/xây — kiểm tra đúng thửa đất + ghi nhận hiện trạng nhà liền kề."),
     (["chung cư", "căn hộ"],
-     "➡️ ACE Môi giới: tư vấn có căn cứ trước khi khách bán/thuê — liệt kê đủ chi phí giữ nhà bằng checklist xây sửa, không khuyến khích quyết định vội."),
+     "➡️ Anh chị em: tư vấn có căn cứ trước khi khách bán/thuê — liệt kê đủ chi phí giữ nhà bằng checklist xây sửa, không khuyến khích quyết định vội."),
     (["giá", "thị trường", "tăng", "giảm"],
-     "➡️ ACE Môi giới: dùng số liệu gốc khi tư vấn — đừng bịa giá; đối chiếu bảng giá thực tế từng khu trước khi nói với khách."),
+     "➡️ Anh chị em: dùng số liệu gốc khi tư vấn — đừng bịa giá; đối chiếu bảng giá thực tế từng khu trước khi nói với khách."),
     (["khởi công", "dự án", "mở bán", "vinhomes"],
-     "➡️ ACE Môi giới: theo dõi mở bán để kịp tư vấn khách; hỏi nhu cầu xây/sửa nhà để tăng giá trị thương vụ."),
+     "➡️ Anh chị em: theo dõi mở bán để kịp tư vấn khách; hỏi nhu cầu xây/sửa nhà để tăng giá trị thương vụ."),
     (["nhà ở xã hội", "nổxh"],
-     "➡️ ACE Môi giới: nguồn nhà ở xã hội mới ảnh hưởng vùng lân cận — cập nhật hồ sơ để tư vấn khách đúng nhu cầu."),
+     "➡️ Anh chị em: nguồn nhà ở xã hội mới ảnh hưởng vùng lân cận — cập nhật hồ sơ để tư vấn khách đúng nhu cầu."),
 ]
-FALLBACK_ACTION = "➡️ ACE Môi giới: dùng tin này làm tư liệu tư vấn khách — luôn kiểm chứng số liệu gốc trước khi nói (LUẬT #11)."
+FALLBACK_ACTION = "➡️ Anh chị em: dùng tin này làm tư liệu tư vấn khách — luôn kiểm chứng số liệu gốc trước khi nói (LUẬT #11)."
 
 def pick_action(text):
     t = text.lower()
@@ -49,7 +49,7 @@ def pick_action(text):
 def clean(s):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
 
-# Ưu tiên tin liên quan MÔI GIỚI THỔ CƯ HÀ NỘI; loại tin vùng xa không liên quan
+# Ưu tiên tin liên quan ANH CHỊ EM THỔ CƯ HÀ NỘI; loại tin vùng xa không liên quan
 PREFER_KEYS = ["hà nội", "thủ đô", "thổ cư", "nhà ở", "quy hoạch", "chung cư", "lãi suất",
                "vay mua nhà", "xây", "sửa nhà", "đất nền", "giá nhà", "biệt thự", "khởi công", "Vinhomes"]
 SKIP_KEYS = ["miền trung", "miền nam", "tây nguyên", "đà nẵng", "bình dương", "cần thơ",
@@ -132,7 +132,7 @@ def main():
 
     data = {
         "updated": now,
-        "source": "RSS VnExpress/VnEconomy/Cafef BĐS + phân tích môi giới",
+        "source": "RSS VnExpress/VnEconomy/Cafef BĐS + phân tích nhu cầu",
         "items": [{"icon": "📰", **it, "action": pick_action(it["title"] + " " + it["summary"])} for it in top],
         "history": history,
     }

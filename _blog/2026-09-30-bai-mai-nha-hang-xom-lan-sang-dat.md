@@ -1,6 +1,6 @@
 ---
 title: "BÀI MÁI NHÀ HÀNG XÓM LẤN SANG ĐẤT"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn nên làm gì khi mái nhà hàng xóm lấn sang phần đất nhà mình?"
 ---
@@ -26,7 +26,7 @@ Nếu cần sửa chữa kết cấu lớn cho ngôi nhà, đơn giá là 9.000.
 - [ ] Trong quá trình xử lý, nếu cần cải tạo lại phần mái bị ảnh hưởng, chi phí chống thấm là 180.000 đ/m².
 - [ ] Nếu cần sửa chữa kết cấu lớn cho ngôi nhà, đơn giá là 9.000.000.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -3,7 +3,7 @@ title: Ống nước lòi ra ngoài tường: xử lý sao cho sạch, không đ
 chu_de: sua-chua-nha
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Ống nước lòi ra ngoài như này xử lí sao giờ vậy các bác? Ngoài đục tường ra thì còn cách gì?"

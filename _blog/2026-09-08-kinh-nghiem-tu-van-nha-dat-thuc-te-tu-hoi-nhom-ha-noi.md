@@ -1,6 +1,6 @@
 ---
 title: "Kinh nghiệm tư vấn nhà đất thực tế từ hội nhóm Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
 description: "Bác nào ở phường Hoàng Mai có số điện thoại của Ban Quản lý Dự án cho em xin. Em cảm ơn"
 chu_de: bi-kip-moi-gioi
@@ -10,7 +10,7 @@ Khi anh/chị gặp khách hỏi *“Bác nào ở phường Hoàng Mai có số
 
 ## Vì sao chủ đề này đang nóng
 
-Chủ đề *“Kinh nghiệm tư vấn nhà đất thực tế từ hội nhóm Hà Nội”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh/chị môi giới là người họ hỏi đầu tiên.
+Chủ đề *“Kinh nghiệm tư vấn nhà đất thực tế từ hội nhóm Hà Nội”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh chị em là người họ hỏi đầu tiên.
 
 ## Trả lời ngắn cho khách
 
@@ -31,7 +31,7 @@ Câu trả lời mà khách cần nghe không phải một con số chẵn — m
 - [ ] Ghi chú lại câu hỏi này vào sổ tay tư vấn của anh/chị.
 - [ ] Lần tới gặp khách hỏi đúng vấn đề, anh/chị đã sẵn câu trả lời — khách tin ngay, tăng khả năng chốt.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

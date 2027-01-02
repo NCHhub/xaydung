@@ -1,6 +1,6 @@
 ---
 title: "BÀI HỘI XÂY DỰNG SỬA CHỬA HÀ NỘI — ngõ hẻm, nhà xây sau, sửa lớn"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn về chi phí cải tạo nhà trong ngõ nhỏ tại Hà Nội?"
 ---
@@ -24,7 +24,7 @@ Riêng nhà phố cao tầng hoặc nhà trọ, phí xin phép là 100.000.000 �
 - [ ] Trường hợp đất nền yếu cần xử lý, chi phí phụ thêm là 10%.
 - [ ] Bạn đang băn khoăn về chi phí cải tạo nhà trong ngõ nhỏ tại Hà Nội?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

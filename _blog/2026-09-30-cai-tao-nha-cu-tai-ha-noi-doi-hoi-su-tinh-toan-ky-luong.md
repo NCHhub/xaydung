@@ -1,6 +1,6 @@
 ---
 title: "Cải tạo nhà cũ tại Hà Nội đòi hỏi sự tính toán kỹ lưỡng."
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Cải tạo nhà cũ tại Hà Nội đòi hỏi sự tính toán kỹ lưỡng."
 ---
@@ -35,7 +35,7 @@ Hãy liên hệ để được khảo sát và tư vấn chi tiết.
 - [ ] Quý khách nên so sánh chi tiết từng hạng mục để có lựa chọn đúng đắn.
 - [ ] Hãy liên hệ để được khảo sát và tư vấn chi tiết.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng vì nhà mới xây đã xuất hiện vết nứt và thấm dột"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng vì nhà mới xây đã xuất hiện vết nứt và thấm dột?"
 ---
@@ -25,7 +25,7 @@ Hãy liên hệ để nhận checklist nghiệm thu chi tiết cho ngôi nhà b�
 - [ ] Hãy liên hệ để nhận checklist nghiệm thu chi tiết cho ngôi nhà bền vững.
 - [ ] Bạn đang lo lắng vì nhà mới xây đã xuất hiện vết nứt và thấm dột?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

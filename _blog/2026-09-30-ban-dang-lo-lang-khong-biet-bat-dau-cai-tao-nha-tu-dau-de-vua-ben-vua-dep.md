@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng không biết bắt đầu cải tạo nhà từ đâu để vừa bền vừa đẹp"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng không biết bắt đầu cải tạo nhà từ đâu để vừa bền vừa đẹp?"
 ---
@@ -25,7 +25,7 @@ Nhắn tin để nhận hướng dẫn quy trình cải tạo nhà an toàn.
 - [ ] Hãy bắt đầu bằng việc rà soát hiện trạng và lập danh sách các hạng mục cần sửa.
 - [ ] Bạn đang lo lắng không biết bắt đầu cải tạo nhà từ đâu để vừa bền vừa đẹp?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

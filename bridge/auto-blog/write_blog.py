@@ -5,7 +5,7 @@ write_blog.py — CÔNG CỤ SINH BÀI VIẾT TỰ ĐỘNG (X.aladDin.vn auto-bl
 Đọc chủ đề nóng hội nhóm (topics/YYYY-MM-DD.json từ meta_topics.py) + số liệu bang gia
 (moi-gioi.yml — NGUỒN THẬT duy nhất, CẤM số Meta mâu thuẫn theo bài học meta-num-conflict)
 → sinh _blog/YYYY-MM-DD-<slug>.md theo khung bài đã kiểm chứng:
-  Câu hỏi thật → Nỗi đau → Giải thích → Bằng chứng thật → Hành động nhỏ (môi giới tôn vinh)
+  Câu hỏi thật → Nỗi đau → Giải thích → Bằng chứng thật → Hành động nhỏ (anh chị em tôn vinh)
 
 Verify bằng CÔNG CỤ (không tự chấm): slug không trùng, front matter đủ field, file tồn tại.
 
@@ -113,7 +113,7 @@ def build_post(topic: dict, evidence: list) -> dict:
     desc = (cau_hoi[:140] + "…") if len(cau_hoi) > 140 else cau_hoi
     body = f"""---
 title: "{title}"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: {today}
 description: "{desc}"
 ---
@@ -122,7 +122,7 @@ Khi anh/chị gặp khách hỏi *“{cau_hoi}”* — đừng trả lời qua l
 
 ## Vì sao chủ đề này đang nóng
 
-Chủ đề *“{chu_de}”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh/chị môi giới là người họ hỏi đầu tiên.
+Chủ đề *“{chu_de}”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh chị em là người họ hỏi đầu tiên.
 
 ## Trả lời ngắn cho khách
 
@@ -140,7 +140,7 @@ Câu trả lời mà khách cần nghe không phải một con số chẵn — m
 
 Ghi chú lại câu hỏi này vào sổ tay tư vấn của anh/chị. Lần tới gặp khách hỏi đúng vấn đề, anh/chị đã sẵn câu trả lời — khách tin ngay, tăng khả năng chốt.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**
@@ -159,7 +159,7 @@ def is_thuhoi(topics: list, chu_de: str, cau_hoi: str) -> bool:
     return any(w in s for w in THUHOI_WORDS)
 
 def build_post_thuhoi(topic: dict) -> dict:
-    """Template bài chủ đề thu hồi đất/đền bù/TDC — tôn vinh môi giới hiểu quy trình,
+    """Template bài chủ đề thu hồi đất/đền bù/TDC — tôn vinh anh chị em hiểu quy trình,
     không bịa số liệu, không trích bảng giá xây dựng."""
     chu_de = topic.get("chu_de", "")
     cau_hoi = topic.get("cau_hoi", "")
@@ -169,7 +169,7 @@ def build_post_thuhoi(topic: dict) -> dict:
     desc = (cau_hoi[:140] + "…") if len(cau_hoi) > 140 else cau_hoi
     body = f"""---
 title: "{title}"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: {today}
 description: "{desc}"
 ---
@@ -180,7 +180,7 @@ Khi anh/chị gặp khách hỏi *“{cau_hoi}”* — đây là một trong nh�
 
 Chủ đề *“{chu_de}”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -193,7 +193,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **{cau_hoi}**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Hành động nhỏ hôm nay
 

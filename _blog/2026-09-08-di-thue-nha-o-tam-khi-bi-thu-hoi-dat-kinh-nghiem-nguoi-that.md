@@ -1,6 +1,6 @@
 ---
 title: "Đi thuê nhà ở tạm khi bị thu hồi đất — kinh nghiệm người thật"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
 description: "im ắng quá các bác ơi… vậy là em đã thuê nhà để ko được 2 tháng rồi…ko thuê thì lo thiếu chỗ gần hóng Tdc. Thuê thì chưa rõ kế hoạch cụ thể.…"
 chu_de: tai-dinh-cu-tam-tru
@@ -12,7 +12,7 @@ Khi anh/chị gặp khách hỏi *“im ắng quá các bác ơi… vậy là em
 
 Chủ đề *“Đi thuê nhà ở tạm khi bị thu hồi đất — kinh nghiệm người thật”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **im ắng quá các bác ơi… vậy là em đã thuê nhà để ko được 2 tháng rồi…ko thuê thì lo thiếu chỗ gần hóng Tdc. Thuê thì chưa rõ kế hoạch cụ thể. Phương liệt im re😆…**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Checklist dùng ngay
 
@@ -37,7 +37,7 @@ Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng 
 
 **Hải & Cộng sự — Xây · Sửa nhà Hà Nội**
 
-Chúng tôi là phòng kỹ thuật phía sau của ACE môi giới và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
+Chúng tôi là phòng kỹ thuật phía sau của Anh chị em và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
 
 Cần tư vấn theo trường hợp cụ thể, liên hệ trực tiếp: **0983.601.366**. Tham khảo thêm cẩm nang tại **X.aladDin.vn**.
 

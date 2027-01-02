@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt hay thấm dột"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt hay thấm dột?"
 ---
@@ -25,7 +25,7 @@ Hãy liên hệ để được khảo sát thực tế và tư vấn kỹ thuậ
 - [ ] Hãy liên hệ để được khảo sát thực tế và tư vấn kỹ thuật chính xác.
 - [ ] Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt hay thấm dột?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -282,14 +282,14 @@ tr:hover td{background:rgba(15,118,110,.02);}
       <!-- Broker Management -->
       <div style="margin-bottom:24px;">
         <div class="sec-head">
-          <h3>🏢 Danh sách môi giới</h3>
+          <h3>🏢 Danh sách anh chị em</h3>
           <div class="actions">
-            <button class="btn-sm primary" onclick="openBrokerModal()">+ Thêm môi giới</button>
+            <button class="btn-sm primary" onclick="openBrokerModal()">+ Thêm anh chị em</button>
           </div>
         </div>
         <div class="table-wrap">
           <div class="table-search">
-            <input type="text" placeholder="🔍 Tìm môi giới..." id="brokerSearch" oninput="filterBrokers()">
+            <input type="text" placeholder="🔍 Tìm anh chị em..." id="brokerSearch" oninput="filterBrokers()">
           </div>
           <div class="table-scroll">
             <table>
@@ -316,7 +316,7 @@ tr:hover td{background:rgba(15,118,110,.02);}
               <thead><tr><th>Tiêu đề</th><th>Ngày tạo</th><th>Lượt xem</th><th>Trạng thái</th></tr></thead>
               <tbody>
                 <tr><td>Báo cáo thi công 2026</td><td>02/09</td><td>156</td><td><span class="tag green">Đã đăng</span></td></tr>
-                <tr><td>5 điều môi giới cần biết</td><td>30/08</td><td>89</td><td><span class="tag green">Đã đăng</span></td></tr>
+                <tr><td>5 điều anh chị em cần biết</td><td>30/08</td><td>89</td><td><span class="tag green">Đã đăng</span></td></tr>
                 <tr><td>Bảng giá vật liệu Q3</td><td>28/08</td><td>—</td><td><span class="tag yellow">Nháp</span></td></tr>
               </tbody>
             </table>
@@ -454,8 +454,8 @@ tr:hover td{background:rgba(15,118,110,.02);}
           <div class="log-line"><span class="log-ts">09:12:33</span> <span class="log-event">[USER_JOIN]</span> <span class="log-msg">Nguyễn Văn A — Zalo — Hà Nội</span></div>
           <div class="log-line"><span class="log-ts">09:14:01</span> <span class="log-event">[CALC_COST]</span> <span class="log-msg">Tính chi phí — 80m² — Nhà 2 tầng</span></div>
           <div class="log-line"><span class="log-ts">09:15:22</span> <span class="log-event">[QUESTION]</span> <span class="log-msg">"Giá thép hôm nay bao nhiêu?"</span></div>
-          <div class="log-line"><span class="log-ts">09:16:45</span> <span class="log-event">[CONTACT]</span> <span class="log-msg">Gửi liên hệ môi giới Trần B</span></div>
-          <div class="log-line"><span class="log-ts">09:18:03</span> <span class="log-event">[BROKER_VIEW]</span> <span class="log-msg">Xem profile môi giới — Phạm C</span></div>
+          <div class="log-line"><span class="log-ts">09:16:45</span> <span class="log-event">[CONTACT]</span> <span class="log-msg">Gửi liên hệ anh chị em Trần B</span></div>
+          <div class="log-line"><span class="log-ts">09:18:03</span> <span class="log-event">[BROKER_VIEW]</span> <span class="log-msg">Xem profile anh chị em — Phạm C</span></div>
           <div class="log-line"><span class="log-ts">09:20:11</span> <span class="log-event">[USER_LEAVE]</span> <span class="log-msg">Nguyễn Văn A — Thời gian: 7 phút 38s</span></div>
           <div class="log-line"><span class="log-ts">09:22:00</span> <span class="log-event">[SYSTEM]</span> <span class="log-msg">Backup hoàn tất — 243 users, 89 convos</span></div>
           <div class="log-line"><span class="log-ts">09:25:14</span> <span class="log-event">[USER_JOIN]</span> <span class="log-msg">Trần Thị D — Zalo — TP.HCM</span></div>
@@ -472,9 +472,9 @@ tr:hover td{background:rgba(15,118,110,.02);}
 <!-- Broker Modal -->
 <div class="modal-overlay" id="brokerModal">
   <div class="modal">
-    <h3 id="brokerModalTitle">Thêm môi giới</h3>
+    <h3 id="brokerModalTitle">Thêm anh chị em</h3>
     <input type="hidden" id="brokerEditId">
-    <div class="form-group"><label>Tên môi giới</label><input type="text" id="brokerName" placeholder="Nguyễn Văn A"></div>
+    <div class="form-group"><label>Tên anh chị em</label><input type="text" id="brokerName" placeholder="Nguyễn Văn A"></div>
     <div class="form-group"><label>Khu vực</label><input type="text" id="brokerArea" placeholder="Hà Nội"></div>
     <div class="form-group"><label>Số Zalo</label><input type="text" id="brokerZalo" placeholder="0912..."></div>
     <div class="form-group">
@@ -620,7 +620,7 @@ function initToolChart(){
   var tools=[
     {name:'Tính chi phí',value:42},
     {name:'Kiểm tra nhà',value:28},
-    {name:'Tìm môi giới',value:18},
+    {name:'Tìm anh chị em',value:18},
     {name:'Hỏi đáp',value:35},
     {name:'Báo cáo',value:12},
   ];
@@ -676,7 +676,7 @@ function renderBrokers(filter){
   }
   var html='';
   if(brokers.length===0){
-    html='<tr><td colspan="5" style="text-align:center;color:var(--text-3);padding:24px;">Chưa có môi giới nào</td></tr>';
+    html='<tr><td colspan="5" style="text-align:center;color:var(--text-3);padding:24px;">Chưa có người giới thiệu</td></tr>';
   }
   brokers.forEach(function(b){
     var st=b.status==='active'?'<span class="tag green">Đang hoạt động</span>':'<span class="tag gray">Tạm dừng</span>';
@@ -693,7 +693,7 @@ function openBrokerModal(id){
   document.getElementById('brokerArea').value='';
   document.getElementById('brokerZalo').value='';
   document.getElementById('brokerStatus').value='active';
-  document.getElementById('brokerModalTitle').textContent='Thêm môi giới';
+  document.getElementById('brokerModalTitle').textContent='Thêm anh chị em';
   document.getElementById('brokerModal').classList.add('show');
 }
 function editBroker(id){
@@ -704,7 +704,7 @@ function editBroker(id){
   document.getElementById('brokerArea').value=b.area;
   document.getElementById('brokerZalo').value=b.zalo;
   document.getElementById('brokerStatus').value=b.status;
-  document.getElementById('brokerModalTitle').textContent='Sửa môi giới';
+  document.getElementById('brokerModalTitle').textContent='Sửa anh chị em';
   document.getElementById('brokerModal').classList.add('show');
 }
 function saveBroker(){
@@ -716,7 +716,7 @@ function saveBroker(){
     zalo:document.getElementById('brokerZalo').value.trim(),
     status:document.getElementById('brokerStatus').value
   };
-  if(!obj.name){alert('Nhập tên môi giới');return;}
+  if(!obj.name){alert('Nhập tên anh chị em');return;}
   if(editId){
     var idx=brokers.findIndex(function(b){return b.id==editId;});
     if(idx>=0){brokers[idx]=Object.assign(brokers[idx],obj);}
@@ -729,7 +729,7 @@ function saveBroker(){
   closeModal('brokerModal');
 }
 function deleteBroker(id){
-  if(!confirm('Xóa môi giới này?')) return;
+  if(!confirm('Xóa anh chị em này?')) return;
   var brokers=getBrokers().filter(function(b){return b.id!==id;});
   saveBrokers(brokers);
   renderBrokers();

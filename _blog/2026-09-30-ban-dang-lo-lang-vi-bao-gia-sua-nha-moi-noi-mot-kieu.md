@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng vì báo giá sửa nhà mỗi nơi một kiểu"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng vì báo giá sửa nhà mỗi nơi một kiểu?"
 ---
@@ -25,7 +25,7 @@ Liên hệ để nhận checklist kiểm tra báo giá chi tiết.
 - [ ] Hãy đối chiếu kỹ để tránh những khoản mập mờ khi thi công.
 - [ ] Bạn đang lo lắng vì báo giá sửa nhà mỗi nơi một kiểu?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

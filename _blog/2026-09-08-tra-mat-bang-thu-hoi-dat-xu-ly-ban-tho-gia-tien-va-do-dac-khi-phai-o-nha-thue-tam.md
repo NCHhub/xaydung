@@ -1,6 +1,6 @@
 ---
 title: Trả mặt bằng thu hồi đất — xử lý bàn thờ gia tiên và đồ đạc khi phải
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
 description: "Sắp trả mặt bằng đi thuê nhà ở tạm chờ nhà mới khoảng 1 năm thì bàn thờ gia tiên xử lý thế nào"
 chu_de: tai-dinh-cu-tam-tru
@@ -12,7 +12,7 @@ Khi anh/chị gặp khách hỏi *“Sắp trả mặt bằng đi thuê nhà ở
 
 Chủ đề *“Trả mặt bằng thu hồi đất — xử lý bàn thờ gia tiên và đồ đạc khi phải ở nhà thuê tạm”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **Sắp trả mặt bằng đi thuê nhà ở tạm chờ nhà mới khoảng 1 năm thì bàn thờ gia tiên xử lý thế nào**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Xử lý bàn thờ gia tiên đúng lễ nghĩa, không lộn xộn
 
@@ -37,7 +37,7 @@ Câu này nằm lòng ở nhiều gia đình vùng thu hồi — nhiều nhà ch
 - **Nơi thờ ở nhà tạm: chọn chỗ sạch sẽ, yên tĩnh, thoáng** — tránh đối diện nhà vệ sinh và bếp nấu; không cần to, quan trọng là trang nghiêm và gọn.
 - **Nếu có mồ mả trong diện di dời: đăng ký với phường/xã theo quy định, không tự ý chuyển** — cán bộ địa chính hướng dẫn thủ tục và vị trí nghĩa trang tiếp nhận.
 
-Khách cần người ngồi nghe chuyện này mà không cười — anh/chị nắm được 5 điều trên là đã khác biệt rất lớn so với môi giới chỉ biết nói giá đất.
+Khách cần người ngồi nghe chuyện này mà không cười — anh/chị nắm được 5 điều trên là đã khác biệt rất lớn so với người chỉ biết nói giá đất.
 
 ## Checklist dùng ngay
 

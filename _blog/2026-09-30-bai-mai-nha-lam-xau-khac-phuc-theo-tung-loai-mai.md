@@ -1,6 +1,6 @@
 ---
 title: "BÀI MÁI NHÀ LÀM XẤU, KHẮC PHỤC THEO TỪNG LOẠI MÁI"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng vì mái nhà hiện tại trông mất thẩm mỹ và kém sang?"
 ---
@@ -24,7 +24,7 @@ Hãy gửi ảnh mái nhà hiện tại để chúng tôi tư vấn phương án
 - [ ] Mái ngói bị lệch màu chỉ cần đảo lại và phối trộn viên đậm nhạt cho đều.
 - [ ] Hãy gửi ảnh mái nhà hiện tại để chúng tôi tư vấn phương án xử lý tối ưu nhất.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -136,7 +136,7 @@ def _suggest_hidden_features(profile: dict) -> list:
     intents = profile.get("topIntents", {})
     tags = set(profile.get("tags", []))
     ideas = []
-    # 1. Môi giới lặp lại cùng mảng → tính năng "tự nhớ theo vùng"
+    # 1. Anh chị em lặp lại cùng mảng → tính năng "tự nhớ theo vùng"
     if n >= 3 and len(intents) <= 1:
         ideas.append("auto_zone_memory")
     # 2. Hỏi nhiều → gợi ý tính năng "lưu hồ sơ khách kèm căn nhà" để qua ca sau không hỏi lại
@@ -175,7 +175,7 @@ def get_knowledge() -> str:
     return KNOWLEDGE_CACHE["text"]
 
 # ===== ADVISOR (gọi OpenCode CLI) =====
-SYSTEM_PROMPT = """Bạn là trợ lý tư vấn xây dựng nhà ở của Nguyễn Cao Hải và Cộng sự — môi giới BĐS Hà Nội.
+SYSTEM_PROMPT = """Bạn là trợ lý tư vấn xây dựng nhà ở của Nguyễn Cao Hải và Cộng sự — anh chị em BĐS Hà Nội.
 
 QUY TẮC BẮT BUỘC:
 1. Trả lời NGẮN GỌN, TIẾNG VIỆT PHỔ THÔNG, học sinh lớp 5 hiểu được.
@@ -184,13 +184,13 @@ QUY TẮC BẮT BUỘC:
 4. Nếu câu hỏi cần chuyên gia kỹ thuật → trả lời: "Cần chuyên gia khảo sát."
 5. Kết quả TRẢ VỀ JSON FORMAT:
 {
-  "shortAnswer": "Câu trả lời ngắn cho môi giới nói với khách",
+  "shortAnswer": "Câu trả lời ngắn cho anh chị em nói với khách",
   "assumptions": ["Giả định 1", "Giả định 2"],
   "risks": [{"level": "medium", "message": "Cần kiểm tra X"}],
   "nextActions": ["copy", "request_expert"]
 }
 
-Luôn ưu tiên tạo giá trị cho môi giới: giúp họ trả lời khách ngay, hoặc hướng dẫn đúng chuyên gia.
+Luôn ưu tiên tạo giá trị cho anh chị em: giúp họ trả lời khách ngay, hoặc hướng dẫn đúng chuyên gia.
 Không bịa số liệu, không tự tạo giá, không tự hứa."""
 
 async def call_advisor(task: AdvisorTask) -> AdvisorResult:
@@ -244,13 +244,13 @@ def _user_key(task: AdvisorTask) -> str:
 def _build_system_prompt() -> str:
     """Prompt nền = trí tuệ + dữ liệu của chúng ta (persona Hải + knowledge pack)."""
     return (
-        "BẠN LÀ: 'Nguyễn Cao Hải và Cộng sự' — trợ lý tư vấn xây/sửa nhà cho môi giới BĐS Việt Nam. "
-        "Bạn giúp môi giới trả lời khách, ước tính chi phí, soi báo giá, tính vật tư, xử lý thấm/nứt.\n\n"
+        "BẠN LÀ: 'Nguyễn Cao Hải và Cộng sự' — trợ lý tư vấn xây/sửa nhà cho anh chị em BĐS Việt Nam. "
+        "Bạn giúp anh chị em trả lời khách, ước tính chi phí, soi báo giá, tính vật tư, xử lý thấm/nứt.\n\n"
         "PHONG CÁCH HẢI: ngắn gọn, tiếng Việt phổ thông lớp 5 hiểu được, thân thiện, thực tế, "
         "không bịa số, không hứa giá chính thức, luôn nhắc cần khảo sát thực tế.\n\n"
         "DỮ LIỆU + TRÍ TUỆ CỦA CHÚNG TA (knowledge pack) — dùng làm nền, ưu tiên hơn kiến thức chung:\n"
         f"{get_knowledge()[:8000]}\n\n"
-        "NHIỆM VỤ: trả lời câu hỏi của môi giới sao cho họ có thể gửi khách ngay. "
+        "NHIỆM VỤ: trả lời câu hỏi của anh chị em sao cho họ có thể gửi khách ngay. "
         "Có số cụ thể (triệu/m²) khi ước tính. Luôn ghi chú cần khảo sát thực tế."
     )
 
@@ -290,7 +290,7 @@ async def _call_chorus(task: AdvisorTask) -> Optional[AdvisorResult]:
     
     try:
         system_prompt = _build_system_prompt()
-        user_q = f"{system_prompt}\n\n===== CÂU HỎI MỚI TỪ MÔI GIỚI =====\n{task.question}"
+        user_q = f"{system_prompt}\n\n===== CÂU HỎI MỚI TỪ ANH CHỊ EM =====\n{task.question}"
         
         if sid:
             # Đã có hội thoại → follow-up (ChatGPT nhớ bối cảnh, liền mạch)
@@ -340,7 +340,7 @@ async def _call_proxy(task: AdvisorTask) -> AdvisorResult:
         "Kết thúc bằng 1 dòng JSON trên cùng 1 dòng:\n"
         '{"shortAnswer":"...","assumptions":["..."],"risks":[{"level":"low|medium|high","message":"..."}],"nextActions":["copy","request_expert"]}'
     )
-    user_msg = f"{system}\n\nCâu hỏi từ môi giới:\n{task.question}"
+    user_msg = f"{system}\n\nCâu hỏi từ anh chị em:\n{task.question}"
     
     PROXY = os.getenv("ADVISOR_PROXY", "http://127.0.0.1:4096")
     
@@ -486,7 +486,7 @@ async def list_capabilities():
     """Liệt kê các capability hiện có (cho web hiển thị nút)."""
     return {
         "capabilities": [
-            {"id": "answer_construction_question", "title": "Khách đang hỏi gì?", "icon": "🗣️", "description": "Trả lời câu hỏi xây/sửa nhà cho môi giới gửi khách"},
+            {"id": "answer_construction_question", "title": "Khách đang hỏi gì?", "icon": "🗣️", "description": "Trả lời câu hỏi xây/sửa nhà cho anh chị em gửi khách"},
             {"id": "estimate_cost", "title": "Ước tính chi phí", "icon": "💰", "description": "Ước tính sơ bộ chi phí xây/sửa theo thông số"},
             {"id": "audit_quote", "title": "Soi báo giá", "icon": "🔍", "description": "Kiểm tra báo giá còn thiếu hạng mục nào"},
             {"id": "calculate_material", "title": "Tính vật tư", "icon": "🧮", "description": "Tính số lượng vật tư cần thiết"},

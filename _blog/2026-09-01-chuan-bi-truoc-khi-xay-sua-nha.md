@@ -43,7 +43,7 @@ Hợp đồng phải ghi rõ hạng mục, tiến độ, chất lượng vật l
 
 **Hải & Cộng sự — Xây · Sửa nhà Hà Nội**
 
-Chúng tôi là phòng kỹ thuật phía sau của ACE môi giới và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
+Chúng tôi là phòng kỹ thuật phía sau của Anh chị em và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
 
 Cần tư vấn theo trường hợp cụ thể, liên hệ trực tiếp: **0983.601.366**. Tham khảo thêm cẩm nang tại **X.aladDin.vn**.
 

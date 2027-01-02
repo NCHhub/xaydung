@@ -1,6 +1,6 @@
 ---
 title: "BÀI CHỌN GẠCH LÁT NỀN ĐÚNG CHUẨN"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Anh chị đang phân vân không biết chọn loại gạch lát nền nào cho bền và đẹp?"
 ---
@@ -28,7 +28,7 @@ Chi phí ốp lát lại nền và tường vệ sinh hiện nay là 350.000 đ/
 - [ ] Tầng 1 nên chọn kích thước 80x80, các tầng trên dùng 60x60 hoặc 80x80 với mạch nhỏ 1,5mm.
 - [ ] Khi mua gạch, anh chị nên lát thử 4 viên dưới ánh sáng tự nhiên và quan sát từ xa 2m.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

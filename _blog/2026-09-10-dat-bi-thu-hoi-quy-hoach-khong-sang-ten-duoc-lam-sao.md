@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **e đi nộp 1 cửa đó anh, nó trả về bảo đất bị quy hoach thu hồi đền bù, ko sang tên được, giờ làm ầm lên hay như thế nào a nhỉ?**
 
-Những câu hỏi kiểu này cho bạn một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Bạn càng rõ các bước, càng tự tin trao đổi.
+Những câu hỏi kiểu này cho bạn một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Bạn càng rõ các bước, càng tự tin trao đổi.
 
 ## Hành động nhỏ hôm nay
 

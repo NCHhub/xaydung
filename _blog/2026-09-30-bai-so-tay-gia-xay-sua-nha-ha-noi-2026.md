@@ -1,6 +1,6 @@
 ---
 title: "BÀI SỔ TAY GIÁ XÂY SỬA NHÀ HÀ NỘI 2026"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang thắc mắc chi phí xây mới một căn nhà tại Hà Nội hiện nay là bao nhiêu?"
 ---
@@ -23,7 +23,7 @@ Hãy gửi thông tin chi tiết để tôi hỗ trợ tách từng hạng mục
 - [ ] Hãy gửi thông tin chi tiết để tôi hỗ trợ tách từng hạng mục rõ ràng.
 - [ ] Bạn đang thắc mắc chi phí xây mới một căn nhà tại Hà Nội hiện nay là bao nhiêu?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

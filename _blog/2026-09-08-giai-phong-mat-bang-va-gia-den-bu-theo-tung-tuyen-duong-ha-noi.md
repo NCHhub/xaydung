@@ -1,8 +1,8 @@
 ---
 title: "Giải phóng mặt bằng và giá đền bù theo từng tuyến đường Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
-description: "Checklist tư vấn khi khách vùng thu hồi hỏi: đã kiểm đếm đến đâu, bao giờ có tiền, thủ tục thế nào — 4 việc môi giới làm ngay"
+description: "Checklist tư vấn khi khách vùng thu hồi hỏi: đã kiểm đếm đến đâu, bao giờ có tiền, thủ tục thế nào — 4 việc anh chị em làm ngay"
 chu_de: thu-hoi-den-bu
 ---
 
@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **Mọi người ơi, đã có lịch kiểm điểm và chốt phương án bồi thường và bàn giao đến đâu rồi ạ. Giờ như ngồi trên đống lửa sắp tới không biết ở đâu và cuộc sống đả**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Hành động nhỏ hôm nay
 
@@ -36,6 +36,6 @@ Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng 
 
 **Hải & Cộng sự — Xây · Sửa nhà Hà Nội**
 
-Chúng tôi là phòng kỹ thuật phía sau của ACE môi giới và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
+Chúng tôi là phòng kỹ thuật phía sau của Anh chị em và là chỗ dựa cho chủ nhà: báo cáo khảo sát rõ ràng về công trình thật, hợp tác lâu dài, minh bạch quyền lợi.
 
 Cần tư vấn theo trường hợp cụ thể, liên hệ trực tiếp: **0983.601.366**. Tham khảo thêm cẩm nang tại **X.aladDin.vn**.

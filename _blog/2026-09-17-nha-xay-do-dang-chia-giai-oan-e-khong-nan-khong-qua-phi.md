@@ -3,7 +3,7 @@ title: Nhà xây dở dang: chia giai đoạn để không nản, không quá ph
 chu_de: quy-trinh-xay-nha
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 Thép chờ, thép dầm lộ ra: Sau 6 tháng ở Hà Nội là rỉ nặng. Rỉ làm mất tiết diện chịu lực, rỉ lan vào trong bê tông gây nổ bê tông.

@@ -1,6 +1,6 @@
 ---
 title: Quỹ đất tái định cư cho người dân vùng thu hồi Hà Nội — vì sao khó
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
 description: "TikTok toàn thấy khu đô thị đa mục tiêu của Vin mà khu đất tái định cư cho dân chẳng thấy có thông tin, khu vực cụ thể nào gì"
 chu_de: tai-dinh-cu-tam-tru
@@ -12,7 +12,7 @@ Khi anh/chị gặp khách hỏi *“TikTok toàn thấy khu đô thị đa mụ
 
 Chủ đề *“Quỹ đất tái định cư cho người dân vùng thu hồi Hà Nội — vì sao khó tìm thông tin và nên hỏi ở đâu”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -25,7 +25,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **TikTok toàn thấy khu đô thị đa mục tiêu của Vin mà khu đất tái định cư cho dân chẳng thấy có thông tin, khu vực cụ thể nào gì**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Trả lời trực tiếp câu hỏi của khách
 
@@ -34,7 +34,7 @@ Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng 
   1. **UBND phường/xã** — nơi niêm yết công khai phương án bồi thường và danh mục, vị trí đất tái định cư của dự án trên địa bàn.
   2. **Ban Quản lý dự án khu vực** — đầu mối biết rõ tiến độ, vị trí khu TDC và ngày đủ điều kiện giao đất.
   3. **Phòng Quản lý đô thị / Quản lý đất đai của quận, huyện** — nơi lưu bản đồ quy hoạch chi tiết (tỷ lệ 1/500), vị trí chính xác của quỹ đất tái định cư.
-- **Cách đề nghị đúng**: “Gia đình tôi muốn xem vị trí quỹ đất tái định cư của dự án … để đối chiếu phương án” — cán bộ niêm yết sẽ hướng dẫn cụ thể. Anh/chị môi giới giúp khách ghi sẵn tên dự án + phường/xã, cuộc hỏi sẽ nhanh và đi đúng đầu mối.
+- **Cách đề nghị đúng**: “Gia đình tôi muốn xem vị trí quỹ đất tái định cư của dự án … để đối chiếu phương án” — cán bộ niêm yết sẽ hướng dẫn cụ thể. Anh chị em giúp khách ghi sẵn tên dự án + phường/xã, cuộc hỏi sẽ nhanh và đi đúng đầu mối.
 - **Lưu ý**: TikTok/tin đồn không phải nguồn. Thông tin chính thức phải bằng văn bản từ các đầu mối trên.
 
 ## Checklist dùng ngay

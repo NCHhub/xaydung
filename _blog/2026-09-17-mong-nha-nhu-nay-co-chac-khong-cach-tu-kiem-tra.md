@@ -3,7 +3,7 @@ title: Móng nhà như này có chắc không? Cách tự kiểm tra
 chu_de: kiem-tra-chat-luong
 nhom: "Dành cho Chủ nhà"
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Thợ xây nhà cho em thế này, sau này ở nhà có ổn không ạ? Em hoang mang quá mà không biết xử lý sao."

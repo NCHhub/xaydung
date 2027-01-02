@@ -6,7 +6,7 @@ Diamond: "Tạo danh sách Google sheet để mai thủ công gửi tin nhắn" 
 
 CÁCH DÙNG (từ terminal):
   python3 them-khach-vao-sheet.py --ten "Anh Tuấn" --zalo "0912.345.678" \
-      --email "tuan@gmail.com" --nhu-cau "Xây mới 5x16, 2 tầng" --nguon "Môi giới: chị Hoa"
+      --email "tuan@gmail.com" --nhu-cau "Xây mới 5x16, 2 tầng" --nguon "Anh chị em: chị Hoa"
 
 Ghi thêm NHIỀU dòng cùng lúc (khuyến cáo: gõ 1 lệnh gom cả buổi khảo sát):
   python3 them-khach-vao-sheet.py --batch danh-sach.csv
@@ -24,7 +24,7 @@ from pathlib import Path
 
 DEFAULT_SHEET = "/mnt/g/My Drive/2026/xaydung/Danh sách khách Zalo.xlsx"
 
-HEADERS = ["STT","Tên khách","Số Zalo / Zalo ID","Email (marketing sau)","Nhu cầu (xây mới/sửa/sơn...)","Nguồn (môi giới nào)","Ngày thêm","Đã gửi Zalo?","Ghi chú"]
+HEADERS = ["STT","Tên khách","Số Zalo / Zalo ID","Email (marketing sau)","Nhu cầu (xây mới/sửa/sơn...)","Nguồn (ai giới thiệu)","Ngày thêm","Đã gửi Zalo?","Ghi chú"]
 
 def open_wb(path):
     from openpyxl import load_workbook

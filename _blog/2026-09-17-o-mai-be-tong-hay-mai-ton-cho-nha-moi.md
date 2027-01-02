@@ -3,7 +3,7 @@ title: Đổ mái bê tông hay mái tôn cho nhà mới?
 chu_de: quy-trinh-xay-nha
 nhom: "Dành cho Chủ nhà"
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Nhà em thợ làm cái mái xấu quá, các cao nhân có kiểu nào khắc phục cho nhìn thẩm mỹ chút không ạ"

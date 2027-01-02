@@ -1,5 +1,5 @@
 # ============================================================
-# Nguồn dữ liệu 2 công cụ môi giới — X.aladDin.vn/moi-gioi/
+# Nguồn dữ liệu 2 công cụ anh chị em — X.aladDin.vn/moi-gioi/
 # Viết theo công thức đã chứng minh:
 # CÂU HỎI THẬT → NỖI ĐAU → GIẢI THÍCH → BẰNG CHỨNG THẬT → HÀNH ĐỘNG NHỎ
 # CẤM con số bịa · CẤM nhân vật giả
@@ -7,7 +7,7 @@
 
 # ------------------------------------------------------------
 # CÔNG CỤ 1 — Khách đang hỏi gì?
-# Câu hỏi thật + câu trả lời ngắn môi giới có thể nói với khách.
+# Câu hỏi thật + câu trả lời ngắn anh chị em có thể nói với khách.
 # ------------------------------------------------------------
 khach-hoi:
   - cau_hoi: "Xây nhà lần đầu thì bắt đầu từ đâu?"
@@ -143,7 +143,7 @@ bang-gia:
 
 # ------------------------------------------------------------
 # CÔNG CỤ 3 — QUY TRÌNH CÔNG TRÌNH (Diamond 02-09, bắt đầu nhỏ: làm ngay, dùng ngay)
-# Môi giới điền nhanh loại công trình + diện tích → sinh QUY TRÌNH chi tiết:
+# Anh chị em điền nhanh loại công trình + diện tích → sinh QUY TRÌNH chi tiết:
 #   checklist từng bước + chi phí + thời gian + kinh nghiệm. Chạy ngay, không chờ AI.
 # Diamond/Hải bổ sung kinh nghiệm 21 năm vào từng bước theo thực tế.
 # ------------------------------------------------------------

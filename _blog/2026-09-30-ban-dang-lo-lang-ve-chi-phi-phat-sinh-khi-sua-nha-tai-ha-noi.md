@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng về chi phí phát sinh khi sửa nhà tại Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng về chi phí phát sinh khi sửa nhà tại Hà Nội?"
 ---
@@ -25,7 +25,7 @@ Sửa kết cấu và gia cố là 800.000 đ/m² sàn.
 - [ ] Hãy cẩn trọng với những báo giá mập mờ không bóc tách chi tiết vật tư.
 - [ ] Hãy yêu cầu rõ ràng các hạng mục để tránh tranh chấp về sau.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

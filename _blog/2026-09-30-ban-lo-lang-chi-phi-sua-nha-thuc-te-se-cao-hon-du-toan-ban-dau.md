@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng chi phí sửa nhà thực tế sẽ cao hơn dự toán ban đầu"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng chi phí sửa nhà thực tế sẽ cao hơn dự toán ban đầu?"
 ---
@@ -25,7 +25,7 @@ Liên hệ để nhận tư vấn chi tiết cho công trình của bạn.
 - [ ] Hãy chọn nhà thầu minh bạch về giá và quy trình làm việc.
 - [ ] Bạn lo lắng chi phí sửa nhà thực tế sẽ cao hơn dự toán ban đầu?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

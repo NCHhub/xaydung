@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang băn khoăn về chi phí để cải tạo lại ngôi nhà cũ tại Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn về chi phí để cải tạo lại ngôi nhà cũ tại Hà Nội?"
 ---
@@ -25,7 +25,7 @@ Hãy liên hệ để nhận tư vấn chính xác theo hiện trạng công tr�
 - [ ] Hãy liên hệ để nhận tư vấn chính xác theo hiện trạng công trình.
 - [ ] Bạn đang băn khoăn về chi phí để cải tạo lại ngôi nhà cũ tại Hà Nội?
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

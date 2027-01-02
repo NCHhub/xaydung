@@ -1,6 +1,6 @@
 ---
 title: "BÀI THIẾT KẾ PHÒNG BẾP CHỮ L HAY CHỮ U"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang băn khoăn nên chọn bếp chữ L hay chữ U cho căn nhà phố tại Hà Nội?"
 ---
@@ -22,7 +22,7 @@ Hãy gửi mặt bằng nhà bạn để chúng tôi xem giúp bố cục nào l
 - [ ] Nếu cần nâng cấp sang trọng hơn, gói nội thất cao cấp có giá 8.000.000.
 - [ ] Hãy gửi mặt bằng nhà bạn để chúng tôi xem giúp bố cục nào là hợp lý nhất.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: "## Trọn gói hay tự mua vật tư cách nào ít đau đầu hơn"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "## Trọn gói hay tự mua vật tư cách nào ít đau đầu hơn"
 ---
@@ -33,7 +33,7 @@ Hai & Cong su 0983.601.366 - Xay sua nha Ha Noi 21 nam
 - [ ] Hãy yêu cầu nhà thầu cung cấp ảnh chụp thực tế vật liệu trước khi đưa vào thi công.
 - [ ] - [ ] Yêu cầu quy trình kiểm tra vật liệu khi nhập kho.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

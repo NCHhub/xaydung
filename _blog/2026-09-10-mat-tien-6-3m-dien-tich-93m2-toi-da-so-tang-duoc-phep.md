@@ -30,7 +30,7 @@ Câu trả lời mà khách cần nghe không phải một con số chẵn — m
 
 Ghi chú lại câu hỏi này vào sổ tay tư vấn của bạn. Lần tới gặp khách hỏi đúng vấn đề, bạn đã sẵn câu trả lời — khách tin ngay, tăng khả năng chốt.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

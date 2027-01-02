@@ -1,6 +1,6 @@
 ---
 title: "Anh chị bận đi làm cả ngày thì làm sao kiểm soát được chất lượng sửa nhà"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Anh chị bận đi làm cả ngày thì làm sao kiểm soát được chất lượng sửa nhà?"
 ---
@@ -25,7 +25,7 @@ Nếu anh chị cần cách kiểm soát thợ từ xa, hãy gửi câu hỏi ch
 - [ ] Hệ thống điện nước trước khi trát tường cũng cần được chụp ảnh lưu lại.
 - [ ] Nếu anh chị cần cách kiểm soát thợ từ xa, hãy gửi câu hỏi cho em.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

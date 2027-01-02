@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang phân vân không biết chi phí cải tạo nhà hiện nay là bao nhiêu"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang phân vân không biết chi phí cải tạo nhà hiện nay là bao nhiêu?"
 ---
@@ -24,7 +24,7 @@ Hãy liên hệ trực tiếp để nhận tư vấn kỹ thuật chi tiết.
 - [ ] Để tránh phát sinh, gia chủ nên bóc tách chi tiết từng hạng mục sửa chữa.
 - [ ] Hãy liên hệ trực tiếp để nhận tư vấn kỹ thuật chi tiết.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng về tình trạng thấm dột và xuống cấp của ngôi nhà tại Hà Nội"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng về tình trạng thấm dột và xuống cấp của ngôi nhà tại Hà Nội?"
 ---
@@ -25,7 +25,7 @@ Mọi hạng mục được kiểm tra nghiêm ngặt trước khi bàn giao cho
 - [ ] Bạn đang lo lắng về tình trạng thấm dột và xuống cấp của ngôi nhà tại Hà Nội?
 - [ ] Với kinh nghiệm thi công thực tế, chúng tôi hiểu rõ những hư hỏng thường gặp.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

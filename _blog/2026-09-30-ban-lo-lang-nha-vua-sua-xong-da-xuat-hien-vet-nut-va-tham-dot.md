@@ -1,6 +1,6 @@
 ---
 title: "Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt và thấm dột"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt và thấm dột?"
 ---
@@ -25,7 +25,7 @@ Sửa kết cấu hoặc gia cố bền vững có chi phí 800.000 đ/m² sàn.
 - [ ] Bạn lo lắng nhà vừa sửa xong đã xuất hiện vết nứt và thấm dột?
 - [ ] Với kinh nghiệm chưa có số liệu năm tại Hà Nội, chúng tôi hiểu rõ những rủi ro khi thi công ẩu.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

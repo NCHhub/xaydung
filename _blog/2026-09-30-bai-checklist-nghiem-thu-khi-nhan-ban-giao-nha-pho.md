@@ -1,6 +1,6 @@
 ---
 title: "BÀI CHECKLIST NGHIỆM THU KHI NHẬN BÀN GIAO NHÀ PHỐ"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn băn khoăn không biết cần kiểm tra những gì khi nhận bàn giao nhà phố?"
 ---
@@ -27,7 +27,7 @@ Nếu cần một người có chuyên môn đi cùng nghiệm thu, hãy liên h
 - [ ] Lập danh sách lỗi chi tiết và yêu cầu thợ cam kết thời hạn khắc phục.
 - [ ] Nếu cần một người có chuyên môn đi cùng nghiệm thu, hãy liên hệ tôi.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

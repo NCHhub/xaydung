@@ -1,6 +1,6 @@
 ---
 title: "Mua nhà đất thay thế khi chờ bàn giao mặt bằng — kiểm tra pháp lý gì trước khi đặt cọc"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-10
 description: "Mua nhà/đất thay thế trước khi bàn giao mặt bằng có ổn không, kiểm tra pháp lý gì?"
 ---
@@ -11,7 +11,7 @@ Khi anh/chị gặp khách hỏi *“Mua nhà/đất thay thế trước khi bà
 
 Chủ đề *“Mua nhà đất thay thế khi chờ bàn giao mặt bằng — kiểm tra pháp lý gì trước khi đặt cọc”* lặp lại liên tục trong các hội nhóm xây/sửa nhà Hà Nội 60 ngày gần đây — nhiều tuyến đường đang trong giai đoạn thông báo thu hồi và kiểm đếm. Người dân ở đây có chung một nỗi lo: không biết quy trình tới đâu, bao giờ có tiền, và thủ tục làm thế nào.
 
-## Điều môi giới cần nắm vững để tư vấn
+## Điều anh chị em cần nắm vững để tư vấn
 
 Trình tự thu hồi đất thường diễn ra theo các bước: **thông báo thu hồi → kiểm kê, kiểm đếm tài sản → công bố phương án bồi thường, hỗ trợ, tái định cư → chi trả và bàn giao mặt bằng**. Với mỗi bước, anh/chị nên:
 
@@ -24,7 +24,7 @@ Trình tự thu hồi đất thường diễn ra theo các bước: **thông bá
 
 > **Mua nhà/đất thay thế trước khi bàn giao mặt bằng có ổn không, kiểm tra pháp lý gì?**
 
-Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần môi giới hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
+Những câu hỏi kiểu này cho anh/chị một gợi ý lớn: khách vùng thu hồi đang cần anh chị em hiểu quy trình, không phải người chỉ biết bán nhà. Anh/chị càng rõ các bước, khách càng tin.
 
 ## Kiểm tra pháp lý gì TRƯỚC khi đặt cọc (4 điều cốt lõi)
 

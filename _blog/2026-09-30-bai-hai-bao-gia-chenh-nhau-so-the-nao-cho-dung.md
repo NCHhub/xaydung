@@ -1,6 +1,6 @@
 ---
 title: "BÀI HAI BÁO GIÁ CHÊNH NHAU, SO THẾ NÀO CHO ĐÚNG"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang phân vân vì hai đơn vị báo giá xây sửa nhà chênh lệch nhau quá nhiều?"
 ---
@@ -27,7 +27,7 @@ Gửi cho tôi các báo giá bạn đang có, tôi sẽ giúp bạn soi chi ti�
 - [ ] Hãy đi xem thực tế các công trình đang thi công và hỏi trực tiếp chủ nhà.
 - [ ] Gửi cho tôi các báo giá bạn đang có, tôi sẽ giúp bạn soi chi tiết từng hạng mục.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

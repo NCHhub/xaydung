@@ -1,6 +1,6 @@
 ---
 title: Tài chính 1.3 tỷ xây nhà 5.5x16m gác lửng ở ngoại thành — kiểm soát
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-08
 description: "Tài chính 1.3 tỷ có đủ xây nhà 5.5x16m gác lửng ở ngoại thành không? Làm sao kiểm soát phát sinh?"
 chu_de: tai-chinh-xay-nha
@@ -10,7 +10,7 @@ Khi anh/chị gặp khách hỏi *“Tài chính 1.3 tỷ có đủ xây nhà 5.
 
 ## Vì sao chủ đề này đang nóng
 
-Chủ đề *“Tài chính 1.3 tỷ xây nhà 5.5x16m gác lửng ở ngoại thành — kiểm soát phát sinh”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh/chị môi giới là người họ hỏi đầu tiên.
+Chủ đề *“Tài chính 1.3 tỷ xây nhà 5.5x16m gác lửng ở ngoại thành — kiểm soát phát sinh”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh chị em là người họ hỏi đầu tiên.
 
 ## Trả lời ngắn cho khách
 
@@ -31,4 +31,4 @@ Câu trả lời mà khách cần nghe không phải một con số chẵn — m
 - [ ] Ghi chú lại câu hỏi này vào sổ tay tư vấn của anh/chị.
 - [ ] Lần tới gặp khách hỏi đúng vấn đề, anh/chị đã sẵn câu trả lời — khách tin ngay, tăng khả năng chốt.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.

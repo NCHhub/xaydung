@@ -1,6 +1,6 @@
 ---
 title: "BÀI HỒ SƠ XIN PHÉP XÂY DỰNG NHÀ PHỐ TẠI HÀ NỘI"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng hồ sơ xin phép xây dựng tại Hà Nội bị trả về nhiều lần do sai sót?"
 ---
@@ -24,7 +24,7 @@ Anh chị cần rà soát hồ sơ khớp quy hoạch hãy gửi thông tin đ�
 - [ ] Một bộ hồ sơ chuẩn cần có đơn đề nghị và giấy chứng nhận quyền sử dụng đất công chứng.
 - [ ] Anh chị cần rà soát hồ sơ khớp quy hoạch hãy gửi thông tin để chúng tôi hỗ trợ.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

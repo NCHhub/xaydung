@@ -1,6 +1,6 @@
 ---
 title: "## Giải phóng mặt bằng theo tuyến: tiến độ 260 Giải Phóng và phường Bạch Mai"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-10-01
 description: "## Giải phóng mặt bằng theo tuyến: tiến độ 260 Giải Phóng và phường Bạch Mai"
 ---
@@ -31,7 +31,7 @@ Hai & Cong su 0983.601.366 - Xay sua nha Ha Noi 21 nam
 - [ ] Đơn vị thi công cần nắm rõ tiến độ bàn giao mặt bằng để sắp xếp nhân công.
 - [ ] - [ ] Kiểm tra văn bản thông báo thu hồi đất chính thức.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

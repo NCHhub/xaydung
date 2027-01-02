@@ -1,6 +1,6 @@
 ---
 title: "Bạn đang lo lắng về tình trạng nứt tường hay thấm dột khiến ngôi nhà xuống cấp"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Bạn đang lo lắng về tình trạng nứt tường hay thấm dột khiến ngôi nhà xuống cấp?"
 ---
@@ -26,7 +26,7 @@ Hãy liên hệ để được khảo sát thực tế và tư vấn phương á
 - [ ] Nếu cần thay cửa cho tất cả các tầng, mức giá là 8.000.000 đ/bộ/tầng.
 - [ ] Hãy liên hệ để được khảo sát thực tế và tư vấn phương án tối ưu nhất.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -3,7 +3,7 @@ title: Tường 10 hay tường 20 cho nhà 3 tầng?
 chu_de: quy-trinh-xay-nha
 nhom: "Dành cho Chủ nhà"
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 Nhà 3 tầng khung bê tông cốt thép chịu lực chính, tường chỉ là bao che, không cần tất cả tường 20.

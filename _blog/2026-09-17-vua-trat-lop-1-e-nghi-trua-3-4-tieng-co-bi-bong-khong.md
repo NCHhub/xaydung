@@ -3,7 +3,7 @@ title: Vữa trát lớp 1 để nghỉ trưa 3-4 tiếng có bị bong không?
 chu_de: vua-trat
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
+description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho anh chị em."
 ---
 
 "Vữa trát lớp 1 mà thợ trộn xong nghỉ trưa từ 10h30 đến 2h chiều. Để như vậy sau trát có dễ bị bong không?"

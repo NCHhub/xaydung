@@ -1,6 +1,6 @@
 ---
 title: "## Cách kiểm soát vật tư và chất lượng khi chủ nhà bận đi làm"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "## Cách kiểm soát vật tư và chất lượng khi chủ nhà bận đi làm"
 ---
@@ -32,7 +32,7 @@ Hai & Cong su 0983.601.366 - Xay sua nha Ha Noi 21 nam
 - [ ] Hệ thống thép cần được nghiệm thu hình ảnh chi tiết trước khi đổ bê tông.
 - [ ] - [ ] Yêu cầu nhà thầu lập danh mục ảnh nghiệm thu các phần khuất.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

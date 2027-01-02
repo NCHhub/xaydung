@@ -1,6 +1,6 @@
 ---
 title: "Ở nhà thuê tạm chờ nhà mới khoảng 1 năm — chuẩn bị gì để xây đúng kế hoạch"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-10
 description: "Đang ở nhà thuê tạm chờ nhà mới ~1 năm, phải chuẩn bị gì để xây đúng tiến độ?"
 ---
@@ -9,7 +9,7 @@ Khi anh/chị gặp khách hỏi *“Đang ở nhà thuê tạm chờ nhà mới
 
 ## Vì sao chủ đề này đang nóng
 
-Chủ đề *“Ở nhà thuê tạm chờ nhà mới khoảng 1 năm — chuẩn bị gì để xây đúng kế hoạch”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh/chị môi giới là người họ hỏi đầu tiên.
+Chủ đề *“Ở nhà thuê tạm chờ nhà mới khoảng 1 năm — chuẩn bị gì để xây đúng kế hoạch”* xuất hiện liên tục trong các hội nhóm xây/sửa nhà Hà Nội trong tuần gần đây. Người mua nhà đất thường hỏi nhất, và anh chị em là người họ hỏi đầu tiên.
 
 ## Trả lời ngắn cho khách
 
@@ -37,7 +37,7 @@ Khách có ~1 năm thuê tạm — thời gian này đủ để xây một căn 
 
 Ghi chú lại câu hỏi này vào sổ tay tư vấn của anh/chị. Lần tới gặp khách hỏi đúng vấn đề, anh/chị đã sẵn câu trả lời — khách tin ngay, tăng khả năng chốt.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -1,6 +1,6 @@
 ---
 title: "Tại sao chúng tôi luôn ghi nhận hiện trạng nhà hàng xóm trước khi phá"
-nhom: "Dành cho Môi giới"
+nhom: "Dành cho Anh chị em"
 date: 2026-09-30
 description: "Tại sao chúng tôi luôn ghi nhận hiện trạng nhà hàng xóm trước khi phá"
 ---
@@ -27,7 +27,7 @@ Hãy làm việc chuyên nghiệp ngay từ ngày đầu tiên để yên tâm x
 - [ ] Nếu cần cải tạo lại các mảng tường bị ảnh hưởng, đơn giá sơn lại toàn bộ tường là 35.000 đ/m² tường.
 - [ ] Hãy làm việc chuyên nghiệp ngay từ ngày đầu tiên để yên tâm xây tổ ấm.
 
-> 💡 Anh/chị môi giới cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
+> 💡 Anh chị em cần thêm số liệu chi tiết cho từng khu vực? Mở trang X.aladDin.vn/moi-gioi/ để xem bảng giá đầy đủ và công cụ tính nhanh.
 
 ---
 **Hải & Cộng sự — Xây · Sửa nhà**

@@ -71,7 +71,7 @@ description: "Công cụ tư vấn xây/sửa nhà cho ACE môi giới — hỏi
 <div id="aladdin-result" class="aladdin-result" style="display:none;">
   <div class="result-card">
     <div class="result-header">
-      <span class="result-badge" id="result-badge">AI sơ bộ</span>
+      <span class="result-badge" id="result-badge">Tham khảo</span>
       <span class="result-status" id="result-status"></span>
     </div>
 
@@ -103,7 +103,7 @@ description: "Công cụ tư vấn xây/sửa nhà cho ACE môi giới — hỏi
     </div>
 
     <div class="result-footer">
-      <small class="text-muted2">Kết quả từ AI sơ bộ · Cần khảo sát thực tế · Cập nhật: 09/2026</small>
+      <small class="text-muted2">Kết quả tham khảo · Cần khảo sát thực tế · Cập nhật: 09/2026</small>
     </div>
   </div>
 </div>
@@ -270,7 +270,7 @@ function renderResult(r) {
   $answer.innerHTML = `<p style="font-size:1.05rem;line-height:1.65;">${escHtml(r.shortAnswer || 'Chưa có kết quả.')}</p>`;
 
   // Badge
-  const statusMap = { completed: 'AI sơ bộ', needs_expert: 'Cần chuyên gia', needs_more_input: 'Cần thêm thông tin', rejected: 'Không xử lý được' };
+  const statusMap = { completed: 'Tham khảo', needs_expert: 'Cần chuyên gia', needs_more_input: 'Cần thêm thông tin', rejected: 'Không xử lý được' };
   const colorMap = { completed: 'text-bg-info', needs_expert: 'text-bg-warning', needs_more_input: 'text-bg-secondary', rejected: 'text-bg-danger' };
   $badge.textContent = statusMap[r.status] || r.status;
   $badge.className = `result-badge badge ${colorMap[r.status] || 'text-bg-secondary'}`;

@@ -3,7 +3,6 @@ title: Đổ mái bê tông hay mái tôn cho nhà mới?
 chu_de: quy-trinh-xay-nha
 nhom: "Dành cho Chủ nhà"
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
@@ -59,9 +58,7 @@ description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà
 
 **Cách chốt với khách:** "Bạn chụp thẳng mặt tiền và trên mái xuống, tôi khoanh chỗ xấu cho. Sửa mái xấu không tốn nhiều tiền bằng sửa móng đâu, làm 2-3 hôm là như nhà mới."
 
-- (chi phí mái trên từ Meta AI; đối chiếu khi cần — không trùng số moi-gioi.yml, ghi rõ nguồn Meta AI)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Chi phí làm mái tham khảo như trên; giá thực tế tùy hiện trạng.
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

@@ -18,7 +18,7 @@ Chủ đề *“Thông cống, hút bể phốt giá chuẩn Hà Nội — trán
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Ký hợp đồng xây nhà làm sao tránh phát sinh?
 - tron-goi-hay-tu-mua-vat-tu

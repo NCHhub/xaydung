@@ -3,7 +3,6 @@ title: Nhà xây dở dang: chia giai đoạn để không nản, không quá ph
 chu_de: quy-trinh-xay-nha
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 

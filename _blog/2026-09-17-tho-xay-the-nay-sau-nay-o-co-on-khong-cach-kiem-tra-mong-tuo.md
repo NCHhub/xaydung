@@ -3,13 +3,12 @@ title: "Thợ xây thế này sau này ở có ổn không?" — cách kiểm tr
 chu_de: kiem-tra-chat-luong
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
 "Thợ xây nhà cho em thế này, sau này ở nhà có ổn không ạ? Em hoang mang quá mà không biết xử lý sao."
 
-**Lời an ủi để khách bớt hoang mang (copy dùng được luôn):**
+**Lời an ủi để khách bớt hoang mang:**
 
 Bạn hoang mang là đúng, làm nhà cả đời mà. Nhìn ảnh qua điện thoại thì ai cũng lo, nhưng 90% lỗi thô nhìn ghê chứ xử lý được hết nếu kết cấu chính làm đúng.
 
@@ -69,9 +68,7 @@ Dụng cụ cần: 1 quả dọi, 1 thước nhôm 2m, 1 thước mét, điện 
 
 **Chốt lại cho khách:** Chụp ảnh 4 góc như trên gửi vào nhóm, anh em thợ nhìn là biết ngay có ổn không. Đừng để thợ trát che đi rồi mới hỏi, lúc đó sửa tốn gấp 10 lần.
 
-- (chưa cần số giá — đây là bài trấn an + checklist kỹ thuật; bổ sung khi cần)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Giá tham khảo, tùy hiện trạng công trình.
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

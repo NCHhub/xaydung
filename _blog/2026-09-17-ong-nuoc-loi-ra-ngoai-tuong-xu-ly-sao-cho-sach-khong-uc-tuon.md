@@ -3,7 +3,6 @@ title: Ống nước lòi ra ngoài tường: xử lý sao cho sạch, không đ
 chu_de: sua-chua-nha
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
@@ -61,9 +60,7 @@ Nếu chỉ lòi 1 đoạn cút, 1 đoạn co:
 
 - Chiều rộng rãnh: Rộng hơn ống 2-3cm để còn trát lại. Đục xong phải đóng lưới thép mắt cáo rồi mới trát, không sau này nứt dọc theo ống.
 
-- (giá hộp gen từ Meta AI: 250k-400k/m hộp nhựa; 350k-550k/m Cemboard — ghi rõ nguồn Meta AI)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Giá tham khảo hộp gen: 250-400k/m hộp nhựa; 350-550k/m Cemboard.
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

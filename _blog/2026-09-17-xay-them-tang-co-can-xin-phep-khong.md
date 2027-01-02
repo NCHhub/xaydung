@@ -3,7 +3,6 @@ title: Xây thêm tầng có cần xin phép không?
 chu_de: phap-ly
 nhom: "Dành cho Chủ nhà"
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 

@@ -18,7 +18,7 @@ Chủ đề *“Thiết kế 5 tầng + 3 tầng mái có chắc không?”* xu�
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Sửa lớn (thay kết cấu, nâng tầng)":
 - Giá tham khảo thị trường 2026. Chưa gồm đất, xin phép, thiết kế, dự phòng. Cần khảo sát thực tế để báo giá chính xác.

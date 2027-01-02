@@ -18,7 +18,7 @@ Chủ đề *“Kinh nghiệm tư vấn nhà đất thực tế từ hội nhóm
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Trước khi ký, hỏi nhà thầu 7 câu: giá gồm hạng mục nào, gì chưa bao gồm, vật tư kiểm tra thế nào, nghiệm thu giai đoạn ra sao, phát sinh ai quyết định, tiến độ thế nào, bảo hành ra sao. Em gửi checklist các giai đoạn cần nghiệm thu, dùng được với bất kỳ nhà thầu nào.
 - Giá tham khảo thị trường 2026. Chưa gồm đất, xin phép, thiết kế, dự phòng. Cần khảo sát thực tế để báo giá chính xác.

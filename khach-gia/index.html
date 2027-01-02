@@ -463,7 +463,7 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
   <div class="tools-grid">
     <article class="tool-c">
       <h3>💰 Tính tiền cần thêm sau mua</h3>
-      <p>Điền diện tích, loại hình, khu vực → tính ngay chi phí xây/sửa để gửi khách. Không cần chờ AI.</p>
+      <p>Điền diện tích, loại hình, khu vực → tính ngay chi phí xây/sửa để gửi khách. Có kết quả ngay.</p>
       <a href="#cong-cu-thuc" class="hook-cta" style="margin-top:8px;display:inline-block;padding:8px 16px;border-radius:10px;background:#f59e0b;color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;">⚡ MỞ CÔNG CỤ THẬT →</a>
     </article>
     <article class="tool-c">
@@ -685,7 +685,7 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
       <a href="/assets/video-hooks/hook-cong-trinh-2.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 2 (30s)</a>
       <a href="/assets/video-hooks/hook-cong-trinh-3.mp4" target="_blank" style="display:inline-block;padding:6px 10px;background:#b91c1c;color:#fff;border-radius:8px;font-size:.8rem;text-decoration:none;border:1px solid #b91c1c;">▶️ Công trình thật — Clip 3 (30s)</a>
     </div>
-    <p style="font-size:.8rem;color:#888;margin-top:10px;">Tư vấn miễn phí — ảnh/video là minh chứng thật từ công trình đã làm, không phải mẫu AI.</p>
+    <p style="font-size:.8rem;color:#888;margin-top:10px;">Tư vấn miễn phí — ảnh/video là minh chứng thật từ công trình đã làm, không phải ảnh mẫu.</p>
   </div>
 </section>
 
@@ -696,7 +696,7 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
     <h2 style="margin:0;font-size:1.4rem;font-weight:800;">📢 TIN TỨC HÀ NỘI — CẬP NHẬT THẬT</h2>
     <button onclick="toggleNewsHistory()" style="padding:6px 12px;border-radius:8px;border:1px solid #2a2a2c;background:#111;color:#f5f5f7;font-size:.75rem;cursor:pointer;">🔍 Xem lịch sử</button>
   </div>
-  <div style="font-size:.75rem;color:#86868b;margin-bottom:12px;font-family:var(--mono);">⏱ Cập nhật: <span id="news-updated">đang tải…</span> · Nguồn: VnExpress BĐS (link gốc từng tin)</div>
+  <div style="font-size:.75rem;color:#86868b;margin-bottom:12px;font-family:var(--mono);">⏱ Cập nhật: <span id="news-updated">đang tải…</span> · Nguồn: VnExpress BĐS</div>
   <div id="news-live-container" style="display:flex;flex-direction:column;gap:14px;">
     <div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải tin thật…</div>
   </div>
@@ -709,7 +709,7 @@ html.light .nl-act{background:var(--surface-2);border-left-color:var(--accent)}
 <!-- BÀI ĐÃ ĐĂNG TRÊN FANPAGE XÂY NHÀ HÀ NỘI — đồng bộ tự động (page-posts.json) -->
 <section class="post-section" id="page-posts" aria-label="Bài viết đã đăng trên fanpage xây nhà Hà Nội">
   <h2 style="margin-bottom:8px;text-align:center;">📝 BÀI VIẾT TRÊN FANPAGE XÂY NHÀ HÀ NỘI</h2>
-  <div style="text-align:center;font-size:.75rem;color:#86868b;margin-bottom:24px;font-family:var(--mono);">Đồng bộ tự động từ page Hải &amp; Cộng sự · Cập nhật: <span id="pp-updated">đang tải…</span></div>
+  <div style="text-align:center;font-size:.75rem;color:#86868b;margin-bottom:24px;font-family:var(--mono);">Bài mới từ page Hải &amp; Cộng sự · Cập nhật: <span id="pp-updated">đang tải…</span></div>
   <div id="page-posts-container" class="tools-grid">
     <div class="post-card" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Đang tải bài fanpage…</div>
   </div>
@@ -782,7 +782,7 @@ function escHtml(s){ var d=document.createElement('div'); d.textContent=s||''; r
 function loadNews(){
   fetch('news.json').then(function(r){ return r.json(); }).then(function(data){
     var upd=document.getElementById('news-updated');
-    if(upd) upd.textContent=(data.updated||'')+' · Nguồn: VnExpress BĐS + Cafef (RSS)';
+    if(upd) upd.textContent=(data.updated||'')+' · Nguồn: VnExpress BĐS + CafeF';
     var box=document.getElementById('news-live-container');
     if(!data.items || !data.items.length){ box.innerHTML='<div class="nl-box" style="padding:16px;color:var(--ink-2);font-size:.85rem;">Chưa có tin cập nhật.</div>'; return; }
     box.innerHTML=data.items.map(function(it){

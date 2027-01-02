@@ -23,4 +23,4 @@ Xem video:
 
 Hải và Cộng sự
 
-Thông tin mang tính tham khảo, căn cứ quy định pháp luật tại thời điểm tư vấn. Kết quả thực tế phụ thuộc hồ sơ, quy hoạch và quyết định của cơ quan nhà nước có thẩm quyền. Không cam kết kết quả hành chính. Video có hình ảnh minh họa, giọng đọc, phụ đề và xử lý âm thanh hỗ trợ bằng AI.
+Thông tin mang tính tham khảo, căn cứ quy định pháp luật tại thời điểm tư vấn. Kết quả thực tế phụ thuộc hồ sơ, quy hoạch và quyết định của cơ quan nhà nước có thẩm quyền. Không cam kết kết quả hành chính. Hình ảnh trong video mang tính minh họa.

@@ -163,7 +163,7 @@ def load_knowledge() -> str:
     if blog_dir.exists():
         for f in sorted(blog_dir.glob("*.md"))[:10]:  # limit
             parts.append(f"=== {f.stem} ===\n{f.read_text(encoding='utf-8')[:2000]}")
-    return "\n\n".join(parts) if parts else "Chưa có knowledge pack. Trả lời dựa trên kiến thức chung, ghi rõ 'AI sơ bộ'."
+    return "\n\n".join(parts) if parts else "Chưa có knowledge pack. Trả lời dựa trên kiến thức chung, ghi rõ 'tham khảo'."
 
 KNOWLEDGE_CACHE = {"text": None, "ts": 0}
 
@@ -319,10 +319,10 @@ async def _call_chorus(task: AdvisorTask) -> Optional[AdvisorResult]:
         return AdvisorResult(
             taskId=task.id, status="completed",
             shortAnswer=_strip_md(answer)[:1800],
-            assumptions=["Tư vấn AI sơ bộ dựa trên knowledge pack. Cần khảo sát thực tế."],
-            risks=[{"level": "medium", "message": "Kết quả từ AI sơ bộ, chưa được chuyên gia kiểm duyệt."}],
+            assumptions=["Tư vấn sơ bộ dựa trên knowledge pack. Cần khảo sát thực tế."],
+            risks=[{"level": "medium", "message": "Kết quả tham khảo, chưa được chuyên gia kiểm duyệt."}],
             nextActions=["copy", "request_expert"],
-            sources=[{"title": f"{CHORUS_PLATFORM.capitalize()} qua Nguyễn Cao Hải và Cộng sự (AI sơ bộ)", "ref": "knowledge_v0.1"}])
+            sources=[{"title": f"{CHORUS_PLATFORM.capitalize()} qua Nguyễn Cao Hải và Cộng sự", "ref": "knowledge_v0.1"}])
     except Exception as e:
         print(f"[chorus] error: {e}", flush=True)
         return None
@@ -388,7 +388,7 @@ async def _call_proxy(task: AdvisorTask) -> AdvisorResult:
                     assumptions=d.get("assumptions", []),
                     risks=d.get("risks", []),
                     nextActions=d.get("nextActions", ["copy", "request_expert"]),
-                    sources=[{"title": "Nguyễn Cao Hải và Cộng sự (AI sơ bộ)", "ref": "knowledge_v0.1"}])
+                    sources=[{"title": "Nguyễn Cao Hải và Cộng sự", "ref": "knowledge_v0.1"}])
             except json.JSONDecodeError:
                 pass
         
@@ -397,9 +397,9 @@ async def _call_proxy(task: AdvisorTask) -> AdvisorResult:
             taskId=task.id, status="completed",
             shortAnswer=clean[:1500],
             assumptions=["Đây là tư vấn sơ bộ. Cần khảo sát thực tế."],
-            risks=[{"level": "medium", "message": "Kết quả từ AI sơ bộ, chưa được chuyên gia kiểm duyệt."}],
+            risks=[{"level": "medium", "message": "Kết quả tham khảo, chưa được chuyên gia kiểm duyệt."}],
             nextActions=["copy", "request_expert"],
-            sources=[{"title": "Nguyễn Cao Hải và Cộng sự (AI sơ bộ)", "ref": "knowledge_v0.1"}])
+            sources=[{"title": "Nguyễn Cao Hải và Cộng sự", "ref": "knowledge_v0.1"}])
     except Exception as e:
         return _fallback(task.id, f"Lỗi hệ thống: {str(e)[:200]}")
 

@@ -18,7 +18,7 @@ Chủ đề *“Quy hoạch 1/500 hay 1/2000, quy hoạch làm gì?”* xuất h
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Anh/chị cứ yên tâm, việc đầu tiên không phải là chọn nhà thầu. Bắt đầu bằng kiểm tra hồ sơ đất, quy hoạch và thủ tục xin phép trước. Sau đó đi xem 1–2 công trình thật, rồi mới so báo giá theo hạng mục. Em có đội kỹ thuật hướng dẫn từng bước miễn phí.
 - Đi làm cả ngày, làm sao biết thợ làm đúng?

@@ -18,7 +18,7 @@ Chủ đề *“Vay 5 tỷ mua nhà — ngân hàng nào hỗ trợ tốt, khai 
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Xây nhà có làm nứt nhà hàng xóm không?
 - Đi làm cả ngày, làm sao biết thợ làm đúng?

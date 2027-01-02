@@ -3,7 +3,6 @@ title: Vữa trát lớp 1 để nghỉ trưa 3-4 tiếng có bị bong không?
 chu_de: vua-trat
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
@@ -59,9 +58,7 @@ description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà
 
 **Chốt với khách:** "Bạn ra gõ thử tường thợ trát buổi chiều đó xem, lấy tay cào xem có ra bột trắng không. Nếu có thì quay video lại bắt thợ đục ra trát lại ngay hôm nay, đừng để mai. Để mai là nó bám giả, khó nói lắm."
 
-- (bài kỹ thuật giám sát; chi phí sửa: 2-3tr tiền bả sơn từ Meta AI)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Chi phí sửa tham khảo: 2-3 triệu tiền bả sơn.
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

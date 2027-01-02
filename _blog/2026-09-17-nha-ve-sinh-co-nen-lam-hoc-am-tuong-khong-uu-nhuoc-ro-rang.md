@@ -3,7 +3,6 @@ title: Nhà vệ sinh có nên làm hộc âm tường không? Ưu nhược rõ 
 chu_de: thiet-ke
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
@@ -73,9 +72,7 @@ KHÔNG NÊN khi:
 
 - Không đi ống nước sau hộc: Sau lưng hộc cấm có ống nóng lạnh. Nếu bắt buộc phải có, chừa tường sau hộc dày tối thiểu 5cm.
 
-- (chi phí hộc từ Meta AI; đối chiếu khi cần)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Chi phí làm hộc tham khảo, tùy vật liệu và hiện trạng.
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

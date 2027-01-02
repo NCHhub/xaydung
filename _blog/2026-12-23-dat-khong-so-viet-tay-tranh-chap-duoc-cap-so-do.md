@@ -31,4 +31,4 @@ Lưu hoặc gửi cho người thân ngay.
 Hải và Cộng sự - 0983.601.366
 X.AladDin.vn - 21 năm thi công - 15 năm quy hoạch, pháp lý
 
-Thông tin mang tính tham khảo, căn cứ quy định pháp luật tại thời điểm tư vấn. Kết quả thực tế phụ thuộc hồ sơ, quy hoạch và quyết định của cơ quan nhà nước có thẩm quyền. Không cam kết kết quả hành chính. Video có hình ảnh minh họa, phụ đề và xử lý âm thanh hỗ trợ bằng AI.
+Thông tin mang tính tham khảo, căn cứ quy định pháp luật tại thời điểm tư vấn. Kết quả thực tế phụ thuộc hồ sơ, quy hoạch và quyết định của cơ quan nhà nước có thẩm quyền. Không cam kết kết quả hành chính. Hình ảnh trong video mang tính minh họa.

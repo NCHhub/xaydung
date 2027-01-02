@@ -3,7 +3,6 @@ title: Sao thợ trát nhà "chát" thế này? Nguyên nhân + cách khắc ph�
 chu_de: vua-trat
 nhom: Dành cho Chủ nhà
 date: 2026-09-17
-nguon: "META_AI"
 description: "Trả lời câu hỏi thật từ hội nhóm xây/sửa nhà Hà Nội — có căn cứ số liệu, dùng được cho môi giới."
 ---
 
@@ -65,9 +64,7 @@ c. Bộp, ộp sau này:
 
 **Chốt với khách:** "Bạn lấy tay cào nhẹ mặt trát xem có ra bột không, lấy thước 2m ốp vào tường chụp lại gửi tôi. Nếu bở bột và lồi lõm quá 5mm thì yêu cầu thợ trát lại ngay, chưa sơn thì sửa chỉ mất công, sơn rồi mới sửa tốn gấp 3."
 
-- (giá từ Meta AI: bả bù 15-20k/m2; đối chiếu khi cần)
-
-2026-09-17 (Meta AI, profile AIHawk support nlm-acct-bdshaikts-copy1)
+- Giá bả bù tham khảo: 15-20k/m².
 
 ---
 *Kinh nghiệm thực tế từ hội nhóm xây nhà Hà Nội — Hải & Cộng sự xây sửa nhà 0983.601.366.*

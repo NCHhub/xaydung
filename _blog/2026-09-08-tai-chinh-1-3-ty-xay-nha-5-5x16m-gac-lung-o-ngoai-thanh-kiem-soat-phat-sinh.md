@@ -18,7 +18,7 @@ Chủ đề *“Tài chính 1.3 tỷ xây nhà 5.5x16m gác lửng ở ngoại t
 
 Câu trả lời mà khách cần nghe không phải một con số chẵn — mà là một cách ước lượng có căn cứ, kèm theo các khoản “ẩn” mà chủ nhà hay quên tính.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Nếu anh/chị không có thời gian, trọn gói là hợp lý — nhưng phải hỏi nhà thầu có ghi nhận kiểm tra vật tư khi nhập kho không. Nếu tự mua, tính cả công sức quản lý của chính mình. Em có thể cho anh/chị xem cách kiểm soát vật tư ở công trình thật.
 - Trước khi ký, hỏi nhà thầu 7 câu: giá gồm hạng mục nào, gì chưa bao gồm, vật tư kiểm tra thế nào, nghiệm thu giai đoạn ra sao, phát sinh ai quyết định, tiến độ thế nào, bảo hành ra sao. Em gửi checklist các giai đoạn cần nghiệm thu, dùng được với bất kỳ nhà thầu nào.

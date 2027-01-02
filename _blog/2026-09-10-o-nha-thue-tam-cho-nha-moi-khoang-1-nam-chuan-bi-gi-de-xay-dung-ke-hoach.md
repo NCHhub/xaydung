@@ -25,7 +25,7 @@ Khách có ~1 năm thuê tạm — thời gian này đủ để xây một căn 
 - **Chọn nhà thầu + chốt báo giá SONG SONG.** Trong lúc chờ giấy phép, khách đi xem 1–2 công trình thật, chốt thầu, so báo giá theo hạng mục — để khi có phép là khởi công được ngay.
 - **Chốt tổng mức đầu tư + dự phòng.** Kê dự toán (đất + xây + nội thất + lệ phí), chừa dự phòng +12% cho xây mới — tránh giữa chừng hết tiền phải dừng thi công, kéo dài thời gian thuê nhà.
 
-## Số liệu kiểm chứng (nguồn: _data/moi-gioi.yml)
+## Số liệu kiểm chứng
 
 - Anh/chị cứ yên tâm, việc đầu tiên không phải là chọn nhà thầu. Bắt đầu bằng kiểm tra hồ sơ đất, quy hoạch và thủ tục xin phép trước. Sau đó đi xem 1–2 công trình thật, rồi mới so báo giá theo hạng mục. Em có đội kỹ thuật hướng dẫn từng bước miễn phí.
 - Không ai bắt mình phải bỏ việc ra trông thợ. Quan trọng là nhà thầu có ghi nhận bằng ảnh/video các công đoạn bịt kín không: vật tư nhập kho, thép trước khi đổ, điện nước trước khi trát. Hỏi đúng câu đó là biết ngay ai làm có hệ thống.
